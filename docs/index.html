@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blades of Wrath — Item Codex</title>
+<meta name="description" content="Every unique and set item in Blades of Wrath: what it rolls, which class it suits and where it starts dropping.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-art" role="img" aria-label="Blades of Wrath key art"></div>
+  <h1 class="sr">Blades of Wrath — Item Codex</h1>
+</header>
+<p class="codex-title">The Item Codex</p>
+
+<nav class="tabs" role="tablist">
+  <button class="tab" data-tab="uniques" role="tab">Unique Items</button>
+  <button class="tab" data-tab="sets" role="tab">Set Items</button>
+  <button class="tab" data-tab="guide" role="tab">How Drops Work</button>
+</nav>
+
+<section class="controls" id="controls">
+  <div class="search-row">
+    <input id="q" type="search" placeholder="Search names, stats, skills or zones…  e.g.  faster cast rate,  Pit of Hellfire,  Abbey" autocomplete="off">
+  </div>
+  <div class="chips" id="class-chips"></div>
+  <div class="filter-row">
+    <label>Slot
+      <select id="slot">
+        <option value="">Any slot</option>
+        <option value="weapon">Weapons</option>
+        <option value="helm">Helms</option>
+        <option value="armor">Body armor</option>
+        <option value="shield">Shields &amp; off-hands</option>
+        <option value="gloves">Gloves</option>
+        <option value="boots">Boots</option>
+        <option value="belt">Belts</option>
+        <option value="ring">Rings</option>
+        <option value="amulet">Amulets</option>
+      </select>
+    </label>
+    <label>Drops in
+      <select id="diff">
+        <option value="">Any difficulty</option>
+        <option value="Normal">Normal</option>
+        <option value="Nightmare">Nightmare</option>
+        <option value="Hell">Hell</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="lvl">Drop level (low → high)</option>
+        <option value="lvl-desc">Drop level (high → low)</option>
+        <option value="name">Name</option>
+      </select>
+    </label>
+    <label class="check" id="general-wrap" title="Items without class skills whose stats suit the chosen class (spell items for casters, attack items for fighters)">
+      <input type="checkbox" id="general" checked> Include general items that suit this class
+    </label>
+  </div>
+  <p class="count" id="count"></p>
+</section>
+
+<main id="list" class="grid"></main>
+
+<section id="guide" class="guide" hidden>
+  <h2>How drops work</h2>
+  <ul>
+    <li><b>Item level is the monster's level.</b> A unique or set item can drop from any monster whose level is at least the item's <em>drop level</em>. Each card shows the first zone in every difficulty where that's true.</li>
+    <li><b>Deeper monsters favour deeper items.</b> When several uniques of the same kind can drop, ones far below the monster's level turn up less often, so Hell's great uniques are found in Hell and Normal's in Normal.</li>
+    <li><b>Monster levels:</b> Normal runs from 1 to 40, Nightmare from 40 to 75 and Hell from 80 to 99, rising zone by zone through the five acts. Terror zones and Rifts raise monsters further.</li>
+    <li><b>Class sets start in Nightmare.</b> Every class set has a drop level of 36 or more, so its first pieces appear late in Normal Act V at the earliest, and commonly from Nightmare Act I onwards.</li>
+    <li><b>Every unique carries six powers.</b> Its powers are always the same; only the numbers roll within the ranges shown. Set pieces carry four powers each, plus the set's bonuses as you wear more of it.</li>
+    <li><b>"[random class] Skills"</b> means the item rolls one of the listed classes when it drops. Amazon skills only roll on bows, guns and javelins.</li>
+    <li><b>Gambling:</b> the gambler's items use your character level (give or take a few), so uniques and set pieces up to about your level can be gambled too.</li>
+    <li><b>Skills from gear work for every class.</b> "+N to <i>skill</i>" lets any class use that skill, even another class's, and "+N to All Skills" raises it further.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Generated from the game's own data on <span id="gen"></span>. Stats and drop levels match the latest build the launcher installs.</p>
+</footer>
+
+<script src="wiki.js"></script>
+</body>
+</html>
