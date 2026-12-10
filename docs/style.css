@@ -17,6 +17,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* .grid's display: grid would otherwise override it */
 html { background: var(--bg); }
 body {
   margin: 0; color: var(--text);
