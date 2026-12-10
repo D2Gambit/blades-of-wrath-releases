@@ -203,6 +203,7 @@ function render() {
   $("guide").hidden = !guide;
   $("controls").hidden = guide;
   $("list").hidden = guide;
+  if (guide) $("list").innerHTML = "";   // don't rely on the stylesheet alone to hide the cards
   $("general-wrap").style.visibility = state.cls ? "visible" : "hidden";
   document.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c.dataset.cls === state.cls));
   if (state.tab === "uniques") renderUniques();
@@ -265,7 +266,7 @@ function wire() {
   window.addEventListener("hashchange", () => { readHash(); render(); });
 }
 
-fetch("items.json").then((r) => r.json()).then((d) => {
+fetch("items.json?v=964441a-202612101806").then((r) => r.json()).then((d) => {
   DATA = d;
   $("gen").textContent = d.generated;
   wire();
