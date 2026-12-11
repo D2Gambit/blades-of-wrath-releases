@@ -1956,8 +1956,8 @@
 				"+45-55 to Life",
 				"+100-140 Defense",
 				"+10-15% Increased Attack Speed",
-				"+29-41 to Mana",
-				"+10-15% Faster Hit Recovery"
+				"Cannot Be Frozen",
+				"+29-41 to Mana"
 			],
 			"name": "Crimson Plume",
 			"req": 44,
@@ -2113,8 +2113,8 @@
 				"All Resistances +15-20",
 				"Physical Damage Taken Reduced by 6%",
 				"+55-70 to Life",
-				"+100-148 Defense",
-				"+11-16% Faster Hit Recovery"
+				"Cannot Be Frozen",
+				"+100-148 Defense"
 			],
 			"name": "Thermopylae",
 			"req": 56,
@@ -2848,7 +2848,7 @@
 				"+12-15 to Vitality",
 				"Replenish 5-7 Life per Second",
 				"Cold Resist +30%",
-				"All Resistances +7-11"
+				"Cannot Be Frozen"
 			],
 			"name": "Hide of the Great Bear",
 			"req": 42,
@@ -3085,8 +3085,8 @@
 				"+20% Faster Hit Recovery",
 				"+20-25 to Strength",
 				"4-5% Life Stolen per Hit",
-				"+134-198 Defense",
-				"All Resistances +11-17"
+				"Cannot Be Frozen",
+				"+134-198 Defense"
 			],
 			"name": "Duskforged Plate",
 			"req": 78,
@@ -3892,8 +3892,8 @@
 				"Physical Damage Taken Reduced by 8%",
 				"+140-180 Defense",
 				"+25-35% Enhanced Damage",
-				"+13-18% Faster Hit Recovery",
-				"All Resistances +10-16"
+				"Cannot Be Frozen",
+				"+13-18% Faster Hit Recovery"
 			],
 			"name": "Titan's Girdle",
 			"req": 72,
@@ -4701,10 +4701,10 @@
 				"All Resistances +15-20",
 				"+20% Faster Hit Recovery",
 				"+10% Increased Attack Speed",
+				"Cannot Be Frozen",
 				"+176-282 to Attack Rating",
 				"+5-7% Critical Hit Chance",
-				"4-5% Life Stolen per Hit",
-				"Replenish 5-8 Life per Second"
+				"4-5% Life Stolen per Hit"
 			],
 			"name": "Hand of the Martyr",
 			"req": 76,
@@ -4770,9 +4770,9 @@
 				"+20% Increased Attack Speed",
 				"5-6% Life Stolen per Hit",
 				"+6% Critical Hit Chance",
+				"Cannot Be Frozen",
 				"+58-77 to Life",
-				"+192-307 to Attack Rating",
-				"All Resistances +12-17"
+				"+192-307 to Attack Rating"
 			],
 			"name": "Shadowtouch",
 			"req": 84,
@@ -5268,8 +5268,8 @@
 				"+20% Faster Run/Walk",
 				"+45-55 to Life",
 				"Attacker Takes Damage of 20",
-				"+84-126 Defense",
-				"+10-15% Faster Hit Recovery"
+				"Cannot Be Frozen",
+				"+84-126 Defense"
 			],
 			"name": "Frostbite Greaves",
 			"req": 46,
@@ -5425,8 +5425,8 @@
 				"+55-65 to Life",
 				"+15% Faster Hit Recovery",
 				"+10% Increased Attack Speed",
-				"All Resistances +9-14",
-				"19-31% Better Chance of Getting Magic Items"
+				"Cannot Be Frozen",
+				"All Resistances +9-14"
 			],
 			"name": "Wolfrun Boots",
 			"req": 60,
@@ -5503,9 +5503,9 @@
 				"+70-85 to Life",
 				"+150-200 Defense",
 				"+20-30% Enhanced Damage",
+				"Cannot Be Frozen",
 				"All Resistances +11-16",
-				"22-35% Better Chance of Getting Magic Items",
-				"+13-18% Faster Hit Recovery"
+				"22-35% Better Chance of Getting Magic Items"
 			],
 			"name": "Hellstride",
 			"req": 74,
@@ -8145,8 +8145,8 @@
 				"+110-140% Enhanced Damage",
 				"4% Life Stolen per Hit",
 				"+15% Increased Attack Speed",
-				"All Resistances +7-11",
-				"+107-175 to Attack Rating"
+				"Cannot Be Frozen",
+				"All Resistances +7-11"
 			],
 			"name": "Raven's Feast",
 			"req": 42,
@@ -12407,9 +12407,9 @@
 				"Cold Resist +40%",
 				"+55-65 to Life",
 				"Attacker Takes Damage of 25",
+				"Cannot Be Frozen",
 				"+12-17% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 5-6%",
-				"All Resistances +9-14"
+				"Physical Damage Taken Reduced by 5-6%"
 			],
 			"name": "The Cold Vow",
 			"req": 62,
