@@ -60,6 +60,13 @@
 			"viking",
 			"spartan",
 			"ninja"
+		],
+		"phys": [
+			"paladin",
+			"amazon",
+			"viking",
+			"spartan",
+			"ninja"
 		]
 	},
 	"sets": [
@@ -1503,8 +1510,8 @@
 				"+10% Faster Run/Walk",
 				"Cold Resist +15-20%",
 				"+30-50 to Attack Rating",
-				"+9-14 to Mana",
-				"+15-27 Defense"
+				"+10-15 to Mana",
+				"+16-29 Defense"
 			],
 			"name": "Wolfshead Cap",
 			"req": 3,
@@ -1546,7 +1553,7 @@
 				"+10% Faster Cast Rate",
 				"All Resistances +5-8",
 				"10-15% Better Chance of Getting Magic Items",
-				"+11-16 to Life",
+				"+12-17 to Life",
 				"Physical Damage Taken Reduced by 1-2%"
 			],
 			"name": "Tarnished Halo",
@@ -1589,8 +1596,8 @@
 				"Physical Damage Taken Reduced by 3%",
 				"+20-30 to Life",
 				"+10% Faster Hit Recovery",
-				"+12-17 to Mana",
-				"All Resistances +4-6"
+				"+13-19 to Mana",
+				"All Resistances +4-7"
 			],
 			"name": "Ironward Visor",
 			"req": 10,
@@ -1634,8 +1641,8 @@
 				"+25-35 to Mana",
 				"Poison Resist +20%",
 				"+8-12% to Spell Damage",
-				"+14-20 to Life",
-				"+26-43 Defense"
+				"+16-22 to Life",
+				"+30-49 Defense"
 			],
 			"name": "Cowl of Whispers",
 			"req": 12,
@@ -1679,8 +1686,8 @@
 				"+1-2 to Raise Dead (Necromancer Only)",
 				"+20-30 to Life",
 				"Poison Resist +20-25%",
-				"+31-51 Defense",
-				"+14-20 to Mana"
+				"+37-58 Defense",
+				"+16-23 to Mana"
 			],
 			"name": "Marrowmask",
 			"req": 16,
@@ -1724,8 +1731,8 @@
 				"+25-35 to Life",
 				"+8-12 to Strength",
 				"+15% Faster Hit Recovery",
-				"+16-22 to Mana",
-				"All Resistances +5-7"
+				"+18-26 to Mana",
+				"All Resistances +5-8"
 			],
 			"name": "Hornspire",
 			"req": 20,
@@ -1768,7 +1775,7 @@
 				"+30-40 to Mana",
 				"Lightning Resist +20%",
 				"+8-13% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 2-3%"
+				"Physical Damage Taken Reduced by 2-4%"
 			],
 			"name": "Starwatcher's Circlet",
 			"req": 24,
@@ -1812,7 +1819,7 @@
 				"+60-90 Defense",
 				"All Resistances +8-12",
 				"Physical Damage Taken Reduced by 4%",
-				"+22-29 to Life",
+				"+25-34 to Life",
 				"+8-13% Faster Hit Recovery"
 			],
 			"name": "Helm of the Iron Vow",
@@ -1857,8 +1864,8 @@
 				"+30-40 to Life",
 				"+3 Mana after each Kill",
 				"15-25% Better Chance of Getting Magic Items",
-				"Physical Damage Taken Reduced by 2-4%",
-				"+51-79 Defense"
+				"Physical Damage Taken Reduced by 3-4%",
+				"+62-94 Defense"
 			],
 			"name": "Skull of the Forgotten King",
 			"req": 32,
@@ -1900,8 +1907,8 @@
 				"All Resistances +10-15",
 				"+35-45 to Life",
 				"+15% Faster Hit Recovery",
-				"+58-90 Defense",
-				"Physical Damage Taken Reduced by 3-4%"
+				"+71-108 Defense",
+				"Physical Damage Taken Reduced by 3-5%"
 			],
 			"name": "Seraph's Wings",
 			"req": 38,
@@ -1945,7 +1952,7 @@
 				"+40-50 to Life",
 				"+80-120 Defense",
 				"+10% Increased Attack Speed",
-				"+24-34 to Mana",
+				"+29-41 to Mana",
 				"+10-15% Faster Hit Recovery"
 			],
 			"name": "Crimson Plume",
@@ -1984,7 +1991,7 @@
 				"+5% Critical Hit Chance",
 				"+15% Faster Run/Walk",
 				"+30-40 to Life",
-				"All Resistances +7-10"
+				"All Resistances +8-12"
 			],
 			"name": "Mask of a Thousand Faces",
 			"req": 46,
@@ -2022,7 +2029,7 @@
 				"+6% Critical Hit Chance",
 				"+12-15 to Dexterity",
 				"+10% Faster Run/Walk",
-				"All Resistances +7-10"
+				"All Resistances +8-12"
 			],
 			"name": "Eagle-Eye Circlet",
 			"req": 48,
@@ -2060,7 +2067,7 @@
 				"+45-55 to Life",
 				"+15% Faster Hit Recovery",
 				"+12-15 to Strength",
-				"Physical Damage Taken Reduced by 3-5%"
+				"Physical Damage Taken Reduced by 4-6%"
 			],
 			"name": "Grimhowl",
 			"req": 52,
@@ -2093,12 +2100,13 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+2 to Spartan Skills",
-				"+2 to Shield Wall Aura (Spartan Only)",
-				"All Resistances +12-15",
-				"Physical Damage Taken Reduced by 5%",
-				"+45-55 to Life",
-				"+80-122 Defense"
+				"+1 to All Skills",
+				"+3 to Spartan Skills",
+				"+3 to Shield Wall Aura (Spartan Only)",
+				"All Resistances +15-20",
+				"Physical Damage Taken Reduced by 6%",
+				"+55-70 to Life",
+				"+100-148 Defense"
 			],
 			"name": "Thermopylae",
 			"req": 56,
@@ -2129,12 +2137,13 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+1 to All Skills",
-				"All Resistances +15-20",
-				"+50-60 to Life",
-				"+40-50 to Mana",
-				"20-30% Better Chance of Getting Magic Items",
-				"+88-133 Defense"
+				"+2 to All Skills",
+				"All Resistances +18-24",
+				"+60-75 to Life",
+				"+50-60 to Mana",
+				"25-35% Better Chance of Getting Magic Items",
+				"+109-162 Defense",
+				"+12-17% Faster Hit Recovery"
 			],
 			"name": "Crown of the Ashen King",
 			"req": 62,
@@ -2167,12 +2176,13 @@
 			"kind": "unique",
 			"lvl": 72,
 			"mods": [
-				"+2 to Sorceress Skills",
-				"+2-3 to Storm Call (Sorceress Only)",
+				"+1 to All Skills",
+				"+3 to Sorceress Skills",
+				"+3 to Storm Call (Sorceress Only)",
 				"+20% Faster Cast Rate",
-				"+15-20% to Lightning Skill Damage",
-				"+50-60 to Mana",
-				"+98-148 Defense"
+				"+20-25% to Lightning Skill Damage",
+				"+60-70 to Mana",
+				"+122-180 Defense"
 			],
 			"name": "Stormcrown",
 			"req": 70,
@@ -2205,12 +2215,14 @@
 			"kind": "unique",
 			"lvl": 76,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Warlock Skills",
-				"+15% to Spell Damage",
-				"+60-70 to Mana",
-				"All Resistances +12-16",
-				"+15% Faster Cast Rate",
-				"Physical Damage Taken Reduced by 4-6%"
+				"+18-24% to Spell Damage",
+				"+70-80 to Mana",
+				"All Resistances +15-20",
+				"+20% Faster Cast Rate",
+				"Physical Damage Taken Reduced by 5-7%",
+				"+128-189 Defense"
 			],
 			"name": "Veil of the Hollow Moon",
 			"req": 74,
@@ -2236,12 +2248,14 @@
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Necromancer Skills",
-				"+2 to Legion of the Grave (Necromancer Only)",
-				"+60-70 to Life",
-				"+15-20% to Poison Skill Damage",
-				"All Resistances +10-15",
-				"+14-19% Faster Hit Recovery"
+				"+3 to Legion of the Grave (Necromancer Only)",
+				"+70-85 to Life",
+				"+20-25% to Poison Skill Damage",
+				"All Resistances +12-18",
+				"+14-19% Faster Hit Recovery",
+				"+45-63 to Mana"
 			],
 			"name": "Gaze of the Deathless",
 			"req": 78,
@@ -2267,12 +2281,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Ninja Skills",
-				"+2-3 to Shadow Clone (Ninja Only)",
-				"+25-35% Critical Hit Damage",
-				"+60-70 to Life",
-				"All Resistances +12-15",
-				"+38-52 to Mana"
+				"+3-4 to Shadow Clone (Ninja Only)",
+				"+35-45% Critical Hit Damage",
+				"+6-8% Critical Hit Chance",
+				"+70-85 to Life",
+				"All Resistances +15-18",
+				"+47-66 to Mana"
 			],
 			"name": "Face of Nothing",
 			"req": 82,
@@ -2296,12 +2312,14 @@
 			"kind": "unique",
 			"lvl": 86,
 			"mods": [
-				"+2 to All Skills",
-				"+60-80 to Life",
-				"Physical Damage Taken Reduced by 8%",
-				"All Resistances +15-20",
-				"25-40% Better Chance of Getting Magic Items",
-				"+39-53 to Mana"
+				"+3 to All Skills",
+				"+75-95 to Life",
+				"Physical Damage Taken Reduced by 10%",
+				"All Resistances +18-24",
+				"30-45% Better Chance of Getting Magic Items",
+				"+48-67 to Mana",
+				"+15-20% Faster Hit Recovery",
+				"+144-211 Defense"
 			],
 			"name": "Harbinger's Helm",
 			"req": 84,
@@ -2330,7 +2348,7 @@
 				"All Resistances +4-6",
 				"10% Better Chance of Getting Magic Items",
 				"+5-10% Faster Hit Recovery",
-				"+14-25 Defense"
+				"+15-27 Defense"
 			],
 			"name": "Rag of the Wanderer",
 			"req": 2,
@@ -2372,7 +2390,7 @@
 				"+20-30 to Life",
 				"+10% Faster Hit Recovery",
 				"Poison Resist +15%",
-				"+10-15 to Mana",
+				"+11-16 to Mana",
 				"Physical Damage Taken Reduced by 1-2%"
 			],
 			"name": "Hidebound Jerkin",
@@ -2415,8 +2433,8 @@
 				"+8 to Strength",
 				"Attacker Takes Damage of 8-12",
 				"+20-30 to Life",
-				"All Resistances +4-6",
-				"+12-17 to Mana"
+				"All Resistances +4-7",
+				"+13-19 to Mana"
 			],
 			"name": "Gutterknight's Coat",
 			"req": 10,
@@ -2503,8 +2521,8 @@
 				"Cold Resist +25%",
 				"+25-35 to Life",
 				"Physical Damage Taken Reduced by 3%",
-				"All Resistances +4-7",
-				"+14-20 to Mana"
+				"All Resistances +5-7",
+				"+16-23 to Mana"
 			],
 			"name": "Mail of the Drowned",
 			"req": 16,
@@ -2546,8 +2564,8 @@
 				"Poison Resist +25-30%",
 				"+30-40 to Life",
 				"+10% Faster Run/Walk",
-				"+16-23 to Mana",
-				"Physical Damage Taken Reduced by 2-3%"
+				"+19-27 to Mana",
+				"Physical Damage Taken Reduced by 2-4%"
 			],
 			"name": "Serpentscale",
 			"req": 22,
@@ -2592,7 +2610,7 @@
 				"+4% Critical Hit Chance",
 				"+10 to Dexterity",
 				"+25-35 to Life",
-				"All Resistances +5-8"
+				"All Resistances +6-9"
 			],
 			"name": "Cloak of Silent Steps",
 			"req": 28,
@@ -2636,7 +2654,7 @@
 				"Fire Resist +25%",
 				"+80-110 Defense",
 				"+30-40 to Life",
-				"Physical Damage Taken Reduced by 2-4%",
+				"Physical Damage Taken Reduced by 3-4%",
 				"+8-13% Faster Hit Recovery"
 			],
 			"name": "Breastplate of the Sun",
@@ -2681,8 +2699,8 @@
 				"+2 to Bonemail (Necromancer Only)",
 				"+30-40 to Life",
 				"Physical Damage Taken Reduced by 4%",
-				"All Resistances +6-8",
-				"+20-28 to Mana"
+				"All Resistances +6-10",
+				"+24-34 to Mana"
 			],
 			"name": "Bonewoven Shroud",
 			"req": 32,
@@ -2727,7 +2745,7 @@
 				"+12-15 to Dexterity",
 				"+10-15% Faster Run/Walk",
 				"+70-100 Defense",
-				"Physical Damage Taken Reduced by 3-4%"
+				"Physical Damage Taken Reduced by 3-5%"
 			],
 			"name": "Huntress's Second Skin",
 			"req": 38,
@@ -2772,7 +2790,7 @@
 				"All Resistances +10-12",
 				"+40-50 to Life",
 				"+15% Faster Hit Recovery",
-				"+61-94 Defense"
+				"+74-112 Defense"
 			],
 			"name": "Crusader's Oath",
 			"req": 40,
@@ -2810,7 +2828,7 @@
 				"+10-15 to Vitality",
 				"Replenish 4-6 Life per Second",
 				"Cold Resist +30%",
-				"All Resistances +6-9"
+				"All Resistances +7-11"
 			],
 			"name": "Hide of the Great Bear",
 			"req": 42,
@@ -2847,8 +2865,8 @@
 				"+120-160 Defense",
 				"Physical Damage Taken Reduced by 5%",
 				"+40-50 to Life",
-				"+24-34 to Mana",
-				"All Resistances +7-10"
+				"+29-41 to Mana",
+				"All Resistances +8-12"
 			],
 			"name": "Phalanx Hauberk",
 			"req": 44,
@@ -2882,12 +2900,12 @@
 			"lvl": 58,
 			"mods": [
 				"+1 to All Skills",
-				"+1 to Ninja Skills",
-				"+2 to Shadow Clone (Ninja Only)",
-				"3-5% Life Stolen per Hit",
-				"+10-20% Increased Attack Speed",
-				"All Resistances +10-20",
-				"+50-70 to Life"
+				"+3 to Ninja Skills",
+				"+3 to Shadow Clone (Ninja Only)",
+				"4-6% Life Stolen per Hit",
+				"+15-20% Increased Attack Speed",
+				"All Resistances +12-20",
+				"+60-80 to Life"
 			],
 			"name": "Robe of Shadows",
 			"req": 56,
@@ -2920,12 +2938,13 @@
 			"kind": "unique",
 			"lvl": 60,
 			"mods": [
-				"+2 to Sorceress Skills",
+				"+1 to All Skills",
+				"+3 to Sorceress Skills",
 				"+20% Faster Cast Rate",
-				"+60-70 to Mana",
-				"All Resistances +10-14",
-				"+10% to Spell Damage",
-				"+83-126 Defense"
+				"+70-80 to Mana",
+				"All Resistances +12-16",
+				"+15-20% to Spell Damage",
+				"+103-153 Defense"
 			],
 			"name": "Hierarch's Raiment",
 			"req": 58,
@@ -2958,12 +2977,13 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+2 to Warlock Skills",
-				"+2-3 to Drain Life (Warlock Only)",
-				"+4-6 Mana after each Kill",
-				"+50-60 to Life",
-				"+12% to Spell Damage",
-				"Physical Damage Taken Reduced by 4-6%"
+				"+1 to All Skills",
+				"+3 to Warlock Skills",
+				"+3 to Drain Life (Warlock Only)",
+				"+5-8 Mana after each Kill",
+				"+60-75 to Life",
+				"+15-20% to Spell Damage",
+				"Physical Damage Taken Reduced by 5-6%"
 			],
 			"name": "Coat of Hungering Dark",
 			"req": 62,
@@ -2994,12 +3014,13 @@
 			"kind": "unique",
 			"lvl": 72,
 			"mods": [
-				"+1 to All Skills",
-				"+200-260 Defense",
-				"Physical Damage Taken Reduced by 6-8%",
-				"All Resistances +12-16",
-				"+55-70 to Life",
-				"+34-46 to Mana"
+				"+2 to All Skills",
+				"+240-320 Defense",
+				"Physical Damage Taken Reduced by 8-10%",
+				"All Resistances +15-20",
+				"+70-90 to Life",
+				"+42-58 to Mana",
+				"+13-18% Faster Hit Recovery"
 			],
 			"name": "Gilded Bastion",
 			"req": 70,
@@ -3032,12 +3053,14 @@
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Viking Skills",
-				"+70-90 to Life",
-				"Physical Damage Taken Reduced by 8%",
+				"+85-110 to Life",
+				"Physical Damage Taken Reduced by 10%",
 				"+20% Faster Hit Recovery",
-				"+15-20 to Strength",
-				"+108-162 Defense"
+				"+20-25 to Strength",
+				"4-5% Life Stolen per Hit",
+				"+134-198 Defense"
 			],
 			"name": "Duskforged Plate",
 			"req": 78,
@@ -3063,12 +3086,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Sorceress Skills",
-				"+20-25% to Fire Skill Damage",
-				"+20% Faster Cast Rate",
-				"+70-80 to Mana",
-				"All Resistances +15-20",
-				"+14-19% Faster Hit Recovery"
+				"+25-35% to Fire Skill Damage",
+				"+25% Faster Cast Rate",
+				"+80-100 to Mana",
+				"All Resistances +18-24",
+				"+14-19% Faster Hit Recovery",
+				"+56-75 to Life"
 			],
 			"name": "Mantle of the Eternal Pyre",
 			"req": 82,
@@ -3094,12 +3119,14 @@
 			"kind": "unique",
 			"lvl": 86,
 			"mods": [
-				"+2 to All Skills",
-				"+1 to Necromancer Skills",
-				"+70-85 to Life",
-				"Poison Resist +30%",
-				"Physical Damage Taken Reduced by 6%",
-				"+39-53 to Mana"
+				"+3 to All Skills",
+				"+2 to Necromancer Skills",
+				"+85-100 to Life",
+				"Poison Resist +35%",
+				"Physical Damage Taken Reduced by 8%",
+				"+15-20% to Poison Skill Damage",
+				"+48-67 to Mana",
+				"All Resistances +12-17"
 			],
 			"name": "Ossuary Regalia",
 			"req": 84,
@@ -3125,12 +3152,14 @@
 			"kind": "unique",
 			"lvl": 90,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Spartan Skills",
-				"+2 to Legion's Charge (Spartan Only)",
-				"+250-320 Defense",
-				"All Resistances +18-22",
-				"+70-90 to Life",
-				"+40-55 to Mana"
+				"+3 to Legion's Charge (Spartan Only)",
+				"+300-380 Defense",
+				"All Resistances +20-25",
+				"+85-100 to Life",
+				"+50-70 to Mana",
+				"+15-20% Faster Hit Recovery"
 			],
 			"name": "Aegis of the Last Legion",
 			"req": 88,
@@ -3157,7 +3186,7 @@
 				"+10-20 to Life",
 				"+10% Faster Hit Recovery",
 				"Poison Resist +15%",
-				"+12-24 Defense",
+				"+13-24 Defense",
 				"All Resistances +3-5",
 				"Physical Damage Taken Reduced by 1-2%"
 			],
@@ -3202,7 +3231,7 @@
 				"+15 to Life",
 				"Physical Damage Taken Reduced by 1-2%",
 				"+6-11% Faster Hit Recovery",
-				"+10-14 to Mana"
+				"+10-15 to Mana"
 			],
 			"name": "Cinch of Embers",
 			"req": 4,
@@ -3243,8 +3272,8 @@
 				"+20-30 to Life",
 				"+3 Life after each Kill",
 				"+15-25 Defense",
-				"Physical Damage Taken Reduced by 1-3%",
-				"+11-16 to Mana",
+				"Physical Damage Taken Reduced by 2-3%",
+				"+12-18 to Mana",
 				"All Resistances +4-6"
 			],
 			"name": "Gutstrap",
@@ -3288,7 +3317,7 @@
 				"+25-40 Defense",
 				"Physical Damage Taken Reduced by 2-3%",
 				"+6-11% Faster Hit Recovery",
-				"All Resistances +4-6"
+				"All Resistances +4-7"
 			],
 			"name": "Girdle of the Mule",
 			"req": 12,
@@ -3330,7 +3359,7 @@
 				"+15% Faster Hit Recovery",
 				"All Resistances +5-8",
 				"+8 to Dexterity",
-				"+31-51 Defense",
+				"+37-58 Defense",
 				"Physical Damage Taken Reduced by 2-3%"
 			],
 			"name": "Sash of Shifting Sands",
@@ -3375,8 +3404,8 @@
 				"+10% Increased Attack Speed",
 				"+60-90 to Attack Rating",
 				"+10 to Dexterity",
-				"All Resistances +5-7",
-				"+16-22 to Mana"
+				"All Resistances +5-8",
+				"+18-26 to Mana"
 			],
 			"name": "Fletcher's Cord",
 			"req": 20,
@@ -3419,7 +3448,7 @@
 				"Physical Damage Taken Reduced by 3%",
 				"+20 to Mana",
 				"+8-13% Faster Hit Recovery",
-				"+41-65 Defense"
+				"+49-76 Defense"
 			],
 			"name": "Coil of the Serpent Queen",
 			"req": 24,
@@ -3462,7 +3491,7 @@
 				"+25-35 to Mana",
 				"All Resistances +6-8",
 				"+8-13% Faster Hit Recovery",
-				"+46-72 Defense"
+				"+56-85 Defense"
 			],
 			"name": "Vial-Bearer's Girdle",
 			"req": 28,
@@ -3504,8 +3533,8 @@
 				"Physical Damage Taken Reduced by 4%",
 				"+15% Faster Hit Recovery",
 				"Attacker Takes Damage of 15-20",
-				"+20-28 to Mana",
-				"All Resistances +6-8"
+				"+24-34 to Mana",
+				"All Resistances +6-10"
 			],
 			"name": "Chainwrap",
 			"req": 32,
@@ -3550,7 +3579,7 @@
 				"Poison Resist +25%",
 				"+30-40 to Life",
 				"+9-14% Faster Hit Recovery",
-				"+56-87 Defense"
+				"+68-103 Defense"
 			],
 			"name": "Bone Spine Girdle",
 			"req": 36,
@@ -3594,8 +3623,8 @@
 				"+40-50 to Life",
 				"+60-90 Defense",
 				"+10 to Vitality",
-				"Physical Damage Taken Reduced by 3-4%",
-				"All Resistances +6-9"
+				"Physical Damage Taken Reduced by 3-5%",
+				"All Resistances +7-11"
 			],
 			"name": "Ironclasp of the Legion",
 			"req": 42,
@@ -3632,8 +3661,8 @@
 				"All Resistances +8-12",
 				"+15% Faster Hit Recovery",
 				"+30-40 to Mana",
-				"+30-40 to Life",
-				"Physical Damage Taken Reduced by 3-5%"
+				"+35-48 to Life",
+				"Physical Damage Taken Reduced by 4-5%"
 			],
 			"name": "Sash of Vows",
 			"req": 46,
@@ -3670,8 +3699,8 @@
 				"2-3% Life Stolen per Hit",
 				"+12-15 to Strength",
 				"+40-50 to Life",
-				"+73-112 Defense",
-				"Physical Damage Taken Reduced by 3-5%"
+				"+90-135 Defense",
+				"Physical Damage Taken Reduced by 4-5%"
 			],
 			"name": "Wolfgut Belt",
 			"req": 50,
@@ -3704,12 +3733,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+1 to Ninja Skills",
-				"+15% Increased Attack Speed",
-				"+10% Faster Run/Walk",
-				"+4% Critical Hit Chance",
-				"+35-45 to Life",
-				"Physical Damage Taken Reduced by 3-5%"
+				"+1 to All Skills",
+				"+2 to Ninja Skills",
+				"+15-20% Increased Attack Speed",
+				"+15% Faster Run/Walk",
+				"+5-6% Critical Hit Chance",
+				"+45-55 to Life",
+				"Physical Damage Taken Reduced by 4-6%"
 			],
 			"name": "Obi of the Night",
 			"req": 54,
@@ -3742,12 +3772,13 @@
 			"kind": "unique",
 			"lvl": 60,
 			"mods": [
-				"+1 to Sorceress Skills",
-				"+15% Faster Cast Rate",
-				"+40-50 to Mana",
-				"All Resistances +8-10",
-				"Physical Damage Taken Reduced by 4-5%",
-				"+83-126 Defense"
+				"+1 to All Skills",
+				"+2 to Sorceress Skills",
+				"+15-20% Faster Cast Rate",
+				"+50-60 to Mana",
+				"All Resistances +10-14",
+				"+10-12% to Spell Damage",
+				"Physical Damage Taken Reduced by 4-6%"
 			],
 			"name": "Cincture of Sorcery",
 			"req": 58,
@@ -3780,12 +3811,13 @@
 			"kind": "unique",
 			"lvl": 62,
 			"mods": [
-				"+1 to Warlock Skills",
-				"+10% to Spell Damage",
-				"+40-50 to Mana",
-				"+40-50 to Life",
-				"+12-17% Faster Hit Recovery",
-				"+85-130 Defense"
+				"+1 to All Skills",
+				"+2 to Warlock Skills",
+				"+12-16% to Spell Damage",
+				"+50-60 to Mana",
+				"+50-60 to Life",
+				"+10% Faster Cast Rate",
+				"+12-17% Faster Hit Recovery"
 			],
 			"name": "Hexwoven Cord",
 			"req": 60,
@@ -3816,12 +3848,13 @@
 			"kind": "unique",
 			"lvl": 74,
 			"mods": [
-				"+20-25 to Strength",
-				"+60-70 to Life",
-				"Physical Damage Taken Reduced by 6%",
-				"+100-140 Defense",
-				"+13-18% Faster Hit Recovery",
-				"All Resistances +9-12"
+				"+2 to All Skills",
+				"+25-30 to Strength",
+				"+75-90 to Life",
+				"Physical Damage Taken Reduced by 8%",
+				"+140-180 Defense",
+				"+25-35% Enhanced Damage",
+				"+13-18% Faster Hit Recovery"
 			],
 			"name": "Titan's Girdle",
 			"req": 72,
@@ -3852,12 +3885,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
-				"Replenish 8-10 Life per Second",
-				"+60-70 to Life",
-				"+50-60 to Mana",
+				"+2 to All Skills",
+				"Replenish 10-14 Life per Second",
+				"+75-90 to Life",
+				"+60-75 to Mana",
 				"+20% Faster Hit Recovery",
-				"All Resistances +10-12",
-				"Physical Damage Taken Reduced by 4-6%"
+				"All Resistances +14-18",
+				"Physical Damage Taken Reduced by 5-7%",
+				"+131-193 Defense"
 			],
 			"name": "Belt of Endless Vials",
 			"req": 76,
@@ -3881,12 +3916,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
-				"+1 to All Skills",
-				"+60-75 to Life",
-				"Physical Damage Taken Reduced by 6-8%",
-				"Poison Resist +35%",
-				"Attacker Takes Damage of 30",
-				"+38-52 to Mana"
+				"+2 to All Skills",
+				"+75-90 to Life",
+				"Physical Damage Taken Reduced by 8-10%",
+				"Poison Resist +40%",
+				"Attacker Takes Damage of 40-60",
+				"All Resistances +12-15",
+				"+47-66 to Mana",
+				"+14-19% Faster Hit Recovery"
 			],
 			"name": "Spinecage",
 			"req": 82,
@@ -3910,12 +3947,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"35-50% Better Chance of Getting Magic Items",
-				"All Resistances +15-18",
-				"+60-75 to Life",
-				"+15% Faster Run/Walk",
-				"+39-54 to Mana",
-				"Physical Damage Taken Reduced by 5-7%"
+				"+2 to All Skills",
+				"40-60% Better Chance of Getting Magic Items",
+				"All Resistances +18-24",
+				"+75-90 to Life",
+				"+20% Faster Run/Walk",
+				"+49-69 to Mana",
+				"Physical Damage Taken Reduced by 6-8%",
+				"+147-216 Defense"
 			],
 			"name": "Gilded Cord of Kings",
 			"req": 86,
@@ -3985,9 +4024,9 @@
 				"+10% Increased Attack Speed",
 				"+5 to Dexterity",
 				"+15 to Mana",
-				"+10-15 to Life",
-				"All Resistances +3-6",
-				"+27-52 to Attack Rating"
+				"+11-16 to Life",
+				"All Resistances +4-6",
+				"+30-56 to Attack Rating"
 			],
 			"name": "Silkspinner Wraps",
 			"req": 4,
@@ -4029,7 +4068,7 @@
 				"Adds 2-4 to 5-8 Fire Damage",
 				"+15-20 to Life",
 				"+6-11% Increased Attack Speed",
-				"+33-61 to Attack Rating",
+				"+38-68 to Attack Rating",
 				"All Resistances +4-6"
 			],
 			"name": "Hands of the Pyre",
@@ -4071,9 +4110,9 @@
 				"+3% Critical Hit Chance",
 				"+10% Increased Attack Speed",
 				"+20-25 to Life",
-				"All Resistances +4-7",
-				"1-3% Life Stolen per Hit",
-				"+42-75 to Attack Rating"
+				"All Resistances +5-7",
+				"2-3% Life Stolen per Hit",
+				"+50-87 to Attack Rating"
 			],
 			"name": "Gauntlets of the Hangman",
 			"req": 14,
@@ -4115,8 +4154,8 @@
 				"+60-90 to Attack Rating",
 				"+20-30 Defense",
 				"+7-12% Increased Attack Speed",
-				"All Resistances +4-7",
-				"1-3% Life Stolen per Hit"
+				"All Resistances +5-8",
+				"2-3% Life Stolen per Hit"
 			],
 			"name": "Ashgrip",
 			"req": 18,
@@ -4160,8 +4199,8 @@
 				"+8-12% to Cold Skill Damage",
 				"+10% Faster Cast Rate",
 				"+20-30 to Mana",
-				"+19-26 to Life",
-				"+54-94 to Attack Rating"
+				"+21-30 to Life",
+				"+67-112 to Attack Rating"
 			],
 			"name": "Fingers of Frost",
 			"req": 22,
@@ -4205,8 +4244,8 @@
 				"+2 to Aimed Shot (Amazon Only)",
 				"+15% Increased Attack Speed",
 				"+10 to Dexterity",
-				"+3-4% Critical Hit Chance",
-				"+59-104 to Attack Rating"
+				"+3-5% Critical Hit Chance",
+				"+75-125 to Attack Rating"
 			],
 			"name": "Bowyer's Grips",
 			"req": 26,
@@ -4251,7 +4290,7 @@
 				"+10% to Poison Skill Damage",
 				"+25-35 to Mana",
 				"2-3% Life Stolen per Hit",
-				"All Resistances +6-8"
+				"All Resistances +6-10"
 			],
 			"name": "Bone Talons",
 			"req": 32,
@@ -4295,8 +4334,8 @@
 				"+15% Increased Attack Speed",
 				"+100-140 to Attack Rating",
 				"+30 to Life",
-				"2-3% Life Stolen per Hit",
-				"All Resistances +6-9"
+				"2-4% Life Stolen per Hit",
+				"All Resistances +7-11"
 			],
 			"name": "Spartan Vambraces",
 			"req": 38,
@@ -4340,8 +4379,8 @@
 				"+2 to Hundred Fists (Ninja Only)",
 				"+15-20% Increased Attack Speed",
 				"Adds 1-3 to 15-25 Lightning Damage",
-				"+3-5% Critical Hit Chance",
-				"+83-141 to Attack Rating"
+				"+4-5% Critical Hit Chance",
+				"+107-175 to Attack Rating"
 			],
 			"name": "Thunder Fists",
 			"req": 42,
@@ -4375,9 +4414,9 @@
 				"+15-20 to Strength",
 				"+15-20% Critical Hit Damage",
 				"+40-50 to Life",
-				"+92-156 to Attack Rating",
-				"2-4% Life Stolen per Hit",
-				"All Resistances +7-10"
+				"+119-194 to Attack Rating",
+				"3-4% Life Stolen per Hit",
+				"All Resistances +8-12"
 			],
 			"name": "Grip of the Colossus",
 			"req": 48,
@@ -4414,7 +4453,7 @@
 				"+2-3 to Righteous Strike (Paladin Only)",
 				"All Resistances +8-10",
 				"2-3% Life Stolen per Hit",
-				"+32-42 to Life",
+				"+38-51 to Life",
 				"+11-16% Increased Attack Speed"
 			],
 			"name": "Hands of Mercy",
@@ -4448,12 +4487,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+1 to Viking Skills",
-				"4-5% Life Stolen per Hit",
+				"+1 to All Skills",
+				"+2 to Viking Skills",
+				"5-6% Life Stolen per Hit",
 				"+20% Increased Attack Speed",
-				"+10 to Strength",
-				"+4-5% Critical Hit Chance",
-				"+34-45 to Life"
+				"+12-15 to Strength",
+				"+20-30% Enhanced Damage",
+				"+4-6% Critical Hit Chance"
 			],
 			"name": "Blood-Soaked Wraps",
 			"req": 54,
@@ -4486,12 +4526,13 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+1 to Warlock Skills",
-				"+2-3 to Hex of Weakness (Warlock Only)",
-				"+15% Faster Cast Rate",
-				"+8% to Spell Damage",
-				"+35-46 to Life",
-				"+4-6% Critical Hit Chance"
+				"+1 to All Skills",
+				"+2 to Warlock Skills",
+				"+3 to Hex of Weakness (Warlock Only)",
+				"+15-20% Faster Cast Rate",
+				"+10-14% to Spell Damage",
+				"+41-56 to Life",
+				"+5-6% Critical Hit Chance"
 			],
 			"name": "Witchfingers",
 			"req": 56,
@@ -4516,18 +4557,25 @@
 		{
 			"base": "Bone Gauntlets",
 			"btype": "gloves",
-			"classes": [],
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
 			"icon": "icons/u_talons_of_the_crow_mother.png",
 			"id": "talons_of_the_crow_mother",
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
-				"+6-8% Critical Hit Chance",
+				"+1 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+8-10% Critical Hit Chance",
 				"+20% Increased Attack Speed",
-				"+15 to Dexterity",
-				"+40-50 to Life",
-				"+115-193 to Attack Rating",
-				"All Resistances +8-12"
+				"+15-20 to Dexterity",
+				"+50-60 to Life",
+				"+151-244 to Attack Rating"
 			],
 			"name": "Talons of the Crow Mother",
 			"req": 64,
@@ -4560,12 +4608,13 @@
 			"kind": "unique",
 			"lvl": 74,
 			"mods": [
-				"+2 to Amazon Skills",
-				"+2-3 to Thunder Spear (Amazon Only)",
+				"+1 to All Skills",
+				"+3 to Amazon Skills",
+				"+3 to Thunder Spear (Amazon Only)",
 				"+20% Increased Attack Speed",
 				"Lightning Resist +30%",
-				"3-4% Life Stolen per Hit",
-				"All Resistances +9-12"
+				"+15-20% to Lightning Skill Damage",
+				"3-5% Life Stolen per Hit"
 			],
 			"name": "Stormgrasp",
 			"req": 72,
@@ -4596,12 +4645,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
-				"+1 to All Skills",
-				"+60-70 to Life",
-				"All Resistances +12-15",
+				"+2 to All Skills",
+				"+70-85 to Life",
+				"All Resistances +15-20",
 				"+20% Faster Hit Recovery",
-				"+132-222 to Attack Rating",
-				"+14-19% Increased Attack Speed"
+				"+10% Increased Attack Speed",
+				"+176-282 to Attack Rating",
+				"+5-7% Critical Hit Chance",
+				"4-5% Life Stolen per Hit"
 			],
 			"name": "Hand of the Martyr",
 			"req": 76,
@@ -4627,12 +4678,14 @@
 			"kind": "unique",
 			"lvl": 82,
 			"mods": [
-				"+2 to Paladin Skills",
-				"+6% Critical Hit Chance",
+				"+1 to All Skills",
+				"+3 to Paladin Skills",
+				"+8% Critical Hit Chance",
 				"+20% Increased Attack Speed",
-				"+55-65 to Life",
-				"Adds 8-12 to 20-28 Physical Damage",
-				"+138-231 to Attack Rating"
+				"+65-80 to Life",
+				"Adds 12-18 to 28-40 Physical Damage",
+				"+184-295 to Attack Rating",
+				"All Resistances +11-17"
 			],
 			"name": "Gauntlets of the Ninth Bell",
 			"req": 80,
@@ -4658,12 +4711,14 @@
 			"kind": "unique",
 			"lvl": 86,
 			"mods": [
+				"+2 to All Skills",
 				"+2 to Ninja Skills",
-				"+30-40% Critical Hit Damage",
+				"+40-50% Critical Hit Damage",
 				"+20% Increased Attack Speed",
-				"4% Life Stolen per Hit",
-				"+48-63 to Life",
-				"+144-241 to Attack Rating"
+				"5-6% Life Stolen per Hit",
+				"+6% Critical Hit Chance",
+				"+58-77 to Life",
+				"+192-307 to Attack Rating"
 			],
 			"name": "Shadowtouch",
 			"req": 84,
@@ -4689,12 +4744,14 @@
 			"kind": "unique",
 			"lvl": 90,
 			"mods": [
-				"+2 to Necromancer Skills",
-				"+3 to Raise Dead (Necromancer Only)",
-				"4% Mana Stolen per Hit",
-				"+60-70 to Mana",
-				"All Resistances +15",
-				"+50-65 to Life"
+				"+2 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3-4 to Raise Dead (Necromancer Only)",
+				"5% Mana Stolen per Hit",
+				"+70-85 to Mana",
+				"All Resistances +18",
+				"+60-80 to Life",
+				"+6-8% Critical Hit Chance"
 			],
 			"name": "Grasp of the Lich",
 			"req": 88,
@@ -4722,7 +4779,7 @@
 				"+10-15 to Life",
 				"Poison Resist +10%",
 				"All Resistances +3-5",
-				"+12-24 Defense",
+				"+13-24 Defense",
 				"5-11% Better Chance of Getting Magic Items"
 			],
 			"name": "Muddy Treads",
@@ -4764,8 +4821,8 @@
 				"+15% Faster Run/Walk",
 				"+10% Faster Hit Recovery",
 				"All Resistances +3-5",
-				"+10-15 to Life",
-				"+16-29 Defense",
+				"+11-16 to Life",
+				"+18-31 Defense",
 				"6-12% Better Chance of Getting Magic Items"
 			],
 			"name": "Pilgrim's Sandals",
@@ -4807,7 +4864,7 @@
 				"Fire Resist +25%",
 				"+10% Faster Run/Walk",
 				"+15-20 to Life",
-				"+21-36 Defense",
+				"+24-40 Defense",
 				"+6-11% Faster Hit Recovery",
 				"7-13% Better Chance of Getting Magic Items"
 			],
@@ -4852,7 +4909,7 @@
 				"+20-30 Defense",
 				"Replenish 2 Life per Second",
 				"+7-12% Faster Hit Recovery",
-				"All Resistances +4-6"
+				"All Resistances +4-7"
 			],
 			"name": "Mirewalkers",
 			"req": 13,
@@ -4893,8 +4950,8 @@
 				"+20% Faster Run/Walk",
 				"+8 to Dexterity",
 				"15-20% Better Chance of Getting Magic Items",
-				"+33-54 Defense",
-				"All Resistances +4-7",
+				"+40-63 Defense",
+				"All Resistances +5-8",
 				"+7-12% Faster Hit Recovery"
 			],
 			"name": "Silent Steps",
@@ -4938,7 +4995,7 @@
 				"+10% Faster Run/Walk",
 				"+20-25 to Life",
 				"+8-13% Faster Hit Recovery",
-				"All Resistances +5-7"
+				"All Resistances +5-9"
 			],
 			"name": "Greaves of the Watch",
 			"req": 23,
@@ -5025,8 +5082,8 @@
 				"+25-35 to Mana",
 				"All Resistances +6-8",
 				"15-20% Better Chance of Getting Magic Items",
-				"+24-32 to Life",
-				"+52-81 Defense"
+				"+28-38 to Life",
+				"+63-96 Defense"
 			],
 			"name": "Boots of the Forsaken Road",
 			"req": 33,
@@ -5115,7 +5172,7 @@
 				"+15% Faster Run/Walk",
 				"+70-100 Defense",
 				"+15% Faster Hit Recovery",
-				"+28-38 to Life",
+				"+33-45 to Life",
 				"15-24% Better Chance of Getting Magic Items"
 			],
 			"name": "Hoplite Greaves",
@@ -5151,7 +5208,7 @@
 				"+20% Faster Run/Walk",
 				"+40-45 to Life",
 				"Attacker Takes Damage of 15",
-				"+68-104 Defense",
+				"+84-126 Defense",
 				"+10-15% Faster Hit Recovery"
 			],
 			"name": "Frostbite Greaves",
@@ -5187,8 +5244,8 @@
 				"+20% Faster Hit Recovery",
 				"+12 to Dexterity",
 				"All Resistances +6-8",
-				"+73-112 Defense",
-				"+32-42 to Life"
+				"+90-135 Defense",
+				"+38-51 to Life"
 			],
 			"name": "Windstriders",
 			"req": 50,
@@ -5221,11 +5278,12 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+1 to Paladin Skills",
-				"+20% Faster Run/Walk",
-				"All Resistances +10-12",
-				"+40-50 to Life",
-				"+78-119 Defense",
+				"+1 to All Skills",
+				"+2 to Paladin Skills",
+				"+25% Faster Run/Walk",
+				"All Resistances +12-15",
+				"+50-60 to Life",
+				"+97-144 Defense",
 				"17-29% Better Chance of Getting Magic Items"
 			],
 			"name": "Treads of the Pilgrim Saint",
@@ -5259,12 +5317,13 @@
 			"kind": "unique",
 			"lvl": 60,
 			"mods": [
-				"+1 to Sorceress Skills",
-				"+20% Faster Run/Walk",
-				"+10% Faster Cast Rate",
+				"+1 to All Skills",
+				"+2 to Sorceress Skills",
+				"+25% Faster Run/Walk",
+				"+10-15% Faster Cast Rate",
 				"Lightning Resist +30%",
-				"+40 to Mana",
-				"+36-47 to Life"
+				"+50 to Mana",
+				"+42-57 to Life"
 			],
 			"name": "Stormstep",
 			"req": 58,
@@ -5297,12 +5356,13 @@
 			"kind": "unique",
 			"lvl": 62,
 			"mods": [
-				"+1 to Viking Skills",
+				"+1 to All Skills",
+				"+2 to Viking Skills",
 				"+25% Faster Run/Walk",
-				"+45-55 to Life",
+				"+55-65 to Life",
 				"+15% Faster Hit Recovery",
-				"All Resistances +8-11",
-				"19-31% Better Chance of Getting Magic Items"
+				"+10% Increased Attack Speed",
+				"All Resistances +9-14"
 			],
 			"name": "Wolfrun Boots",
 			"req": 60,
@@ -5335,12 +5395,13 @@
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
-				"+1 to Ninja Skills",
+				"+1 to All Skills",
+				"+2 to Ninja Skills",
 				"+30% Faster Run/Walk",
-				"+5% Critical Hit Chance",
-				"+15 to Dexterity",
+				"+5-7% Critical Hit Chance",
+				"+15-20 to Dexterity",
 				"20-32% Better Chance of Getting Magic Items",
-				"All Resistances +8-12"
+				"All Resistances +10-14"
 			],
 			"name": "Tabi of the Unseen",
 			"req": 64,
@@ -5371,11 +5432,13 @@
 			"kind": "unique",
 			"lvl": 76,
 			"mods": [
+				"+2 to All Skills",
 				"+30% Faster Run/Walk",
 				"Fire Resist +40%",
-				"+60-70 to Life",
-				"+120-160 Defense",
-				"All Resistances +9-13",
+				"+70-85 to Life",
+				"+150-200 Defense",
+				"+20-30% Enhanced Damage",
+				"All Resistances +11-16",
 				"22-35% Better Chance of Getting Magic Items"
 			],
 			"name": "Hellstride",
@@ -5400,12 +5463,14 @@
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
-				"+1 to All Skills",
-				"+25% Faster Run/Walk",
-				"All Resistances +12-15",
-				"+50-60 to Life",
-				"+108-162 Defense",
-				"+14-19% Faster Hit Recovery"
+				"+2 to All Skills",
+				"+30% Faster Run/Walk",
+				"All Resistances +15-20",
+				"+60-75 to Life",
+				"+134-198 Defense",
+				"+14-19% Faster Hit Recovery",
+				"23-37% Better Chance of Getting Magic Items",
+				"Replenish 5-8 Life per Second"
 			],
 			"name": "Ashen Wanderers",
 			"req": 78,
@@ -5431,12 +5496,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
+				"+2 to All Skills",
 				"+2 to Warlock Skills",
 				"+25% Faster Run/Walk",
-				"+12% to Spell Damage",
-				"+60-70 to Mana",
-				"+55-65 to Life",
-				"+14-19% Faster Hit Recovery"
+				"+15-20% to Spell Damage",
+				"+70-80 to Mana",
+				"+65-75 to Life",
+				"+14-19% Faster Hit Recovery",
+				"All Resistances +11-17"
 			],
 			"name": "Doomsteps",
 			"req": 82,
@@ -5460,12 +5527,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
+				"+2 to All Skills",
 				"+35% Faster Run/Walk",
-				"30-45% Better Chance of Getting Magic Items",
+				"35-50% Better Chance of Getting Magic Items",
 				"+20% Faster Hit Recovery",
-				"+60-70 to Life",
-				"All Resistances +12-15",
-				"+118-176 Defense"
+				"+70-85 to Life",
+				"All Resistances +15-18",
+				"+147-216 Defense",
+				"Replenish 6-9 Life per Second"
 			],
 			"name": "The Long Night's March",
 			"req": 86,
@@ -5492,9 +5561,9 @@
 				"Adds 2-4 to 5-8 Fire Damage",
 				"Fire Resist +20%",
 				"+10-15 to Mana",
-				"+26-49 to Attack Rating",
-				"All Resistances +3-5",
-				"+10-14 to Life"
+				"+28-53 to Attack Rating",
+				"All Resistances +3-6",
+				"+10-15 to Life"
 			],
 			"name": "Ember Signet",
 			"req": 3,
@@ -5535,7 +5604,7 @@
 				"15-20% Better Chance of Getting Magic Items",
 				"+15-20 to Life",
 				"+5 to Dexterity",
-				"+11-16 to Mana",
+				"+12-18 to Mana",
 				"All Resistances +4-6",
 				"+6-11% Faster Cast Rate"
 			],
@@ -5578,9 +5647,9 @@
 				"Cold Resist +25%",
 				"Adds 2-4 to 6-9 Cold Damage",
 				"+20 to Life",
-				"+13-19 to Mana",
-				"All Resistances +4-7",
-				"+42-75 to Attack Rating"
+				"+15-22 to Mana",
+				"All Resistances +5-7",
+				"+50-87 to Attack Rating"
 			],
 			"name": "Frostbound Loop",
 			"req": 14,
@@ -5621,9 +5690,9 @@
 				"3-4% Life Stolen per Hit",
 				"+60-80 to Attack Rating",
 				"+8 to Strength",
-				"+19-26 to Life",
+				"+21-30 to Life",
 				"10-18% Better Chance of Getting Magic Items",
-				"+16-23 to Mana"
+				"+19-27 to Mana"
 			],
 			"name": "The Widow's Band",
 			"req": 22,
@@ -5665,8 +5734,8 @@
 				"Lightning Resist +25%",
 				"+25-30 to Mana",
 				"+8-10% to Lightning Skill Damage",
-				"All Resistances +5-8",
-				"+65-113 to Attack Rating"
+				"All Resistances +6-10",
+				"+83-138 to Attack Rating"
 			],
 			"name": "Eye of the Storm",
 			"req": 30,
@@ -5750,7 +5819,7 @@
 				"+1 to All Skills",
 				"+30-40 to Mana",
 				"All Resistances +6-8",
-				"+89-151 to Attack Rating",
+				"+115-188 to Attack Rating",
 				"+10-15% Faster Cast Rate",
 				"16-26% Better Chance of Getting Magic Items"
 			],
@@ -5792,12 +5861,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+1 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
+				"+1 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
 				"+10% Faster Cast Rate",
-				"+30-40 to Mana",
-				"+30-40 to Life",
+				"+35-45 to Mana",
+				"+35-45 to Life",
 				"17-29% Better Chance of Getting Magic Items",
-				"All Resistances +7-11"
+				"All Resistances +9-13"
 			],
 			"name": "Coil of Whispers",
 			"req": 54,
@@ -5822,18 +5892,25 @@
 		{
 			"base": "Ring",
 			"btype": "ring",
-			"classes": [],
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
 			"icon": "icons/u_ring_of_the_ninth_bell.png",
 			"id": "ring_of_the_ninth_bell",
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+5-6% Critical Hit Chance",
-				"+120-160 to Attack Rating",
-				"+5-8 to All Attributes",
-				"+30-40 to Life",
-				"All Resistances +8-11",
-				"+31-42 to Mana"
+				"+1 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+6-8% Critical Hit Chance",
+				"+150-200 to Attack Rating",
+				"+8-10 to All Attributes",
+				"+35-45 to Life",
+				"+10% Increased Attack Speed"
 			],
 			"name": "Ring of the Ninth Bell",
 			"req": 62,
@@ -5858,18 +5935,24 @@
 		{
 			"base": "Ring",
 			"btype": "ring",
-			"classes": [],
+			"classes": [
+				"sorceress",
+				"warlock",
+				"necromancer",
+				"paladin"
+			],
 			"icon": "icons/u_band_of_ruin.png",
 			"id": "band_of_ruin",
 			"kind": "unique",
 			"lvl": 72,
 			"mods": [
+				"+1 to All Skills",
+				"+2 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
 				"+10% Faster Cast Rate",
-				"+10-12% to Spell Damage",
-				"+4-6 Mana after each Kill",
-				"All Resistances +10",
-				"+42-54 to Life",
-				"21-34% Better Chance of Getting Magic Items"
+				"+15-20% to Spell Damage",
+				"+5-7 Mana after each Kill",
+				"All Resistances +12",
+				"+49-66 to Life"
 			],
 			"name": "Band of Ruin",
 			"req": 70,
@@ -5900,12 +5983,14 @@
 			"kind": "unique",
 			"lvl": 82,
 			"mods": [
-				"+1 to All Skills",
-				"+40-50 to Life",
-				"All Resistances +10-15",
-				"20-30% Better Chance of Getting Magic Items",
-				"+37-51 to Mana",
-				"+14-19% Faster Cast Rate"
+				"+2 to All Skills",
+				"+50-60 to Life",
+				"All Resistances +15-20",
+				"25-35% Better Chance of Getting Magic Items",
+				"+10% Faster Hit Recovery",
+				"+46-65 to Mana",
+				"+14-19% Faster Cast Rate",
+				"+184-295 to Attack Rating"
 			],
 			"name": "The Last Promise",
 			"req": 80,
@@ -5923,18 +6008,133 @@
 		{
 			"base": "Ring",
 			"btype": "ring",
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
+			"icon": "icons/u_bloodbound_seal.png",
+			"id": "bloodbound_seal",
+			"kind": "unique",
+			"lvl": 76,
+			"mods": [
+				"+1 to All Skills",
+				"+3 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"5-6% Life Stolen per Hit",
+				"+6-8% Critical Hit Chance",
+				"+25-40% Enhanced Damage",
+				"+200-300 to Attack Rating",
+				"+43-61 to Mana",
+				"All Resistances +11-16"
+			],
+			"name": "Bloodbound Seal",
+			"req": 74,
+			"slot": "ring",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Ring",
+			"btype": "ring",
+			"classes": [
+				"sorceress",
+				"warlock",
+				"necromancer",
+				"paladin"
+			],
+			"icon": "icons/u_eye_of_the_void_seer.png",
+			"id": "eye_of_the_void_seer",
+			"kind": "unique",
+			"lvl": 80,
+			"mods": [
+				"+1 to All Skills",
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+18-24% to Spell Damage",
+				"+15% Faster Cast Rate",
+				"4-5% Mana Stolen per Hit",
+				"+40-50 to Life",
+				"+180-289 to Attack Rating",
+				"All Resistances +11-17"
+			],
+			"name": "Eye of the Void Seer",
+			"req": 78,
+			"slot": "ring",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Ring",
+			"btype": "ring",
 			"classes": [],
+			"icon": "icons/u_hellforged_loop.png",
+			"id": "hellforged_loop",
+			"kind": "unique",
+			"lvl": 90,
+			"mods": [
+				"+3 to All Skills",
+				"+50-70 to Life",
+				"All Resistances +15-20",
+				"+10% Faster Cast Rate",
+				"+10% Increased Attack Speed",
+				"+200-320 to Attack Rating",
+				"+50-70 to Mana",
+				"25-40% Better Chance of Getting Magic Items"
+			],
+			"name": "Hellforged Loop",
+			"req": 88,
+			"slot": "ring",
+			"where": [
+				{
+					"act": 3,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 90,
+					"zone": "Serpent Temple"
+				}
+			]
+		},
+		{
+			"base": "Ring",
+			"btype": "ring",
+			"classes": [
+				"paladin",
+				"amazon",
+				"sorceress",
+				"viking",
+				"spartan",
+				"warlock",
+				"necromancer",
+				"ninja"
+			],
 			"icon": "icons/u_signet_of_the_pale_king.png",
 			"id": "signet_of_the_pale_king",
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"+1 to All Skills",
-				"+10% Increased Attack Speed",
-				"+10% Faster Cast Rate",
-				"4% Life Stolen per Hit",
-				"+40-50 to Life",
-				"+8-10 to All Attributes"
+				"+2 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
+				"+15% Increased Attack Speed",
+				"+15% Faster Cast Rate",
+				"5% Life Stolen per Hit",
+				"+50-60 to Life",
+				"+10-12 to All Attributes",
+				"25-39% Better Chance of Getting Magic Items"
 			],
 			"name": "Signet of the Pale King",
 			"req": 86,
@@ -5962,8 +6162,8 @@
 				"All Resistances +4-6",
 				"10% Better Chance of Getting Magic Items",
 				"+5-10% Faster Cast Rate",
-				"+24-47 to Attack Rating",
-				"+9-13 to Mana"
+				"+26-49 to Attack Rating",
+				"+9-14 to Mana"
 			],
 			"name": "Locket of the Lost Child",
 			"req": 2,
@@ -6007,7 +6207,7 @@
 				"+20-25 to Mana",
 				"Poison Resist +15%",
 				"+6-11% Faster Cast Rate",
-				"+33-61 to Attack Rating",
+				"+38-68 to Attack Rating",
 				"7-13% Better Chance of Getting Magic Items"
 			],
 			"name": "Witch-Knot",
@@ -6049,8 +6249,8 @@
 				"Fire Resist +25%",
 				"+20-25 to Life",
 				"+20-30 Defense",
-				"+13-19 to Mana",
-				"All Resistances +4-7",
+				"+15-22 to Mana",
+				"All Resistances +5-7",
 				"8-15% Better Chance of Getting Magic Items"
 			],
 			"name": "Ashen Talisman",
@@ -6096,7 +6296,7 @@
 				"+60-90 to Attack Rating",
 				"+3% Critical Hit Chance",
 				"10-17% Better Chance of Getting Magic Items",
-				"All Resistances +5-7"
+				"All Resistances +5-8"
 			],
 			"name": "Eye of the Crow Mother",
 			"req": 20,
@@ -6137,9 +6337,9 @@
 				"Attacker Takes Damage of 20-30",
 				"+25-35 to Life",
 				"Physical Damage Taken Reduced by 3%",
-				"+62-108 to Attack Rating",
+				"+79-131 to Attack Rating",
 				"+8-13% Faster Cast Rate",
-				"All Resistances +5-8"
+				"All Resistances +6-9"
 			],
 			"name": "Choker of Thorns",
 			"req": 28,
@@ -6232,7 +6432,7 @@
 				"+30-50 to Mana",
 				"+30-50 to Life",
 				"All Resistances +5-10",
-				"+92-156 to Attack Rating"
+				"+119-194 to Attack Rating"
 			],
 			"name": "The Lost Pendant",
 			"req": 48,
@@ -6259,6 +6459,7 @@
 			"btype": "amulet",
 			"classes": [
 				"paladin",
+				"amazon",
 				"viking",
 				"spartan",
 				"ninja"
@@ -6268,10 +6469,11 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+2 to [random class] Skills (one of Paladin, Viking, Spartan, Ninja)",
-				"+10-15 to Strength",
-				"+40-50 to Life",
-				"Physical Damage Taken Reduced by 4%",
+				"+1 to All Skills",
+				"+3 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+15-20 to Strength",
+				"+50-60 to Life",
+				"Physical Damage Taken Reduced by 5%",
 				"+11-16% Faster Cast Rate",
 				"17-29% Better Chance of Getting Magic Items"
 			],
@@ -6306,10 +6508,11 @@
 			"kind": "unique",
 			"lvl": 60,
 			"mods": [
-				"+2 to Viking Skills",
-				"3-4% Life Stolen per Hit",
-				"+10% Increased Attack Speed",
-				"+40-50 to Life",
+				"+1 to All Skills",
+				"+3 to Viking Skills",
+				"4-5% Life Stolen per Hit",
+				"+15% Increased Attack Speed",
+				"+50-60 to Life",
 				"+12-17% Faster Cast Rate",
 				"18-30% Better Chance of Getting Magic Items"
 			],
@@ -6337,25 +6540,22 @@
 			"base": "Amulet",
 			"btype": "amulet",
 			"classes": [
-				"paladin",
-				"amazon",
 				"sorceress",
-				"viking",
-				"spartan",
 				"warlock",
 				"necromancer",
-				"ninja"
+				"paladin"
 			],
 			"icon": "icons/u_sigil_of_the_void.png",
 			"id": "sigil_of_the_void",
 			"kind": "unique",
 			"lvl": 70,
 			"mods": [
-				"+2 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
-				"+12% to Spell Damage",
-				"All Resistances +10-12",
-				"+40-50 to Mana",
-				"+41-53 to Life",
+				"+1 to All Skills",
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+15-20% to Spell Damage",
+				"All Resistances +12-15",
+				"+50-60 to Mana",
+				"+48-65 to Life",
 				"21-33% Better Chance of Getting Magic Items"
 			],
 			"name": "Sigil of the Void",
@@ -6381,18 +6581,93 @@
 		{
 			"base": "Amulet",
 			"btype": "amulet",
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
+			"icon": "icons/u_warlords_torc.png",
+			"id": "warlords_torc",
+			"kind": "unique",
+			"lvl": 78,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+30-50% Enhanced Damage",
+				"+25-35% Critical Hit Damage",
+				"4-5% Life Stolen per Hit",
+				"+50-60 to Life",
+				"+176-282 to Attack Rating",
+				"22-36% Better Chance of Getting Magic Items"
+			],
+			"name": "Warlord's Torc",
+			"req": 76,
+			"slot": "amulet",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Amulet",
+			"btype": "amulet",
+			"classes": [
+				"sorceress",
+				"warlock",
+				"necromancer",
+				"paladin"
+			],
+			"icon": "icons/u_pendant_of_the_pale_archmage.png",
+			"id": "pendant_of_the_pale_archmage",
+			"kind": "unique",
+			"lvl": 84,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+20-25% to Spell Damage",
+				"+15-20% Faster Cast Rate",
+				"+60-80 to Mana",
+				"All Resistances +12-15",
+				"24-38% Better Chance of Getting Magic Items",
+				"+188-301 to Attack Rating"
+			],
+			"name": "Pendant of the Pale Archmage",
+			"req": 82,
+			"slot": "amulet",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 84,
+					"zone": "Saltglass Flats"
+				}
+			]
+		},
+		{
+			"base": "Amulet",
+			"btype": "amulet",
 			"classes": [],
 			"icon": "icons/u_star_of_the_deep.png",
 			"id": "star_of_the_deep",
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
-				"+2 to All Skills",
-				"+10% Faster Cast Rate",
-				"All Resistances +15-20",
-				"+50-60 to Life",
+				"+3 to All Skills",
+				"+15% Faster Cast Rate",
+				"All Resistances +18-24",
+				"+60-75 to Life",
 				"23-37% Better Chance of Getting Magic Items",
-				"+36-50 to Mana"
+				"+45-63 to Mana",
+				"+180-289 to Attack Rating",
+				"Replenish 5-8 Life per Second"
 			],
 			"name": "Star of the Deep",
 			"req": 78,
@@ -6410,18 +6685,29 @@
 		{
 			"base": "Amulet",
 			"btype": "amulet",
-			"classes": [],
+			"classes": [
+				"paladin",
+				"amazon",
+				"sorceress",
+				"viking",
+				"spartan",
+				"warlock",
+				"necromancer",
+				"ninja"
+			],
 			"icon": "icons/u_ember_of_the_first_fire.png",
 			"id": "ember_of_the_first_fire",
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"+1 to All Skills",
-				"+10-15 to All Attributes",
-				"+60-70 to Life",
-				"All Resistances +15-20",
-				"25-35% Better Chance of Getting Magic Items",
-				"+147-245 to Attack Rating"
+				"+2 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
+				"+12-18 to All Attributes",
+				"+70-85 to Life",
+				"All Resistances +18-24",
+				"30-40% Better Chance of Getting Magic Items",
+				"+196-314 to Attack Rating",
+				"+15-20% Faster Cast Rate"
 			],
 			"name": "Ember of the First Fire",
 			"req": 86,
@@ -6450,7 +6736,7 @@
 				"+40-60 to Attack Rating",
 				"+2 Life after each Kill",
 				"1-2% Life Stolen per Hit",
-				"All Resistances +3-6"
+				"All Resistances +4-6"
 			],
 			"name": "Mourning Star",
 			"req": 4,
@@ -6495,7 +6781,7 @@
 				"+15-20 to Life",
 				"+10% Faster Hit Recovery",
 				"1-2% Life Stolen per Hit",
-				"+2-3% Critical Hit Chance"
+				"+2-4% Critical Hit Chance"
 			],
 			"name": "Bonechime",
 			"req": 10,
@@ -6582,7 +6868,7 @@
 				"+5% Critical Hit Chance",
 				"3% Life Stolen per Hit",
 				"-15% to Target Defense",
-				"+65-113 to Attack Rating",
+				"+83-138 to Attack Rating",
 				"+8-13% Increased Attack Speed"
 			],
 			"name": "Ironfang",
@@ -6672,8 +6958,8 @@
 				"+100-120% Enhanced Damage",
 				"Adds 2-6 to 30-50 Lightning Damage",
 				"+15% Increased Attack Speed",
-				"All Resistances +6-9",
-				"+83-141 to Attack Rating"
+				"All Resistances +7-11",
+				"+107-175 to Attack Rating"
 			],
 			"name": "Stormhammer",
 			"req": 42,
@@ -6704,11 +6990,12 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+120-150% Enhanced Damage",
-				"+25% Critical Hit Damage",
-				"+15 to Strength",
-				"3-4% Life Stolen per Hit",
-				"All Resistances +7-11",
+				"+1 to All Skills",
+				"+150-180% Enhanced Damage",
+				"+30-40% Critical Hit Damage",
+				"+15-20 to Strength",
+				"4-5% Life Stolen per Hit",
+				"All Resistances +9-13",
 				"+11-16% Increased Attack Speed"
 			],
 			"name": "Hymn of Ruin",
@@ -6742,10 +7029,11 @@
 			"kind": "unique",
 			"lvl": 70,
 			"mods": [
-				"+2 to Viking Skills",
-				"+140-170% Enhanced Damage",
-				"Adds 10-15 to 25-35 Physical Damage",
-				"-25% to Target Defense",
+				"+1 to All Skills",
+				"+3 to Viking Skills",
+				"+170-200% Enhanced Damage",
+				"Adds 15-20 to 35-45 Physical Damage",
+				"-30% to Target Defense",
 				"+13-18% Increased Attack Speed",
 				"+5-7 Life after each Kill"
 			],
@@ -6780,12 +7068,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Paladin Skills",
-				"+2-3 to Radiant Nova (Paladin Only)",
+				"+3 to Radiant Nova (Paladin Only)",
 				"+15% Faster Cast Rate",
-				"+15-20% to Lightning Skill Damage",
-				"+120-150% Enhanced Damage",
-				"All Resistances +10-12"
+				"+20-25% to Lightning Skill Damage",
+				"+150-180% Enhanced Damage",
+				"All Resistances +12-15",
+				"+5-8 Life after each Kill"
 			],
 			"name": "Lightbringer",
 			"req": 76,
@@ -6809,12 +7099,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"+2 to All Skills",
-				"+160-200% Enhanced Damage",
-				"+20% Increased Attack Speed",
-				"4-5% Life Stolen per Hit",
-				"+8% Critical Hit Chance",
-				"+147-245 to Attack Rating"
+				"+3 to All Skills",
+				"+200-240% Enhanced Damage",
+				"+20-25% Increased Attack Speed",
+				"5-6% Life Stolen per Hit",
+				"+8-10% Critical Hit Chance",
+				"+196-314 to Attack Rating",
+				"+59-78 to Life",
+				"+6-9 Life after each Kill"
 			],
 			"name": "Heretic's Due",
 			"req": 86,
@@ -6884,7 +7176,7 @@
 				"+40-60% Enhanced Damage",
 				"+10% Faster Hit Recovery",
 				"+5 to Strength",
-				"All Resistances +3-6",
+				"All Resistances +4-6",
 				"+6-11% Increased Attack Speed",
 				"1-2% Life Stolen per Hit"
 			],
@@ -6927,9 +7219,9 @@
 				"+50-80% Enhanced Damage",
 				"Attacker Takes Damage of 8-12",
 				"+2-3 Life after each Kill",
-				"+2-3% Critical Hit Chance",
-				"+13-19 to Life",
-				"All Resistances +4-6"
+				"+2-4% Critical Hit Chance",
+				"+14-20 to Life",
+				"All Resistances +4-7"
 			],
 			"name": "Spiked Sermon",
 			"req": 10,
@@ -6973,8 +7265,8 @@
 				"+2 to Raise Dead (Necromancer Only)",
 				"+25-30 to Mana",
 				"+60-80% Enhanced Damage",
-				"+20-27 to Life",
-				"All Resistances +5-8"
+				"+23-31 to Life",
+				"All Resistances +6-9"
 			],
 			"name": "Knucklebone",
 			"req": 24,
@@ -7017,7 +7309,7 @@
 				"+15% Critical Hit Damage",
 				"+10% Faster Hit Recovery",
 				"+8-13% Increased Attack Speed",
-				"+3-4% Critical Hit Chance"
+				"+3-5% Critical Hit Chance"
 			],
 			"name": "Ogre's Toothpick",
 			"req": 28,
@@ -7061,8 +7353,8 @@
 				"+100-130% Enhanced Damage",
 				"-15% to Target Defense",
 				"+30-40 to Life",
-				"All Resistances +7-10",
-				"2-4% Life Stolen per Hit"
+				"All Resistances +8-12",
+				"3-4% Life Stolen per Hit"
 			],
 			"name": "Warden's Truncheon",
 			"req": 48,
@@ -7095,12 +7387,13 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+2 to Necromancer Skills",
-				"+2 to Ossuary Colossus (Necromancer Only)",
-				"+40-50 to Mana",
+				"+1 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3 to Ossuary Colossus (Necromancer Only)",
+				"+50-60 to Mana",
 				"Poison Resist +25%",
-				"+35-46 to Life",
-				"+4-6% Critical Hit Chance"
+				"+15% Faster Cast Rate",
+				"+41-56 to Life"
 			],
 			"name": "Bone of the Ancestor",
 			"req": 56,
@@ -7133,11 +7426,12 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+2 to Viking Skills",
-				"+130-160% Enhanced Damage",
-				"+15% Increased Attack Speed",
-				"3% Life Stolen per Hit",
-				"+4-6% Critical Hit Chance",
+				"+1 to All Skills",
+				"+3 to Viking Skills",
+				"+160-190% Enhanced Damage",
+				"+15-20% Increased Attack Speed",
+				"4% Life Stolen per Hit",
+				"+5-7% Critical Hit Chance",
 				"+5-7 Life after each Kill"
 			],
 			"name": "Skullsplitter's Cudgel",
@@ -7169,12 +7463,14 @@
 			"kind": "unique",
 			"lvl": 76,
 			"mods": [
-				"+150-180% Enhanced Damage",
-				"Adds 5-10 to 40-70 Lightning Damage",
-				"+6% Critical Hit Chance",
-				"+15 to Strength",
-				"+130-217 to Attack Rating",
-				"All Resistances +9-13"
+				"+2 to All Skills",
+				"+180-210% Enhanced Damage",
+				"Adds 8-15 to 60-90 Lightning Damage",
+				"+7% Critical Hit Chance",
+				"+15-20 to Strength",
+				"+172-276 to Attack Rating",
+				"All Resistances +11-16",
+				"4-5% Life Stolen per Hit"
 			],
 			"name": "Thunderknot",
 			"req": 74,
@@ -7198,12 +7494,14 @@
 			"kind": "unique",
 			"lvl": 86,
 			"mods": [
-				"+1 to All Skills",
-				"+170-210% Enhanced Damage",
-				"+8-10 Life after each Kill",
-				"Attacker Takes Damage of 40",
-				"+30% Critical Hit Damage",
-				"+144-241 to Attack Rating"
+				"+3 to All Skills",
+				"+200-240% Enhanced Damage",
+				"+10-14 Life after each Kill",
+				"Attacker Takes Damage of 50",
+				"+35-45% Critical Hit Damage",
+				"+192-307 to Attack Rating",
+				"4-6% Life Stolen per Hit",
+				"+58-77 to Life"
 			],
 			"name": "Gravebloom Bludgeon",
 			"req": 84,
@@ -7230,7 +7528,7 @@
 				"+30-50% Enhanced Damage",
 				"+20-40 to Attack Rating",
 				"+2 Life after each Kill",
-				"+9-13 to Life",
+				"+9-14 to Life",
 				"+2-3% Critical Hit Chance",
 				"+5-10% Increased Attack Speed"
 			],
@@ -7274,8 +7572,8 @@
 				"All Resistances +4-6",
 				"+15-20 to Life",
 				"+10% Faster Hit Recovery",
-				"+2-3% Critical Hit Chance",
-				"+36-66 to Attack Rating"
+				"+2-4% Critical Hit Chance",
+				"+42-75 to Attack Rating"
 			],
 			"name": "Oathkeeper",
 			"req": 10,
@@ -7316,9 +7614,9 @@
 				"+70-90% Enhanced Damage",
 				"Adds 4-8 to 10-18 Fire Damage",
 				"Fire Resist +20%",
-				"+18-25 to Life",
+				"+20-28 to Life",
 				"+3-4% Critical Hit Chance",
-				"All Resistances +5-7"
+				"All Resistances +5-8"
 			],
 			"name": "Cinderbrand",
 			"req": 20,
@@ -7363,7 +7661,7 @@
 				"3% Life Stolen per Hit",
 				"+80-100 to Attack Rating",
 				"+3-4 Life after each Kill",
-				"+3-4% Critical Hit Chance"
+				"+3-5% Critical Hit Chance"
 			],
 			"name": "The Penitent's Edge",
 			"req": 30,
@@ -7404,9 +7702,9 @@
 				"+100-120% Enhanced Damage",
 				"Adds 5-10 to 15-25 Cold Damage",
 				"+15% Increased Attack Speed",
-				"+28-38 to Life",
-				"2-3% Life Stolen per Hit",
-				"+83-141 to Attack Rating"
+				"+33-45 to Life",
+				"2-4% Life Stolen per Hit",
+				"+107-175 to Attack Rating"
 			],
 			"name": "Rimefang",
 			"req": 42,
@@ -7439,11 +7737,12 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+1 to Viking Skills",
-				"+120-150% Enhanced Damage",
-				"Adds 8-14 to 20-30 Fire Damage",
-				"+5% Critical Hit Chance",
-				"+100-170 to Attack Rating",
+				"+1 to All Skills",
+				"+2 to Viking Skills",
+				"+150-180% Enhanced Damage",
+				"Adds 12-20 to 30-45 Fire Damage",
+				"+6% Critical Hit Chance",
+				"+131-213 to Attack Rating",
 				"+4-6 Life after each Kill"
 			],
 			"name": "Flame of Penance",
@@ -7477,12 +7776,13 @@
 			"kind": "unique",
 			"lvl": 70,
 			"mods": [
-				"+2 to Paladin Skills",
-				"+140-170% Enhanced Damage",
-				"All Resistances +10-12",
-				"3-4% Life Stolen per Hit",
-				"+121-203 to Attack Rating",
-				"+4-6% Critical Hit Chance"
+				"+1 to All Skills",
+				"+3 to Paladin Skills",
+				"+170-200% Enhanced Damage",
+				"All Resistances +12-15",
+				"4-5% Life Stolen per Hit",
+				"+160-257 to Attack Rating",
+				"+5-7% Critical Hit Chance"
 			],
 			"name": "Dawnbreaker",
 			"req": 68,
@@ -7513,12 +7813,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
-				"+1 to All Skills",
-				"+170-200% Enhanced Damage",
-				"+20% Increased Attack Speed",
-				"+30% Critical Hit Damage",
-				"4% Life Stolen per Hit",
-				"+6-9 Life after each Kill"
+				"+3 to All Skills",
+				"+200-240% Enhanced Damage",
+				"+20-25% Increased Attack Speed",
+				"+35-45% Critical Hit Damage",
+				"5% Life Stolen per Hit",
+				"+6-9 Life after each Kill",
+				"+188-301 to Attack Rating",
+				"+56-75 to Life"
 			],
 			"name": "Grief of Ages",
 			"req": 82,
@@ -7591,8 +7893,8 @@
 				"+50-70% Enhanced Damage",
 				"+15-20 to Life",
 				"1-2% Life Stolen per Hit",
-				"All Resistances +4-6",
-				"+36-66 to Attack Rating"
+				"All Resistances +4-7",
+				"+42-75 to Attack Rating"
 			],
 			"name": "Bearded Fury",
 			"req": 10,
@@ -7633,8 +7935,8 @@
 				"+70-90% Enhanced Damage",
 				"+15% Critical Hit Damage",
 				"+3-4 Life after each Kill",
-				"+18-25 to Life",
-				"+51-90 to Attack Rating",
+				"+20-28 to Life",
+				"+62-106 to Attack Rating",
 				"+7-12% Increased Attack Speed"
 			],
 			"name": "Butcher's Hymn",
@@ -7679,7 +7981,7 @@
 				"+2 to Hurl Axe (Viking Only)",
 				"+80-100% Enhanced Damage",
 				"Cold Resist +20%",
-				"+65-113 to Attack Rating",
+				"+83-138 to Attack Rating",
 				"+3-4 Life after each Kill"
 			],
 			"name": "Twinblade of the Fjord",
@@ -7724,8 +8026,8 @@
 				"+100-130% Enhanced Damage",
 				"3-4% Life Stolen per Hit",
 				"+15% Increased Attack Speed",
-				"All Resistances +6-9",
-				"+83-141 to Attack Rating"
+				"All Resistances +7-11",
+				"+107-175 to Attack Rating"
 			],
 			"name": "Raven's Feast",
 			"req": 42,
@@ -7758,12 +8060,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+2 to Viking Skills",
-				"+2 to Whirling Fury (Viking Only)",
-				"+120-150% Enhanced Damage",
-				"+5% Critical Hit Chance",
-				"2-4% Life Stolen per Hit",
-				"All Resistances +7-11"
+				"+1 to All Skills",
+				"+3 to Viking Skills",
+				"+3 to Whirling Fury (Viking Only)",
+				"+150-180% Enhanced Damage",
+				"+6% Critical Hit Chance",
+				"3-4% Life Stolen per Hit",
+				"All Resistances +9-13"
 			],
 			"name": "Gravecleaver",
 			"req": 54,
@@ -7796,12 +8099,13 @@
 			"kind": "unique",
 			"lvl": 70,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Viking Skills",
-				"+140-170% Enhanced Damage",
-				"Adds 5-10 to 40-60 Lightning Damage",
+				"+170-200% Enhanced Damage",
+				"Adds 8-15 to 55-80 Lightning Damage",
 				"+20% Increased Attack Speed",
 				"+5-7 Life after each Kill",
-				"3-4% Life Stolen per Hit"
+				"3-5% Life Stolen per Hit"
 			],
 			"name": "Stormsplitter",
 			"req": 68,
@@ -7835,11 +8139,13 @@
 			"lvl": 86,
 			"mods": [
 				"+2 to All Skills",
-				"+1 to Viking Skills",
-				"+2 to Earthshatter (Viking Only)",
-				"+170-210% Enhanced Damage",
-				"5% Life Stolen per Hit",
-				"+48-63 to Life"
+				"+2 to Viking Skills",
+				"+3 to Earthshatter (Viking Only)",
+				"+200-240% Enhanced Damage",
+				"5-6% Life Stolen per Hit",
+				"+58-77 to Life",
+				"+192-307 to Attack Rating",
+				"+6-9 Life after each Kill"
 			],
 			"name": "Worldsunder",
 			"req": 84,
@@ -7866,7 +8172,7 @@
 				"+30-50% Enhanced Damage",
 				"+3% Critical Hit Chance",
 				"+10% Increased Attack Speed",
-				"+23-45 to Attack Rating",
+				"+24-46 to Attack Rating",
 				"All Resistances +3-5",
 				"+1-2 Life after each Kill"
 			],
@@ -7911,8 +8217,8 @@
 				"+1 to Warlock Skills",
 				"+20-30 to Mana",
 				"+6% to Spell Damage",
-				"+32-50% Enhanced Damage",
-				"+14-20 to Life",
+				"+35-55% Enhanced Damage",
+				"+16-22 to Life",
 				"+6-11% Increased Attack Speed"
 			],
 			"name": "Ritual Thorn",
@@ -7957,8 +8263,8 @@
 				"+2 to Venom Shiv (Necromancer Only)",
 				"Adds 6-12 to 18-30 Poison Damage",
 				"+3-4% Critical Hit Chance",
-				"All Resistances +5-8",
-				"+42-64% Enhanced Damage"
+				"All Resistances +6-9",
+				"+48-73% Enhanced Damage"
 			],
 			"name": "Kiss of the Viper",
 			"req": 24,
@@ -8003,7 +8309,7 @@
 				"+15% Increased Attack Speed",
 				"+90-110% Enhanced Damage",
 				"+3-5 Life after each Kill",
-				"2-3% Life Stolen per Hit"
+				"2-4% Life Stolen per Hit"
 			],
 			"name": "Needle of Night",
 			"req": 38,
@@ -8043,12 +8349,13 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+2 to Necromancer Skills",
-				"+2 to Withering Touch (Necromancer Only)",
-				"+40-50 to Mana",
-				"+12% to Poison Skill Damage",
+				"+1 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3 to Withering Touch (Necromancer Only)",
+				"+50-60 to Mana",
+				"+15-20% to Poison Skill Damage",
 				"+11-16% Increased Attack Speed",
-				"+103-174 to Attack Rating"
+				"+135-219 to Attack Rating"
 			],
 			"name": "Boneknife of the Crone",
 			"req": 56,
@@ -8074,26 +8381,24 @@
 			"base": "Serpent Fang",
 			"btype": "dagger",
 			"classes": [
-				"paladin",
-				"amazon",
 				"sorceress",
-				"viking",
-				"spartan",
 				"warlock",
 				"necromancer",
-				"ninja"
+				"paladin"
 			],
 			"icon": "icons/u_serpents_last_kiss.png",
 			"id": "serpents_last_kiss",
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
-				"+1 to All Skills",
-				"+2 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
-				"+15% Faster Cast Rate",
-				"+15% to Spell Damage",
-				"+40-50 to Life",
-				"3-5% Life Stolen per Hit"
+				"+2 to All Skills",
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+20% Faster Cast Rate",
+				"+20-25% to Spell Damage",
+				"+50-60 to Life",
+				"4-6% Life Stolen per Hit",
+				"+109-155% Enhanced Damage",
+				"+6-7% Critical Hit Chance"
 			],
 			"name": "Serpent's Last Kiss",
 			"req": 78,
@@ -8123,7 +8428,7 @@
 				"+40-60% Enhanced Damage",
 				"+30-40 to Attack Rating",
 				"+5-10% Increased Attack Speed",
-				"+9-14 to Life",
+				"+10-14 to Life",
 				"+2-3% Critical Hit Chance"
 			],
 			"name": "Hoplite's First Spear",
@@ -8208,8 +8513,8 @@
 				"+60-80% Enhanced Damage",
 				"Cold Resist +20%",
 				"Adds 2-4 to 6-10 Cold Damage",
-				"All Resistances +4-6",
-				"+2-4% Critical Hit Chance",
+				"All Resistances +4-7",
+				"+3-4% Critical Hit Chance",
 				"+6-11% Increased Attack Speed"
 			],
 			"name": "Fisherman's Fork",
@@ -8298,7 +8603,7 @@
 				"+15% Faster Hit Recovery",
 				"+8 to Vitality",
 				"+9-14% Increased Attack Speed",
-				"All Resistances +6-8"
+				"All Resistances +6-10"
 			],
 			"name": "Partizan of the Guard",
 			"req": 32,
@@ -8343,7 +8648,7 @@
 				"-15% to Target Defense",
 				"+30-40 to Life",
 				"+10-15% Increased Attack Speed",
-				"All Resistances +6-9"
+				"All Resistances +7-11"
 			],
 			"name": "Pikeman's Resolve",
 			"req": 40,
@@ -8376,12 +8681,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+2 to Spartan Skills",
-				"+2 to Glory Aura (Spartan Only)",
-				"+120-150% Enhanced Damage",
-				"All Resistances +10",
+				"+1 to All Skills",
+				"+3 to Spartan Skills",
+				"+3 to Glory Aura (Spartan Only)",
+				"+150-180% Enhanced Damage",
+				"All Resistances +12",
 				"+4-6 Life after each Kill",
-				"2-4% Life Stolen per Hit"
+				"3-4% Life Stolen per Hit"
 			],
 			"name": "Dory of the Last Stand",
 			"req": 54,
@@ -8406,18 +8712,25 @@
 		{
 			"base": "Winged Spear",
 			"btype": "spear",
-			"classes": [],
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
 			"icon": "icons/u_wingspear.png",
 			"id": "wingspear",
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+130-160% Enhanced Damage",
+				"+1 to All Skills",
+				"+2 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+160-190% Enhanced Damage",
 				"+20% Increased Attack Speed",
-				"+6% Critical Hit Chance",
+				"+7-8% Critical Hit Chance",
 				"+10% Faster Run/Walk",
-				"+5-7 Life after each Kill",
-				"+38-50 to Life"
+				"+5-7 Life after each Kill"
 			],
 			"name": "Wingspear",
 			"req": 62,
@@ -8450,12 +8763,14 @@
 			"kind": "unique",
 			"lvl": 76,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Spartan Skills",
-				"+150-180% Enhanced Damage",
-				"Adds 10-15 to 30-45 Cold Damage",
-				"3% Life Stolen per Hit",
-				"All Resistances +9-13",
-				"+13-18% Increased Attack Speed"
+				"+180-210% Enhanced Damage",
+				"Adds 15-20 to 40-60 Cold Damage",
+				"4% Life Stolen per Hit",
+				"All Resistances +11-16",
+				"+13-18% Increased Attack Speed",
+				"+5-8 Life after each Kill"
 			],
 			"name": "Trident of the Drowned God",
 			"req": 74,
@@ -8481,12 +8796,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Spartan Skills",
-				"+3 to Legion's Charge (Spartan Only)",
-				"+170-210% Enhanced Damage",
+				"+3-4 to Legion's Charge (Spartan Only)",
+				"+200-240% Enhanced Damage",
 				"+20% Increased Attack Speed",
-				"All Resistances +12-15",
-				"+6-9 Life after each Kill"
+				"All Resistances +15-18",
+				"+6-9 Life after each Kill",
+				"4-6% Life Stolen per Hit"
 			],
 			"name": "Spear of the Ten Thousand",
 			"req": 86,
@@ -8517,7 +8834,7 @@
 				"+10% Faster Cast Rate",
 				"+1-2 Mana after each Kill",
 				"+3-5% to Spell Damage",
-				"+9-13 to Life"
+				"+9-14 to Life"
 			],
 			"name": "Glimmering Eye",
 			"req": 1,
@@ -8562,7 +8879,7 @@
 				"+5% to Spell Damage",
 				"+1-2 Mana after each Kill",
 				"All Resistances +4-6",
-				"+11-16 to Life"
+				"+12-17 to Life"
 			],
 			"name": "Smoked Remnant",
 			"req": 6,
@@ -8609,7 +8926,7 @@
 				"+10% Faster Cast Rate",
 				"+25 to Mana",
 				"Lightning Resist +15%",
-				"All Resistances +4-7",
+				"All Resistances +5-7",
 				"+2-3 Mana after each Kill"
 			],
 			"name": "Talon's Gaze",
@@ -8654,8 +8971,8 @@
 				"+2 to Frost Shard (Sorceress Only)",
 				"+8-10% to Cold Skill Damage",
 				"+30 to Mana",
-				"All Resistances +5-8",
-				"+6-9% to Spell Damage"
+				"All Resistances +6-9",
+				"+6-10% to Spell Damage"
 			],
 			"name": "Cloudborn Sphere",
 			"req": 24,
@@ -8702,8 +9019,8 @@
 				"+15% Faster Cast Rate",
 				"+35-45 to Mana",
 				"+8% to Spell Damage",
-				"+25-34 to Life",
-				"All Resistances +6-9"
+				"+30-40 to Life",
+				"All Resistances +7-10"
 			],
 			"name": "Orb of Hollow Stars",
 			"req": 36,
@@ -8747,8 +9064,8 @@
 				"+2-3 to Fireball (Sorceress Only)",
 				"+12-15% to Fire Skill Damage",
 				"+15% Faster Cast Rate",
-				"All Resistances +7-10",
-				"+29-39 to Life"
+				"All Resistances +8-12",
+				"+34-46 to Life"
 			],
 			"name": "Heart of the Pyre",
 			"req": 44,
@@ -8779,12 +9096,13 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+1 to All Skills",
-				"+15% Faster Cast Rate",
-				"+50-60 to Mana",
-				"All Resistances +8-10",
-				"+9-13% to Spell Damage",
-				"+35-46 to Life"
+				"+2 to All Skills",
+				"+15-20% Faster Cast Rate",
+				"+60-70 to Mana",
+				"All Resistances +10-12",
+				"+11-16% to Spell Damage",
+				"+41-56 to Life",
+				"+3-5 Mana after each Kill"
 			],
 			"name": "Shard of Eternity",
 			"req": 56,
@@ -8817,12 +9135,13 @@
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
-				"+2 to Warlock Skills",
-				"+2-3 to Void Rift (Warlock Only)",
-				"+15% to Spell Damage",
+				"+1 to All Skills",
+				"+3 to Warlock Skills",
+				"+3 to Void Rift (Warlock Only)",
+				"+18-22% to Spell Damage",
 				"+20% Faster Cast Rate",
-				"+40 to Life",
-				"All Resistances +8-12"
+				"+45-55 to Life",
+				"All Resistances +10-14"
 			],
 			"name": "Eye of the Abyss",
 			"req": 64,
@@ -8855,12 +9174,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Sorceress Skills",
-				"+2-3 to Hailstorm (Sorceress Only)",
-				"+18-22% to Cold Skill Damage",
+				"+3 to Hailstorm (Sorceress Only)",
+				"+22-28% to Cold Skill Damage",
 				"+20% Faster Cast Rate",
-				"+60-70 to Mana",
-				"+4-5 Mana after each Kill"
+				"+70-80 to Mana",
+				"+4-5 Mana after each Kill",
+				"All Resistances +11-16"
 			],
 			"name": "Hailheart",
 			"req": 76,
@@ -8890,11 +9211,13 @@
 			"lvl": 90,
 			"mods": [
 				"+2 to All Skills",
-				"+2 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
-				"+20% Faster Cast Rate",
-				"+18-22% to Spell Damage",
-				"+70-80 to Mana",
-				"All Resistances +15"
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+20-25% Faster Cast Rate",
+				"+22-28% to Spell Damage",
+				"+80-90 to Mana",
+				"All Resistances +15-18",
+				"+4-6 Mana after each Kill",
+				"+60-80 to Life"
 			],
 			"name": "The Ninth Sun",
 			"req": 88,
@@ -8969,7 +9292,7 @@
 				"+2 to Tiger Palm (Ninja Only)",
 				"+40-60% Enhanced Damage",
 				"+30-50 to Attack Rating",
-				"+11-16 to Life",
+				"+12-17 to Life",
 				"1-2% Life Stolen per Hit"
 			],
 			"name": "Katar of the Initiate",
@@ -9011,9 +9334,9 @@
 				"+50-70% Enhanced Damage",
 				"+3% Critical Hit Chance",
 				"+10% Faster Run/Walk",
-				"+14-20 to Life",
-				"1-2% Life Stolen per Hit",
-				"+39-71 to Attack Rating"
+				"+16-22 to Life",
+				"1-3% Life Stolen per Hit",
+				"+46-81 to Attack Rating"
 			],
 			"name": "Wristknife",
 			"req": 12,
@@ -9057,8 +9380,8 @@
 				"+2 to Crescent Kick (Ninja Only)",
 				"+70-90% Enhanced Damage",
 				"3% Life Stolen per Hit",
-				"+54-94 to Attack Rating",
-				"All Resistances +5-7"
+				"+67-112 to Attack Rating",
+				"All Resistances +5-8"
 			],
 			"name": "Rending Hands",
 			"req": 22,
@@ -9102,8 +9425,8 @@
 				"+90-110% Enhanced Damage",
 				"+15% Increased Attack Speed",
 				"+4% Critical Hit Chance",
-				"+68-118 to Attack Rating",
-				"+24-32 to Life"
+				"+87-144 to Attack Rating",
+				"+27-37 to Life"
 			],
 			"name": "Twinfang",
 			"req": 32,
@@ -9147,7 +9470,7 @@
 				"+2 to Flowing Strikes (Ninja Only)",
 				"+100-130% Enhanced Damage",
 				"Adds 5-10 to 15-25 Fire Damage",
-				"All Resistances +6-9",
+				"All Resistances +7-11",
 				"+3-5 Life after each Kill"
 			],
 			"name": "Tiger's Fury",
@@ -9181,11 +9504,12 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+2 to Ninja Skills",
-				"+2-3 to Hundred Fists (Ninja Only)",
-				"+120-150% Enhanced Damage",
+				"+1 to All Skills",
+				"+3 to Ninja Skills",
+				"+3 to Hundred Fists (Ninja Only)",
+				"+150-180% Enhanced Damage",
 				"+20% Increased Attack Speed",
-				"+10 to Dexterity",
+				"+12-15 to Dexterity",
 				"+4-6 Life after each Kill"
 			],
 			"name": "Talon of the Night Heron",
@@ -9219,11 +9543,12 @@
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Ninja Skills",
-				"+2 to Shadow Clone (Ninja Only)",
-				"+130-160% Enhanced Damage",
-				"+25% Critical Hit Damage",
-				"4% Life Stolen per Hit",
+				"+3 to Shadow Clone (Ninja Only)",
+				"+160-190% Enhanced Damage",
+				"+30-35% Critical Hit Damage",
+				"4-5% Life Stolen per Hit",
 				"+12-17% Increased Attack Speed"
 			],
 			"name": "Shadowclaw",
@@ -9257,12 +9582,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Ninja Skills",
-				"+2-3 to Dragon's Wrath (Ninja Only)",
-				"+150-180% Enhanced Damage",
-				"Adds 10-20 to 30-50 Fire Damage",
+				"+3 to Dragon's Wrath (Ninja Only)",
+				"+180-210% Enhanced Damage",
+				"Adds 15-25 to 40-60 Fire Damage",
 				"+20% Increased Attack Speed",
-				"+5-8 Life after each Kill"
+				"+5-8 Life after each Kill",
+				"+53-71 to Life"
 			],
 			"name": "Dragon's Talons",
 			"req": 76,
@@ -9289,11 +9616,13 @@
 			"lvl": 88,
 			"mods": [
 				"+2 to All Skills",
-				"+2 to Ninja Skills",
-				"+170-210% Enhanced Damage",
-				"+8% Critical Hit Chance",
+				"+3 to Ninja Skills",
+				"+200-240% Enhanced Damage",
+				"+8-10% Critical Hit Chance",
 				"+25% Increased Attack Speed",
-				"5% Life Stolen per Hit"
+				"5-6% Life Stolen per Hit",
+				"All Resistances +12-18",
+				"+196-314 to Attack Rating"
 			],
 			"name": "Whisper of the Void",
 			"req": 86,
@@ -9411,8 +9740,8 @@
 				"+2 to Corruption (Warlock Only)",
 				"Poison Resist +20%",
 				"+25 to Mana",
-				"+4-7% to Spell Damage",
-				"All Resistances +4-6"
+				"+5-7% to Spell Damage",
+				"All Resistances +4-7"
 			],
 			"name": "Gnarlwood",
 			"req": 12,
@@ -9456,8 +9785,8 @@
 				"+60-80% Enhanced Damage",
 				"+10% Faster Cast Rate",
 				"+30 to Mana",
-				"+5-8% to Spell Damage",
-				"+18-25 to Life"
+				"+6-9% to Spell Damage",
+				"+20-28 to Life"
 			],
 			"name": "Battlemage's Quarterstaff",
 			"req": 20,
@@ -9502,7 +9831,7 @@
 				"+10% to Spell Damage",
 				"+40 to Mana",
 				"+8-13% Faster Cast Rate",
-				"All Resistances +5-8"
+				"All Resistances +6-10"
 			],
 			"name": "Serpent's Coil",
 			"req": 30,
@@ -9621,11 +9950,12 @@
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
-				"+2 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+1 to All Skills",
+				"+3 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
 				"+20% Faster Cast Rate",
-				"+15% to Spell Damage",
-				"+60-70 to Mana",
-				"All Resistances +10",
+				"+18-22% to Spell Damage",
+				"+70-80 to Mana",
+				"All Resistances +12",
 				"+3-5 Mana after each Kill"
 			],
 			"name": "Hierarch's Ascension",
@@ -9659,12 +9989,14 @@
 			"kind": "unique",
 			"lvl": 80,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Sorceress Skills",
-				"+2-3 to Skyfall (Sorceress Only)",
-				"+20% to Fire Skill Damage",
+				"+3 to Skyfall (Sorceress Only)",
+				"+25-30% to Fire Skill Damage",
 				"+20% Faster Cast Rate",
-				"+70 to Mana",
-				"+4-6 Mana after each Kill"
+				"+80 to Mana",
+				"+4-6 Mana after each Kill",
+				"+14-20% to Spell Damage"
 			],
 			"name": "Staff of the Burning Heavens",
 			"req": 78,
@@ -9690,12 +10022,14 @@
 			"kind": "unique",
 			"lvl": 90,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Warlock Skills",
-				"+2-3 to Eclipse (Warlock Only)",
-				"+20% to Spell Damage",
+				"+3-4 to Eclipse (Warlock Only)",
+				"+25-30% to Spell Damage",
 				"+25% Faster Cast Rate",
-				"+60-70 to Life",
-				"+4-6 Mana after each Kill"
+				"+70-80 to Life",
+				"+4-6 Mana after each Kill",
+				"+50-70 to Mana"
 			],
 			"name": "Staff of the Endless Night",
 			"req": 88,
@@ -9776,8 +10110,8 @@
 				"+1 to [random class] Skills (one of Paladin, Amazon, Sorceress, Viking, Spartan, Warlock, Necromancer, Ninja)",
 				"+15-20 to Mana",
 				"+5% Faster Cast Rate",
-				"All Resistances +3-6",
-				"+10-15 to Life",
+				"All Resistances +4-6",
+				"+11-16 to Life",
 				"+4-6% to Spell Damage"
 			],
 			"name": "Willow Switch",
@@ -9823,7 +10157,7 @@
 				"+20-25 to Mana",
 				"+10% Faster Cast Rate",
 				"+1-3 Mana after each Kill",
-				"+14-20 to Life"
+				"+16-22 to Life"
 			],
 			"name": "Grinning Rod",
 			"req": 12,
@@ -9868,7 +10202,7 @@
 				"+8% to Poison Skill Damage",
 				"+30 to Mana",
 				"+8-13% Faster Cast Rate",
-				"+19-26 to Life"
+				"+21-30 to Life"
 			],
 			"name": "Wisp of the Moor",
 			"req": 22,
@@ -9913,7 +10247,7 @@
 				"+35-40 to Mana",
 				"+20-30 to Life",
 				"+2-3 Mana after each Kill",
-				"+6-10% to Spell Damage"
+				"+7-11% to Spell Damage"
 			],
 			"name": "Barrow Lord's Wand",
 			"req": 32,
@@ -9957,7 +10291,7 @@
 				"+1 to Blight Nova (Necromancer Only)",
 				"+12-15% to Poison Skill Damage",
 				"+15% Faster Cast Rate",
-				"+23-33 to Mana",
+				"+28-40 to Mana",
 				"+2-4 Mana after each Kill"
 			],
 			"name": "Plaguebearer's Tithe",
@@ -9995,7 +10329,7 @@
 				"+2-3 to Grave Discipline (Necromancer Only)",
 				"+50 to Mana",
 				"Poison Resist +25%",
-				"All Resistances +7-10",
+				"All Resistances +8-13",
 				"+3-4 Mana after each Kill"
 			],
 			"name": "Marrowsong",
@@ -10029,12 +10363,13 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+2 to Necromancer Skills",
-				"+2-3 to Ossuary Colossus (Necromancer Only)",
+				"+1 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3 to Ossuary Colossus (Necromancer Only)",
 				"+20% Faster Cast Rate",
-				"+60 to Mana",
+				"+70 to Mana",
 				"+3-5 Mana after each Kill",
-				"+38-50 to Life"
+				"+45-60 to Life"
 			],
 			"name": "Deathgrip",
 			"req": 62,
@@ -10067,12 +10402,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Necromancer Skills",
-				"+2-3 to Legion of the Grave (Necromancer Only)",
+				"+3 to Legion of the Grave (Necromancer Only)",
 				"+20% Faster Cast Rate",
-				"+15-20% to Poison Skill Damage",
-				"+70 to Mana",
-				"+44-58 to Life"
+				"+20-25% to Poison Skill Damage",
+				"+80 to Mana",
+				"+53-71 to Life",
+				"+13-20% to Spell Damage"
 			],
 			"name": "Lich King's Rod",
 			"req": 76,
@@ -10099,11 +10436,13 @@
 			"lvl": 88,
 			"mods": [
 				"+2 to All Skills",
-				"+2 to Necromancer Skills",
+				"+3 to Necromancer Skills",
 				"+20% Faster Cast Rate",
-				"+60-70 to Life",
-				"All Resistances +15",
-				"+39-54 to Mana"
+				"+70-80 to Life",
+				"All Resistances +15-18",
+				"+15-20% to Spell Damage",
+				"+49-69 to Mana",
+				"+4-6 Mana after each Kill"
 			],
 			"name": "Whisper of the Grave",
 			"req": 86,
@@ -10134,7 +10473,7 @@
 				"+5 to Dexterity",
 				"+5-10% Increased Attack Speed",
 				"All Resistances +3-5",
-				"+9-13 to Life"
+				"+9-14 to Life"
 			],
 			"name": "Squirrel-Hunter",
 			"req": 1,
@@ -10178,7 +10517,7 @@
 				"+2 to Aimed Shot (Amazon Only)",
 				"+40-60% Enhanced Damage",
 				"+40 to Attack Rating",
-				"+11-16 to Life",
+				"+12-17 to Life",
 				"All Resistances +4-6"
 			],
 			"name": "Thornwood Longbow",
@@ -10220,9 +10559,9 @@
 				"+60-80% Enhanced Damage",
 				"+10% Increased Attack Speed",
 				"+10% Faster Run/Walk",
-				"1-2% Life Stolen per Hit",
-				"+2-4% Critical Hit Chance",
-				"All Resistances +4-6"
+				"1-3% Life Stolen per Hit",
+				"+3-4% Critical Hit Chance",
+				"All Resistances +4-7"
 			],
 			"name": "Windwhistle",
 			"req": 13,
@@ -10267,7 +10606,7 @@
 				"+70-90% Enhanced Damage",
 				"+80-100 to Attack Rating",
 				"+8-14% Faster Run/Walk",
-				"All Resistances +5-7"
+				"All Resistances +5-8"
 			],
 			"name": "Hornbow of the Steppe",
 			"req": 22,
@@ -10311,8 +10650,8 @@
 				"+2 to Blaze Arrow (Amazon Only)",
 				"Adds 5-10 to 15-25 Fire Damage",
 				"+90-110% Enhanced Damage",
-				"+68-118 to Attack Rating",
-				"+3-4% Critical Hit Chance"
+				"+87-144 to Attack Rating",
+				"+3-5% Critical Hit Chance"
 			],
 			"name": "Emberstring",
 			"req": 32,
@@ -10356,8 +10695,8 @@
 				"+100-130% Enhanced Damage",
 				"Adds 2-5 to 25-45 Lightning Damage",
 				"+15% Increased Attack Speed",
-				"+83-141 to Attack Rating",
-				"+3-5% Critical Hit Chance"
+				"+107-175 to Attack Rating",
+				"+4-5% Critical Hit Chance"
 			],
 			"name": "Greatbow of Thunder",
 			"req": 42,
@@ -10390,11 +10729,12 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
-				"+2 to Amazon Skills",
-				"+2-3 to Piercing Arrow (Amazon Only)",
-				"+120-150% Enhanced Damage",
-				"+5% Critical Hit Chance",
-				"2-4% Life Stolen per Hit",
+				"+1 to All Skills",
+				"+3 to Amazon Skills",
+				"+3 to Piercing Arrow (Amazon Only)",
+				"+150-180% Enhanced Damage",
+				"+6% Critical Hit Chance",
+				"3-4% Life Stolen per Hit",
 				"+11-16% Increased Attack Speed"
 			],
 			"name": "Ravenshadow",
@@ -10428,12 +10768,13 @@
 			"kind": "unique",
 			"lvl": 66,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Amazon Skills",
-				"+2 to Arrow Rain (Amazon Only)",
-				"+130-160% Enhanced Damage",
+				"+3 to Arrow Rain (Amazon Only)",
+				"+160-190% Enhanced Damage",
 				"+20% Increased Attack Speed",
-				"+115-193 to Attack Rating",
-				"All Resistances +8-12"
+				"+151-244 to Attack Rating",
+				"All Resistances +10-14"
 			],
 			"name": "Gale of a Thousand Arrows",
 			"req": 64,
@@ -10466,12 +10807,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Amazon Skills",
-				"+150-180% Enhanced Damage",
-				"+30% Critical Hit Damage",
-				"+15 to Dexterity",
+				"+180-210% Enhanced Damage",
+				"+35-40% Critical Hit Damage",
+				"+15-20 to Dexterity",
 				"+20% Increased Attack Speed",
-				"+44-58 to Life"
+				"+53-71 to Life",
+				"+5-7% Critical Hit Chance"
 			],
 			"name": "Moonpiercer",
 			"req": 76,
@@ -10498,11 +10841,13 @@
 			"lvl": 88,
 			"mods": [
 				"+2 to All Skills",
-				"+2 to Amazon Skills",
-				"+170-210% Enhanced Damage",
+				"+3 to Amazon Skills",
+				"+200-240% Enhanced Damage",
 				"+25% Increased Attack Speed",
-				"+8% Critical Hit Chance",
-				"4% Life Stolen per Hit"
+				"+8-10% Critical Hit Chance",
+				"5% Life Stolen per Hit",
+				"+59-78 to Life",
+				"+15-25% Faster Run/Walk"
 			],
 			"name": "Starfall Bow",
 			"req": 86,
@@ -10577,7 +10922,7 @@
 				"+2 to Steady Shot (Amazon Only)",
 				"+40-60% Enhanced Damage",
 				"1-2% Life Stolen per Hit",
-				"+11-16 to Life",
+				"+12-17 to Life",
 				"+6-11% Faster Run/Walk"
 			],
 			"name": "Old Thunder",
@@ -10619,9 +10964,9 @@
 				"+60-80% Enhanced Damage",
 				"15-20% Better Chance of Getting Magic Items",
 				"+3% Critical Hit Chance",
-				"1-2% Life Stolen per Hit",
-				"+39-71 to Attack Rating",
-				"All Resistances +4-6"
+				"1-3% Life Stolen per Hit",
+				"+46-81 to Attack Rating",
+				"All Resistances +4-7"
 			],
 			"name": "Smuggler's Friend",
 			"req": 12,
@@ -10665,8 +11010,8 @@
 				"+2 to Cannon Blast (Amazon Only)",
 				"+70-90% Enhanced Damage",
 				"Adds 3-5 to 8-12 Physical Damage",
-				"+51-90 to Attack Rating",
-				"All Resistances +5-7"
+				"+62-106 to Attack Rating",
+				"All Resistances +5-8"
 			],
 			"name": "Bellmouth",
 			"req": 20,
@@ -10711,7 +11056,7 @@
 				"+15% Increased Attack Speed",
 				"+100 to Attack Rating",
 				"+9-16% Faster Run/Walk",
-				"All Resistances +6-8"
+				"All Resistances +6-10"
 			],
 			"name": "Twin Thunders",
 			"req": 32,
@@ -10755,8 +11100,8 @@
 				"+2-3 to Sentry Gun (Amazon Only)",
 				"+100-120% Enhanced Damage",
 				"+30 to Life",
-				"+80-137 to Attack Rating",
-				"+3-5% Critical Hit Chance"
+				"+103-169 to Attack Rating",
+				"+4-5% Critical Hit Chance"
 			],
 			"name": "Sentinel's Pride",
 			"req": 40,
@@ -10793,8 +11138,8 @@
 				"+2-3 to Incendiary Cluster (Amazon Only)",
 				"Adds 8-14 to 20-30 Fire Damage",
 				"+110-140% Enhanced Damage",
-				"2-4% Life Stolen per Hit",
-				"All Resistances +7-10"
+				"3-4% Life Stolen per Hit",
+				"All Resistances +8-12"
 			],
 			"name": "Firemouth",
 			"req": 50,
@@ -10827,12 +11172,13 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Amazon Skills",
-				"+130-160% Enhanced Damage",
-				"-20% to Target Defense",
-				"+25% Critical Hit Damage",
-				"+112-189 to Attack Rating",
-				"All Resistances +8-11"
+				"+160-190% Enhanced Damage",
+				"-25% to Target Defense",
+				"+30% Critical Hit Damage",
+				"+147-238 to Attack Rating",
+				"All Resistances +9-14"
 			],
 			"name": "Hand of the Siege",
 			"req": 62,
@@ -10865,12 +11211,14 @@
 			"kind": "unique",
 			"lvl": 76,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Amazon Skills",
-				"+2 to Drone Swarm (Amazon Only)",
-				"+150-180% Enhanced Damage",
-				"Adds 10-20 to 30-50 Fire Damage",
-				"3-5% Life Stolen per Hit",
-				"All Resistances +9-13"
+				"+3 to Drone Swarm (Amazon Only)",
+				"+180-210% Enhanced Damage",
+				"Adds 15-25 to 40-60 Fire Damage",
+				"4-5% Life Stolen per Hit",
+				"All Resistances +11-16",
+				"+172-276 to Attack Rating"
 			],
 			"name": "Dragon's Roar",
 			"req": 74,
@@ -10897,11 +11245,13 @@
 			"lvl": 88,
 			"mods": [
 				"+2 to All Skills",
-				"+2 to Amazon Skills",
-				"+170-210% Enhanced Damage",
-				"+8% Critical Hit Chance",
+				"+3 to Amazon Skills",
+				"+200-240% Enhanced Damage",
+				"+8-10% Critical Hit Chance",
 				"+20% Increased Attack Speed",
-				"+147-245 to Attack Rating"
+				"+196-314 to Attack Rating",
+				"+59-78 to Life",
+				"4-6% Life Stolen per Hit"
 			],
 			"name": "The Last Word",
 			"req": 86,
@@ -10976,7 +11326,7 @@
 				"+40-60% Enhanced Damage",
 				"2% Life Stolen per Hit",
 				"All Resistances +4-6",
-				"+11-16 to Life",
+				"+12-17 to Life",
 				"+1-3 Life after each Kill"
 			],
 			"name": "Barbed Hook",
@@ -11020,8 +11370,8 @@
 				"+1 to Spartan Skills",
 				"+2 to Spear Thrust (Spartan Only)",
 				"+50-70% Enhanced Damage",
-				"+39-71 to Attack Rating",
-				"1-2% Life Stolen per Hit",
+				"+46-81 to Attack Rating",
+				"1-3% Life Stolen per Hit",
 				"+2-3 Life after each Kill"
 			],
 			"name": "Legion Pilum",
@@ -11111,8 +11461,8 @@
 				"+2 to Thunder Spear (Amazon Only)",
 				"Adds 2-5 to 25-40 Lightning Damage",
 				"+90-110% Enhanced Damage",
-				"+71-123 to Attack Rating",
-				"+25-33 to Life"
+				"+91-150 to Attack Rating",
+				"+28-39 to Life"
 			],
 			"name": "Glaive of Storms",
 			"req": 34,
@@ -11157,7 +11507,7 @@
 				"Adds 10-20 to 30-50 Poison Damage",
 				"+100-120% Enhanced Damage",
 				"+10-15% Increased Attack Speed",
-				"All Resistances +6-9"
+				"All Resistances +7-11"
 			],
 			"name": "Venomtip",
 			"req": 42,
@@ -11195,7 +11545,7 @@
 				"+120-140% Enhanced Damage",
 				"+15% Faster Run/Walk",
 				"+11-16% Increased Attack Speed",
-				"+33-44 to Life"
+				"+39-52 to Life"
 			],
 			"name": "Winged Messenger",
 			"req": 52,
@@ -11228,11 +11578,12 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+2 to Spartan Skills",
-				"+130-160% Enhanced Damage",
-				"-25% to Target Defense",
+				"+1 to All Skills",
+				"+3 to Spartan Skills",
+				"+160-190% Enhanced Damage",
+				"-30% to Target Defense",
 				"+15% Increased Attack Speed",
-				"All Resistances +8-11",
+				"All Resistances +9-14",
 				"+5-7 Life after each Kill"
 			],
 			"name": "Phalanx Breaker",
@@ -11266,12 +11617,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Amazon Skills",
-				"+2-3 to Spear Storm (Amazon Only)",
-				"+150-180% Enhanced Damage",
-				"+15-20% to Lightning Skill Damage",
+				"+3 to Spear Storm (Amazon Only)",
+				"+180-210% Enhanced Damage",
+				"+20-25% to Lightning Skill Damage",
 				"+5-8 Life after each Kill",
-				"+132-222 to Attack Rating"
+				"+176-282 to Attack Rating",
+				"+53-71 to Life"
 			],
 			"name": "Spear of the Storm Queen",
 			"req": 76,
@@ -11298,12 +11651,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"+1 to All Skills",
+				"+2 to All Skills",
 				"+3 to [random class] Skills (one of Amazon, Spartan)",
-				"+170-210% Enhanced Damage",
+				"+200-240% Enhanced Damage",
 				"+20% Increased Attack Speed",
-				"+6% Critical Hit Chance",
-				"3-5% Life Stolen per Hit"
+				"+7-8% Critical Hit Chance",
+				"4-6% Life Stolen per Hit",
+				"+59-78 to Life",
+				"+6-9 Life after each Kill"
 			],
 			"name": "Ray of the Last Dawn",
 			"req": 86,
@@ -11374,7 +11729,7 @@
 				"+10% Faster Hit Recovery",
 				"All Resistances +3-5",
 				"+3-6% Chance to Block",
-				"+10-15 to Life",
+				"+11-16 to Life",
 				"Physical Damage Taken Reduced by 1-2%"
 			],
 			"name": "Tavern Door",
@@ -11420,7 +11775,7 @@
 				"All Resistances +5-8",
 				"+30-40 Defense",
 				"+6-11% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 1-3%"
+				"Physical Damage Taken Reduced by 2-3%"
 			],
 			"name": "Crossbearer",
 			"req": 10,
@@ -11461,9 +11816,9 @@
 				"+10% Chance to Block",
 				"Lightning Resist +25%",
 				"+20 to Mana",
-				"+31-51 Defense",
+				"+37-58 Defense",
 				"+7-12% Faster Hit Recovery",
-				"+16-22 to Life"
+				"+18-25 to Life"
 			],
 			"name": "Mirrorward",
 			"req": 16,
@@ -11506,7 +11861,7 @@
 				"+8% Chance to Block",
 				"Physical Damage Taken Reduced by 2-3%",
 				"+7-12% Faster Hit Recovery",
-				"+18-25 to Life"
+				"+20-28 to Life"
 			],
 			"name": "Thornshell",
 			"req": 20,
@@ -11551,7 +11906,7 @@
 				"+50-70 Defense",
 				"+25-30 to Life",
 				"+8-13% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 2-3%"
+				"Physical Damage Taken Reduced by 2-4%"
 			],
 			"name": "Shield of the Three Hundred",
 			"req": 24,
@@ -11595,8 +11950,8 @@
 				"+12% Chance to Block",
 				"Physical Damage Taken Reduced by 4%",
 				"+60-90 Defense",
-				"All Resistances +5-8",
-				"+23-30 to Life"
+				"All Resistances +6-10",
+				"+26-36 to Life"
 			],
 			"name": "Wall of the Faithful",
 			"req": 30,
@@ -11640,8 +11995,8 @@
 				"+8% Chance to Block",
 				"Poison Resist +25%",
 				"+30 to Mana",
-				"+25-33 to Life",
-				"+53-83 Defense"
+				"+28-39 to Life",
+				"+65-99 Defense"
 			],
 			"name": "Gravestone Ward",
 			"req": 34,
@@ -11683,8 +12038,8 @@
 				"+10% Chance to Block",
 				"All Resistances +8-10",
 				"+30-40 to Life",
-				"+61-94 Defense",
-				"Physical Damage Taken Reduced by 3-4%"
+				"+74-112 Defense",
+				"Physical Damage Taken Reduced by 3-5%"
 			],
 			"name": "The Bleeding Icon",
 			"req": 40,
@@ -11722,7 +12077,7 @@
 				"+100-140 Defense",
 				"Fire Resist +30%",
 				"+10-15% Faster Hit Recovery",
-				"All Resistances +7-10"
+				"All Resistances +8-12"
 			],
 			"name": "Aegis of Ruin",
 			"req": 46,
@@ -11757,8 +12112,8 @@
 				"Physical Damage Taken Reduced by 6%",
 				"+40-50 to Life",
 				"+15% Faster Hit Recovery",
-				"All Resistances +7-10",
-				"+73-112 Defense"
+				"All Resistances +8-12",
+				"+90-135 Defense"
 			],
 			"name": "The Martyr's Door",
 			"req": 50,
@@ -11791,12 +12146,13 @@
 			"kind": "unique",
 			"lvl": 56,
 			"mods": [
+				"+1 to All Skills",
 				"+2 to Spartan Skills",
-				"+14% Chance to Block",
-				"+120-160 Defense",
-				"All Resistances +10",
+				"+15% Chance to Block",
+				"+150-190 Defense",
+				"All Resistances +12",
 				"+11-16% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 3-5%"
+				"Physical Damage Taken Reduced by 4-6%"
 			],
 			"name": "Bulwark of Dusk",
 			"req": 54,
@@ -11829,12 +12185,13 @@
 			"kind": "unique",
 			"lvl": 60,
 			"mods": [
-				"+2 to Paladin Skills",
-				"+2 to Wrath Aura (Paladin Only)",
-				"All Resistances +12",
+				"+1 to All Skills",
+				"+3 to Paladin Skills",
+				"+3 to Wrath Aura (Paladin Only)",
+				"All Resistances +15",
 				"+12% Chance to Block",
 				"+12-17% Faster Hit Recovery",
-				"+36-47 to Life"
+				"+42-57 to Life"
 			],
 			"name": "Ashen Reliquary",
 			"req": 58,
@@ -11865,12 +12222,13 @@
 			"kind": "unique",
 			"lvl": 64,
 			"mods": [
-				"+12% Chance to Block",
+				"+1 to All Skills",
+				"+14% Chance to Block",
 				"Cold Resist +40%",
-				"+45-55 to Life",
-				"Attacker Takes Damage of 20",
+				"+55-65 to Life",
+				"Attacker Takes Damage of 25",
 				"+12-17% Faster Hit Recovery",
-				"Physical Damage Taken Reduced by 4-6%"
+				"Physical Damage Taken Reduced by 5-6%"
 			],
 			"name": "The Cold Vow",
 			"req": 62,
@@ -11901,12 +12259,13 @@
 			"kind": "unique",
 			"lvl": 70,
 			"mods": [
-				"+1 to All Skills",
-				"+15% Chance to Block",
-				"All Resistances +14-18",
-				"+160-200 Defense",
-				"+41-53 to Life",
-				"+13-18% Faster Hit Recovery"
+				"+2 to All Skills",
+				"+18% Chance to Block",
+				"All Resistances +16-22",
+				"+190-240 Defense",
+				"+48-65 to Life",
+				"+13-18% Faster Hit Recovery",
+				"Physical Damage Taken Reduced by 5-7%"
 			],
 			"name": "Wall of the Last Light",
 			"req": 68,
@@ -11937,11 +12296,12 @@
 			"kind": "unique",
 			"lvl": 74,
 			"mods": [
-				"30-40% Better Chance of Getting Magic Items",
+				"+1 to All Skills",
+				"35-50% Better Chance of Getting Magic Items",
 				"+12% Chance to Block",
-				"+50-60 to Life",
-				"All Resistances +10",
-				"+100-151 Defense",
+				"+60-70 to Life",
+				"All Resistances +12",
+				"+125-184 Defense",
 				"+13-18% Faster Hit Recovery"
 			],
 			"name": "Lantern of the Lost",
@@ -11975,12 +12335,14 @@
 			"kind": "unique",
 			"lvl": 78,
 			"mods": [
+				"+1 to All Skills",
 				"+3 to Spartan Skills",
-				"+2 to Shield Wall Aura (Spartan Only)",
-				"+15% Chance to Block",
+				"+3 to Shield Wall Aura (Spartan Only)",
+				"+18% Chance to Block",
 				"Lightning Resist +40%",
-				"+180-220 Defense",
-				"Physical Damage Taken Reduced by 4-6%"
+				"+220-270 Defense",
+				"Physical Damage Taken Reduced by 5-7%",
+				"All Resistances +11-16"
 			],
 			"name": "Stormwall",
 			"req": 76,
@@ -12006,12 +12368,14 @@
 			"kind": "unique",
 			"lvl": 84,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Paladin Skills",
-				"+2 to Tempest Aura (Paladin Only)",
-				"+18% Chance to Block",
-				"All Resistances +16-20",
-				"+60-70 to Life",
-				"+14-19% Faster Hit Recovery"
+				"+3 to Tempest Aura (Paladin Only)",
+				"+20% Chance to Block",
+				"All Resistances +18-24",
+				"+70-85 to Life",
+				"+14-19% Faster Hit Recovery",
+				"Physical Damage Taken Reduced by 6-8%"
 			],
 			"name": "Bastion of the Unbroken",
 			"req": 82,
@@ -12035,12 +12399,14 @@
 			"kind": "unique",
 			"lvl": 88,
 			"mods": [
-				"+1 to All Skills",
-				"Attacker Takes Damage of 50-70",
-				"+15% Chance to Block",
-				"Physical Damage Taken Reduced by 8%",
-				"+60-80 to Life",
-				"All Resistances +10-14"
+				"+2 to All Skills",
+				"Attacker Takes Damage of 60-90",
+				"+18% Chance to Block",
+				"Physical Damage Taken Reduced by 10%",
+				"+70-90 to Life",
+				"All Resistances +12-18",
+				"+15-20% Faster Hit Recovery",
+				"+147-216 Defense"
 			],
 			"name": "Oathbreaker's Ward",
 			"req": 86,
@@ -12064,12 +12430,14 @@
 			"kind": "unique",
 			"lvl": 90,
 			"mods": [
-				"+2 to All Skills",
-				"+15% Chance to Block",
-				"All Resistances +18-22",
-				"+15% Faster Cast Rate",
-				"+60-70 to Life",
-				"+120-180 Defense"
+				"+3 to All Skills",
+				"+18% Chance to Block",
+				"All Resistances +20-25",
+				"+15-20% Faster Cast Rate",
+				"+70-80 to Life",
+				"+10-15% to Spell Damage",
+				"+150-220 Defense",
+				"Physical Damage Taken Reduced by 6-8%"
 			],
 			"name": "Hymnal Shield",
 			"req": 88,
@@ -12099,8 +12467,8 @@
 				"+2 to Raise Dead (Necromancer Only)",
 				"+15-20 to Mana",
 				"+5% Chance to Block",
-				"All Resistances +3-6",
-				"+10-15 to Life"
+				"All Resistances +4-6",
+				"+11-16 to Life"
 			],
 			"name": "Grinning Trophy",
 			"req": 4,
@@ -12145,7 +12513,7 @@
 				"Poison Resist +25%",
 				"+8% Chance to Block",
 				"Physical Damage Taken Reduced by 2-3%",
-				"+18-25 to Life"
+				"+20-28 to Life"
 			],
 			"name": "Head of the Plague Doctor",
 			"req": 20,
@@ -12189,8 +12557,8 @@
 				"+2 to Marrow Lance (Necromancer Only)",
 				"+35-45 to Mana",
 				"+10% Chance to Block",
-				"+25-34 to Life",
-				"All Resistances +6-9"
+				"+30-40 to Life",
+				"All Resistances +7-10"
 			],
 			"name": "Wrapped Whisperer",
 			"req": 36,
@@ -12230,11 +12598,12 @@
 			"kind": "unique",
 			"lvl": 58,
 			"mods": [
-				"+2 to Necromancer Skills",
-				"+2 to Ossuary Colossus (Necromancer Only)",
+				"+1 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3 to Ossuary Colossus (Necromancer Only)",
 				"+12% Chance to Block",
-				"All Resistances +10-12",
-				"+35-46 to Life",
+				"All Resistances +12-15",
+				"+41-56 to Life",
 				"+11-16% Faster Hit Recovery"
 			],
 			"name": "The Weeping Stone",
@@ -12268,12 +12637,14 @@
 			"kind": "unique",
 			"lvl": 82,
 			"mods": [
+				"+2 to All Skills",
 				"+3 to Necromancer Skills",
-				"+2-3 to Legion of the Grave (Necromancer Only)",
-				"+15-20% to Poison Skill Damage",
+				"+3 to Legion of the Grave (Necromancer Only)",
+				"+20-25% to Poison Skill Damage",
 				"+15% Chance to Block",
-				"+50-60 to Life",
-				"Physical Damage Taken Reduced by 5-7%"
+				"+60-70 to Life",
+				"Physical Damage Taken Reduced by 6-7%",
+				"+137-202 Defense"
 			],
 			"name": "Skull of the Arch-Fiend",
 			"req": 80,
