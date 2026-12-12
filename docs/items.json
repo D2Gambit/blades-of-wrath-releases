@@ -33,7 +33,7 @@
 			"name": "Warlock"
 		}
 	},
-	"generated": "2026-12-11",
+	"generated": "2026-12-12",
 	"pools": {
 		"*": [
 			"paladin",
@@ -5673,9 +5673,9 @@
 				"15-20% Better Chance of Getting Magic Items",
 				"+15-20 to Life",
 				"+5 to Dexterity",
-				"+12-18 to Mana",
 				"All Resistances +4-6",
-				"+6-11% Faster Cast Rate"
+				"+38-68 to Attack Rating",
+				"+2-4% Critical Hit Chance"
 			],
 			"name": "Nightfall Loop",
 			"req": 8,
@@ -5761,7 +5761,7 @@
 				"+8-10 to Strength",
 				"+10-15% Enhanced Damage",
 				"+21-30 to Life",
-				"10-18% Better Chance of Getting Magic Items"
+				"+3-4% Critical Hit Chance"
 			],
 			"name": "The Widow's Band",
 			"req": 22,
@@ -6111,9 +6111,9 @@
 				"+6-8% Critical Hit Chance",
 				"+25-40% Enhanced Damage",
 				"+200-300 to Attack Rating",
-				"+43-61 to Mana",
 				"All Resistances +11-16",
-				"+52-69 to Life"
+				"+52-69 to Life",
+				"22-35% Better Chance of Getting Magic Items"
 			],
 			"name": "Bloodbound Seal",
 			"req": 74,
@@ -6384,8 +6384,8 @@
 				"+10-12 to Dexterity",
 				"+80-100 to Attack Rating",
 				"+3-4% Critical Hit Chance",
-				"10-17% Better Chance of Getting Magic Items",
-				"All Resistances +5-8"
+				"All Resistances +5-8",
+				"+20-28 to Life"
 			],
 			"name": "Eye of the Crow Mother",
 			"req": 20,
@@ -6474,8 +6474,8 @@
 				"All Resistances +10-12",
 				"+35-45 to Mana",
 				"Replenish 3-4 Life per Second",
-				"13-22% Better Chance of Getting Magic Items",
-				"+9-14% Faster Cast Rate"
+				"+4-5% Critical Hit Chance",
+				"+95-156 to Attack Rating"
 			],
 			"name": "Tear of the Seraph",
 			"req": 36,
@@ -6566,9 +6566,9 @@
 				"+15-20 to Strength",
 				"+50-60 to Life",
 				"Physical Damage Taken Reduced by 5%",
-				"+11-16% Faster Cast Rate",
 				"17-29% Better Chance of Getting Magic Items",
-				"+34-48 to Mana"
+				"+4-6% Critical Hit Chance",
+				"All Resistances +9-13"
 			],
 			"name": "Heart of the Mountain",
 			"req": 54,
@@ -6606,9 +6606,9 @@
 				"4-5% Life Stolen per Hit",
 				"+15% Increased Attack Speed",
 				"+50-60 to Life",
-				"+12-17% Faster Cast Rate",
 				"18-30% Better Chance of Getting Magic Items",
-				"+36-50 to Mana"
+				"+5-6% Critical Hit Chance",
+				"All Resistances +9-14"
 			],
 			"name": "Fang of the Old Wolf",
 			"req": 58,
@@ -6694,9 +6694,9 @@
 				"+25-35% Critical Hit Damage",
 				"4-5% Life Stolen per Hit",
 				"+50-60 to Life",
-				"+176-282 to Attack Rating",
+				"+5-7% Critical Hit Chance",
 				"22-36% Better Chance of Getting Magic Items",
-				"+14-19% Faster Cast Rate"
+				"+176-282 to Attack Rating"
 			],
 			"name": "Warlord's Torc",
 			"req": 76,
@@ -10439,7 +10439,7 @@
 			"mods": [
 				"+1 to All Skills",
 				"+3 to Necromancer Skills",
-				"+2 to Blight Nova (Necromancer Only)",
+				"+2 to Plague Swamp (Necromancer Only)",
 				"+14-18% to Poison Skill Damage",
 				"+15% Faster Cast Rate",
 				"+28-40 to Mana",
