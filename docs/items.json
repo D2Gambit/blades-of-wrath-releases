@@ -2349,6 +2349,247 @@
 			]
 		},
 		{
+			"base": "Sharp Quiver",
+			"btype": "quiver",
+			"classes": [],
+			"icon": "icons/u_fletchers_pride.png",
+			"id": "fletchers_pride",
+			"kind": "unique",
+			"lvl": 10,
+			"mods": [
+				"+15% Enhanced Damage (base)",
+				"+20-30% Enhanced Damage",
+				"+40-60 to Attack Rating",
+				"+5-8 to Dexterity",
+				"+10-15 to Life",
+				"+6-12% Faster Run/Walk",
+				"+6-11% Increased Attack Speed"
+			],
+			"name": "Fletcher's Pride",
+			"req": 8,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Normal",
+					"mlvl": 10,
+					"zone": "The Dune Sea"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Nightmare",
+					"mlvl": 40,
+					"zone": "Hollowmere Fields"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Quick Quiver",
+			"btype": "quiver",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_thornwood_quiver.png",
+			"id": "thornwood_quiver",
+			"kind": "unique",
+			"lvl": 28,
+			"mods": [
+				"+15% Increased Attack Speed (base)",
+				"+1 to Amazon Skills",
+				"+10% Increased Attack Speed",
+				"+3-4% Critical Hit Chance",
+				"+80-110 to Attack Rating",
+				"Poison Resist +20%",
+				"+50-76% Enhanced Damage"
+			],
+			"name": "Thornwood Quiver",
+			"req": 26,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Normal",
+					"mlvl": 28,
+					"zone": "Charnel Furnace"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Nightmare",
+					"mlvl": 40,
+					"zone": "Hollowmere Fields"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Quick Quiver",
+			"btype": "quiver",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_windrunners_quiver.png",
+			"id": "windrunners_quiver",
+			"kind": "unique",
+			"lvl": 46,
+			"mods": [
+				"+15% Increased Attack Speed (base)",
+				"+1 to All Skills",
+				"+2 to Amazon Skills",
+				"+2 to Split Volley (Amazon Only)",
+				"+15% Increased Attack Speed",
+				"+15% Faster Run/Walk",
+				"+10-12 to Dexterity",
+				"+111-182 to Attack Rating"
+			],
+			"name": "Windrunner's Quiver",
+			"req": 44,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 46,
+					"zone": "Abbey Catacombs"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Penetrating Quiver",
+			"btype": "quiver",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_heartseeker.png",
+			"id": "heartseeker",
+			"kind": "unique",
+			"lvl": 62,
+			"mods": [
+				"-15% to Target Defense (base)",
+				"+1 to All Skills",
+				"+2 to Amazon Skills",
+				"+2 to Aimed Shot (Amazon Only)",
+				"+5-6% Critical Hit Chance",
+				"+25-35% Critical Hit Damage",
+				"-10-15% to Target Defense",
+				"+12-17% Increased Attack Speed",
+				"+143-232 to Attack Rating"
+			],
+			"name": "Heartseeker",
+			"req": 60,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 62,
+					"zone": "Ember Gorge"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Sharp Quiver",
+			"btype": "quiver",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_quiver_of_the_last_light.png",
+			"id": "quiver_of_the_last_light",
+			"kind": "unique",
+			"lvl": 82,
+			"mods": [
+				"+15% Enhanced Damage (base)",
+				"+2 to All Skills",
+				"+3 to Amazon Skills",
+				"+3 to Blaze Arrow (Amazon Only)",
+				"+60-80% Enhanced Damage",
+				"Adds 20-35 to 50-70 Fire Damage",
+				"4-5% Life Stolen per Hit",
+				"+6-8% Critical Hit Chance",
+				"+55-74 to Life",
+				"All Resistances +11-17"
+			],
+			"name": "Quiver of the Last Light",
+			"req": 80,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 82,
+					"zone": "Witchlight Caverns"
+				}
+			]
+		},
+		{
+			"base": "Penetrating Quiver",
+			"btype": "quiver",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_hailstorm.png",
+			"id": "hailstorm",
+			"kind": "unique",
+			"lvl": 88,
+			"mods": [
+				"-15% to Target Defense (base)",
+				"+2 to All Skills",
+				"+3 to Amazon Skills",
+				"+3 to Arrow Rain (Amazon Only)",
+				"+50-70% Enhanced Damage",
+				"+6-8% Critical Hit Chance",
+				"+15% Increased Attack Speed",
+				"-15-20% to Target Defense",
+				"+15-25% Faster Run/Walk",
+				"+59-78 to Life"
+			],
+			"name": "Hailstorm",
+			"req": 86,
+			"slot": "quiver",
+			"where": [
+				{
+					"act": 3,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 88,
+					"zone": "Mangrove Shallows"
+				}
+			]
+		},
+		{
 			"base": "Quilted Armor",
 			"btype": "armor",
 			"classes": [],

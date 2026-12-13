@@ -12,8 +12,8 @@ const CLASS_ROLES = {
 const CASTER_WORDS = ["faster cast rate", "spell damage", "skill damage", "to mana", "mana after each kill", "mana per second"];
 const ATTACK_WORDS = ["enhanced damage", "attack speed", "attack rating", "critical hit", "life stolen", "mana stolen",
   "physical damage", "target defense", "adds ", "life after each kill"];
-const RANGED_BASES = ["bow", "gun", "javelin"];
-const SLOT_NAMES = { weapon: "Weapon", helm: "Helm", armor: "Body Armor", shield: "Shield / Off-hand", gloves: "Gloves",
+const RANGED_BASES = ["bow", "gun", "javelin", "quiver"];
+const SLOT_NAMES = { weapon: "Weapon", helm: "Helm", armor: "Body Armor", shield: "Shield / Off-hand", quiver: "Quiver", gloves: "Gloves",
   boots: "Boots", belt: "Belt", ring: "Ring", amulet: "Amulet" };
 
 let DATA = null;
@@ -266,7 +266,7 @@ function wire() {
   window.addEventListener("hashchange", () => { readHash(); render(); });
 }
 
-fetch("items.json?v=6f7277f-202612131524").then((r) => r.json()).then((d) => {
+fetch("items.json?v=7667a41-202612131612").then((r) => r.json()).then((d) => {
   DATA = d;
   $("gen").textContent = d.generated;
   wire();
