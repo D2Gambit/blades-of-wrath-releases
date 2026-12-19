@@ -266,7 +266,7 @@ function wire() {
   window.addEventListener("hashchange", () => { readHash(); render(); });
 }
 
-fetch("items.json?v=f16dcec-202612181639").then((r) => r.json()).then((d) => {
+fetch("items.json?v=fcb2ad5-202612181923").then((r) => r.json()).then((d) => {
   DATA = d;
   $("gen").textContent = d.generated;
   wire();
