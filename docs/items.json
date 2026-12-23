@@ -83,7 +83,8 @@
 					"mods": [
 						"All Resistances +15",
 						"+40% Enhanced Damage",
-						"Physical Damage Taken Reduced by 6%"
+						"Physical Damage Taken Reduced by 6%",
+						"Adds 4-10 Physical Damage"
 					],
 					"pieces": 3
 				}
@@ -164,7 +165,8 @@
 				{
 					"mods": [
 						"+20% Increased Attack Speed",
-						"+150 to Attack Rating"
+						"+150 to Attack Rating",
+						"Adds 3-8 Physical Damage"
 					],
 					"pieces": 2
 				},
@@ -452,7 +454,8 @@
 				{
 					"mods": [
 						"Adds 10-24 Fire Damage",
-						"Fire Resist +25%"
+						"Fire Resist +25%",
+						"Adds 8-20 Physical Damage"
 					],
 					"pieces": 2
 				},
@@ -548,7 +551,8 @@
 				{
 					"mods": [
 						"Physical Damage Taken Reduced by 8%",
-						"+12 Life after each Kill"
+						"+12 Life after each Kill",
+						"Adds 16-42 Physical Damage"
 					],
 					"pieces": 3
 				},
@@ -658,7 +662,8 @@
 					"mods": [
 						"+1 to Paladin Skills",
 						"+60% Enhanced Damage",
-						"+20% Faster Hit Recovery"
+						"+20% Faster Hit Recovery",
+						"Adds 14-36 Physical Damage"
 					],
 					"pieces": 4
 				}
@@ -761,7 +766,8 @@
 				{
 					"mods": [
 						"+15 to Dexterity",
-						"+20% Faster Run/Walk"
+						"+20% Faster Run/Walk",
+						"Adds 14-34 Physical Damage"
 					],
 					"pieces": 3
 				},
@@ -975,7 +981,8 @@
 				{
 					"mods": [
 						"All Resistances +15",
-						"+60 to Life"
+						"+60 to Life",
+						"Adds 14-36 Physical Damage"
 					],
 					"pieces": 3
 				},
@@ -1094,7 +1101,8 @@
 					"mods": [
 						"+1 to Spartan Skills",
 						"+8% Chance to Block",
-						"+50% Enhanced Damage"
+						"+50% Enhanced Damage",
+						"Adds 15-38 Physical Damage"
 					],
 					"pieces": 4
 				}
@@ -1403,7 +1411,8 @@
 				{
 					"mods": [
 						"+8% Critical Hit Chance",
-						"+20% Faster Run/Walk"
+						"+20% Faster Run/Walk",
+						"Adds 15-40 Physical Damage"
 					],
 					"pieces": 3
 				},
@@ -1486,6 +1495,996 @@
 					"mlvl": 44,
 					"zone": "Gallows Ridge"
 				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Paladin Skills",
+						"+15% Faster Cast Rate"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+25% to Spell Damage",
+						"+80 to Life"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"2 more Hallowed Hammers circle you"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Paladin Skills",
+						"+30% to Spell Damage",
+						"Radiant Nova also flings your circling hammers outward and back, for 120% of Radiant Nova's damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"paladin"
+			],
+			"id": "bright_choir",
+			"kind": "set",
+			"lvl": 62,
+			"name": "Vestry of the Bright Choir",
+			"pieces": [
+				{
+					"base": "Holy Scepter",
+					"btype": "mace",
+					"icon": "icons/s_bright_choir_mace.png",
+					"mods": [
+						"+2 to Paladin Skills",
+						"+20-25% to Spell Damage",
+						"+20% Faster Cast Rate",
+						"+15-20% to Lightning Skill Damage"
+					],
+					"name": "Choir's Handbell",
+					"slot": "weapon"
+				},
+				{
+					"base": "Circlet",
+					"btype": "helm",
+					"icon": "icons/s_bright_choir_helm.png",
+					"mods": [
+						"+1-2 to Paladin Skills",
+						"+50-60 to Mana",
+						"+10% Faster Cast Rate",
+						"+45-55 to Life"
+					],
+					"name": "Choir's Circlet",
+					"slot": "helm"
+				},
+				{
+					"base": "Hierarch Robe",
+					"btype": "armor",
+					"icon": "icons/s_bright_choir_armor.png",
+					"mods": [
+						"+1 to Paladin Skills",
+						"+70-85 to Life",
+						"All Resistances +14-18",
+						"+15% Faster Cast Rate"
+					],
+					"name": "Choir's Vestment",
+					"slot": "armor"
+				},
+				{
+					"base": "Amulet",
+					"btype": "amulet",
+					"icon": "icons/s_bright_choir_amulet.png",
+					"mods": [
+						"+1 to Paladin Skills",
+						"+12-16% to Spell Damage",
+						"+50-60 to Mana",
+						"All Resistances +10-12"
+					],
+					"name": "Choir's Tuning Star",
+					"slot": "amulet"
+				},
+				{
+					"base": "Plated Boots",
+					"btype": "boots",
+					"icon": "icons/s_bright_choir_boots.png",
+					"mods": [
+						"+25% Faster Run/Walk",
+						"+50-60 to Life",
+						"All Resistances +10-12",
+						"+10% Faster Hit Recovery"
+					],
+					"name": "Choir's Quiet Steps",
+					"slot": "boots"
+				}
+			],
+			"req": 60,
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 62,
+					"zone": "Ember Gorge"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Amazon Skills",
+						"+15% Increased Attack Speed"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+50% Enhanced Damage",
+						"+80 to Life",
+						"Adds 26-66 Physical Damage"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"You can keep 2 more Jungle Sentries"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Amazon Skills",
+						"+60% Enhanced Damage",
+						"Steady Shot makes every sentry and glider of yours fire with you, for 50% of their damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"amazon"
+			],
+			"id": "ironwood_battery",
+			"kind": "set",
+			"lvl": 66,
+			"name": "Ironwood Battery",
+			"pieces": [
+				{
+					"base": "Twin-Barrel Pistol",
+					"btype": "gun",
+					"icon": "icons/s_ironwood_battery_gun.png",
+					"mods": [
+						"+2 to Amazon Skills",
+						"+170-200% Enhanced Damage",
+						"+20% Increased Attack Speed",
+						"+6-8% Critical Hit Chance"
+					],
+					"name": "Battery Twin-Barrel",
+					"slot": "weapon"
+				},
+				{
+					"base": "Hood",
+					"btype": "helm",
+					"icon": "icons/s_ironwood_battery_helm.png",
+					"mods": [
+						"+1-2 to Amazon Skills",
+						"+50-60 to Life",
+						"+4-5% Critical Hit Chance",
+						"All Resistances +10-12"
+					],
+					"name": "Battery Spotter's Hood",
+					"slot": "helm"
+				},
+				{
+					"base": "Studded Leather",
+					"btype": "armor",
+					"icon": "icons/s_ironwood_battery_armor.png",
+					"mods": [
+						"+1 to Amazon Skills",
+						"+75-90 to Life",
+						"All Resistances +14-18",
+						"Fire Resist +25-30%"
+					],
+					"name": "Battery Powder-Coat",
+					"slot": "armor"
+				},
+				{
+					"base": "Heavy Gloves",
+					"btype": "gloves",
+					"icon": "icons/s_ironwood_battery_gloves.png",
+					"mods": [
+						"+20% Increased Attack Speed",
+						"+12-15 to Dexterity",
+						"4% Life Stolen per Hit",
+						"+15-20% Critical Hit Damage"
+					],
+					"name": "Battery Loader's Grips",
+					"slot": "gloves"
+				},
+				{
+					"base": "Heavy Belt",
+					"btype": "belt",
+					"icon": "icons/s_ironwood_battery_belt.png",
+					"mods": [
+						"+25-35% Enhanced Damage",
+						"+60-70 to Life",
+						"+120-160 to Attack Rating",
+						"+15% Faster Hit Recovery"
+					],
+					"name": "Battery Shot-Belt",
+					"slot": "belt"
+				}
+			],
+			"req": 64,
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 66,
+					"zone": "Howling Pits"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Sorceress Skills",
+						"+15% Faster Cast Rate"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+20% to Fire Skill Damage",
+						"+80 to Life"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"Fireball sets the ground alight for 2 seconds, burning foes for 25% of its damage each second"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Sorceress Skills",
+						"+30% to Spell Damage",
+						"Every third Fireball also calls down Skyfall, for 40% of its damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"sorceress"
+			],
+			"id": "cinder_vigil",
+			"kind": "set",
+			"lvl": 68,
+			"name": "Raiment of the Cinder Vigil",
+			"pieces": [
+				{
+					"base": "Runed Staff",
+					"btype": "staff",
+					"icon": "icons/s_cinder_vigil_staff.png",
+					"mods": [
+						"+2 to Sorceress Skills",
+						"+25-30% to Fire Skill Damage",
+						"+20% Faster Cast Rate",
+						"+20-25% to Spell Damage"
+					],
+					"name": "Vigil-Keeper's Brand",
+					"slot": "weapon"
+				},
+				{
+					"base": "Crown",
+					"btype": "helm",
+					"icon": "icons/s_cinder_vigil_helm.png",
+					"mods": [
+						"+1-2 to Sorceress Skills",
+						"+60-70 to Mana",
+						"+10% Faster Cast Rate",
+						"+45-55 to Life"
+					],
+					"name": "Vigil-Keeper's Crown",
+					"slot": "helm"
+				},
+				{
+					"base": "Hierarch Robe",
+					"btype": "armor",
+					"icon": "icons/s_cinder_vigil_armor.png",
+					"mods": [
+						"+1 to Sorceress Skills",
+						"+70-80 to Life",
+						"All Resistances +14-18",
+						"Fire Resist +25-30%"
+					],
+					"name": "Vigil-Keeper's Mantle",
+					"slot": "armor"
+				},
+				{
+					"base": "Silk Wraps",
+					"btype": "gloves",
+					"icon": "icons/s_cinder_vigil_gloves.png",
+					"mods": [
+						"+15% Faster Cast Rate",
+						"+12-15% to Fire Skill Damage",
+						"+45-55 to Life",
+						"+40-50 to Mana"
+					],
+					"name": "Vigil-Keeper's Wraps",
+					"slot": "gloves"
+				},
+				{
+					"base": "Ring",
+					"btype": "ring",
+					"icon": "icons/s_cinder_vigil_ring.png",
+					"mods": [
+						"+10% Faster Cast Rate",
+						"+5-6 Mana after each Kill",
+						"+40-50 to Life",
+						"+10-12% to Fire Skill Damage"
+					],
+					"name": "Vigil-Keeper's Coal",
+					"slot": "ring"
+				}
+			],
+			"req": 66,
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 68,
+					"zone": "Sanctum of the Rift Lord"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Viking Skills",
+						"+15% Increased Attack Speed"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+30% Enhanced Damage",
+						"+90 to Life",
+						"Adds 28-72 Physical Damage"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"Twin Cyclone throws 1 more axe"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Viking Skills",
+						"+6% Critical Hit Chance",
+						"Thunderous Bellow flings a ring of axes out and back, for 60% of Axe Storm's damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"viking"
+			],
+			"id": "storm_crows",
+			"kind": "set",
+			"lvl": 70,
+			"name": "Harness of the Storm Crows",
+			"pieces": [
+				{
+					"base": "Tabar",
+					"btype": "axe",
+					"icon": "icons/s_storm_crows_axe.png",
+					"mods": [
+						"+2 to Viking Skills",
+						"+160-190% Enhanced Damage",
+						"+20% Increased Attack Speed",
+						"4-5% Life Stolen per Hit"
+					],
+					"name": "Storm Crow's Beak",
+					"slot": "weapon"
+				},
+				{
+					"base": "Winged Helm",
+					"btype": "helm",
+					"icon": "icons/s_storm_crows_helm.png",
+					"mods": [
+						"+1-2 to Viking Skills",
+						"+55-65 to Life",
+						"+5-6% Critical Hit Chance",
+						"All Resistances +10-12"
+					],
+					"name": "Storm Crow's Wings",
+					"slot": "helm"
+				},
+				{
+					"base": "Scale Mail",
+					"btype": "armor",
+					"icon": "icons/s_storm_crows_armor.png",
+					"mods": [
+						"+1 to Viking Skills",
+						"+80-95 to Life",
+						"All Resistances +14-18",
+						"Physical Damage Taken Reduced by 6%"
+					],
+					"name": "Storm Crow's Plumage",
+					"slot": "armor"
+				},
+				{
+					"base": "Chain Gloves",
+					"btype": "gloves",
+					"icon": "icons/s_storm_crows_gloves.png",
+					"mods": [
+						"+20% Increased Attack Speed",
+						"+12-15 to Strength",
+						"+20-25% Critical Hit Damage",
+						"+120-160 to Attack Rating"
+					],
+					"name": "Storm Crow's Talons",
+					"slot": "gloves"
+				},
+				{
+					"base": "Chain Boots",
+					"btype": "boots",
+					"icon": "icons/s_storm_crows_boots.png",
+					"mods": [
+						"+30% Faster Run/Walk",
+						"+50-60 to Life",
+						"All Resistances +10-12",
+						"Cold Resist +25-30%"
+					],
+					"name": "Storm Crow's Perch",
+					"slot": "boots"
+				}
+			],
+			"req": 68,
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 70,
+					"zone": "Icebound Caverns"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Spartan Skills",
+						"+10 to All Attributes"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"Your soldiers have 25% more life and deal 25% more damage",
+						"+90 to Life",
+						"Adds 28-74 Physical Damage"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"You can lead 1 more hoplite and 1 more archer"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Spartan Skills",
+						"Physical Damage Taken Reduced by 8%",
+						"Legion's Charge sends your soldiers in with it: they move and attack 50% faster for 5 seconds"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"spartan"
+			],
+			"id": "last_muster",
+			"kind": "set",
+			"lvl": 72,
+			"name": "Colours of the Last Muster",
+			"pieces": [
+				{
+					"base": "Partizan",
+					"btype": "spear",
+					"icon": "icons/s_last_muster_spear.png",
+					"mods": [
+						"+2 to Spartan Skills",
+						"+170-200% Enhanced Damage",
+						"+2 to Legion's Charge (Spartan Only)",
+						"+20% Increased Attack Speed"
+					],
+					"name": "Muster-Captain's Standard",
+					"slot": "weapon"
+				},
+				{
+					"base": "Knight Helm",
+					"btype": "helm",
+					"icon": "icons/s_last_muster_helm.png",
+					"mods": [
+						"+1-2 to Spartan Skills",
+						"+55-65 to Life",
+						"All Resistances +10-12",
+						"+2 to Raise Hoplites (Spartan Only)"
+					],
+					"name": "Muster-Captain's Plume",
+					"slot": "helm"
+				},
+				{
+					"base": "Crusader's Coat",
+					"btype": "armor",
+					"icon": "icons/s_last_muster_armor.png",
+					"mods": [
+						"+1 to Spartan Skills",
+						"+80-95 to Life",
+						"All Resistances +14-18",
+						"Physical Damage Taken Reduced by 6%"
+					],
+					"name": "Muster-Captain's Coat",
+					"slot": "armor"
+				},
+				{
+					"base": "Pavise",
+					"btype": "shield",
+					"icon": "icons/s_last_muster_shield.png",
+					"mods": [
+						"+15% Chance to Block",
+						"All Resistances +14-16",
+						"+55-65 to Life",
+						"+160-200 Defense"
+					],
+					"name": "Muster-Captain's Wall",
+					"slot": "shield"
+				},
+				{
+					"base": "Plated Belt",
+					"btype": "belt",
+					"icon": "icons/s_last_muster_belt.png",
+					"mods": [
+						"+20-25 to Strength",
+						"+60-70 to Life",
+						"+2 to Muster Archers (Spartan Only)",
+						"+15% Faster Hit Recovery"
+					],
+					"name": "Muster-Captain's Sash",
+					"slot": "belt"
+				}
+			],
+			"req": 70,
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 72,
+					"zone": "Hollow Halls of the Giants"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Warlock Skills",
+						"+15% Faster Cast Rate"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+25% to Spell Damage",
+						"+80 to Life"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"Drain Life draws on two more foes, for 60% of its damage"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Warlock Skills",
+						"+45% to Spell Damage",
+						"Corruption spreads to every foe within 3 yards of its victim, for 50% of its damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"warlock"
+			],
+			"id": "wasting_hour",
+			"kind": "set",
+			"lvl": 74,
+			"name": "Shroud of the Wasting Hour",
+			"pieces": [
+				{
+					"base": "Wisp Wand",
+					"btype": "wand",
+					"icon": "icons/s_wasting_hour_wand.png",
+					"mods": [
+						"+2 to Warlock Skills",
+						"+20-25% to Spell Damage",
+						"+20% Faster Cast Rate",
+						"+2-3 to Corruption (Warlock Only)"
+					],
+					"name": "Wasting Finger",
+					"slot": "weapon"
+				},
+				{
+					"base": "Mask",
+					"btype": "helm",
+					"icon": "icons/s_wasting_hour_helm.png",
+					"mods": [
+						"+1-2 to Warlock Skills",
+						"+60-70 to Mana",
+						"+10% Faster Cast Rate",
+						"+50-60 to Life"
+					],
+					"name": "Wasting Mask",
+					"slot": "helm"
+				},
+				{
+					"base": "Mage Robe",
+					"btype": "armor",
+					"icon": "icons/s_wasting_hour_armor.png",
+					"mods": [
+						"+1 to Warlock Skills",
+						"+75-90 to Life",
+						"All Resistances +14-18",
+						"+15% Faster Cast Rate"
+					],
+					"name": "Wasting Shroud",
+					"slot": "armor"
+				},
+				{
+					"base": "Amulet",
+					"btype": "amulet",
+					"icon": "icons/s_wasting_hour_amulet.png",
+					"mods": [
+						"+1 to Warlock Skills",
+						"+12-16% to Spell Damage",
+						"+50-60 to Mana",
+						"All Resistances +10-12"
+					],
+					"name": "Wasting Hourglass",
+					"slot": "amulet"
+				},
+				{
+					"base": "Sash",
+					"btype": "belt",
+					"icon": "icons/s_wasting_hour_belt.png",
+					"mods": [
+						"+60-70 to Life",
+						"+40-50 to Mana",
+						"+15% Faster Hit Recovery",
+						"Replenish 8-10 Life per Second"
+					],
+					"name": "Wasting Cord",
+					"slot": "belt"
+				}
+			],
+			"req": 72,
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 74,
+					"zone": "Summit of Storms"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Necromancer Skills",
+						"+15% Faster Cast Rate"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+25% to Spell Damage",
+						"+80 to Life"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"Marrow Lance splits in three; each foe is struck once"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Necromancer Skills",
+						"+30% to Spell Damage",
+						"Marrow Lance bursts up to 3 corpses it flies over, for 25% of Corpse Burst's damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"necromancer"
+			],
+			"id": "white_marrow",
+			"kind": "set",
+			"lvl": 76,
+			"name": "Reliquary of the White Marrow",
+			"pieces": [
+				{
+					"base": "Battle Staff",
+					"btype": "staff",
+					"icon": "icons/s_white_marrow_staff.png",
+					"mods": [
+						"+2 to Necromancer Skills",
+						"+22-28% to Spell Damage",
+						"+20% Faster Cast Rate",
+						"+60-70 to Mana"
+					],
+					"name": "Marrow Pilgrim's Crook",
+					"slot": "weapon"
+				},
+				{
+					"base": "Crown",
+					"btype": "helm",
+					"icon": "icons/s_white_marrow_helm.png",
+					"mods": [
+						"+1-2 to Necromancer Skills",
+						"+50-60 to Life",
+						"+10% Faster Cast Rate",
+						"All Resistances +10-12"
+					],
+					"name": "Marrow Pilgrim's Crown",
+					"slot": "helm"
+				},
+				{
+					"base": "Quilted Armor",
+					"btype": "armor",
+					"icon": "icons/s_white_marrow_armor.png",
+					"mods": [
+						"+1 to Necromancer Skills",
+						"+75-90 to Life",
+						"All Resistances +14-18",
+						"Physical Damage Taken Reduced by 6%"
+					],
+					"name": "Marrow Pilgrim's Vestment",
+					"slot": "armor"
+				},
+				{
+					"base": "Bone Gauntlets",
+					"btype": "gloves",
+					"icon": "icons/s_white_marrow_gloves.png",
+					"mods": [
+						"+15% Faster Cast Rate",
+						"+10-12% to Spell Damage",
+						"+50-60 to Mana",
+						"+4-5 Mana after each Kill"
+					],
+					"name": "Marrow Pilgrim's Fingers",
+					"slot": "gloves"
+				},
+				{
+					"base": "Bone Girdle",
+					"btype": "belt",
+					"icon": "icons/s_white_marrow_belt.png",
+					"mods": [
+						"+60-70 to Life",
+						"+8-10% to Spell Damage",
+						"+15% Faster Hit Recovery",
+						"All Resistances +10-12"
+					],
+					"name": "Marrow Pilgrim's Girdle",
+					"slot": "belt"
+				}
+			],
+			"req": 74,
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"bonus": [
+				{
+					"mods": [
+						"+1 to Ninja Skills",
+						"+15% Increased Attack Speed"
+					],
+					"pieces": 2
+				},
+				{
+					"mods": [
+						"+50% Enhanced Damage",
+						"+80 to Life",
+						"Adds 30-78 Physical Damage"
+					],
+					"pieces": 3
+				},
+				{
+					"mods": [
+						"+1 to All Skills",
+						"All Resistances +15",
+						"You can keep 1 more Shadow Clone"
+					],
+					"pieces": 4
+				},
+				{
+					"mods": [
+						"+2 to Ninja Skills",
+						"+10% Critical Hit Chance",
+						"Your Shadow Clones throw a piercing star whenever you use a thrown weapon skill, for 70% of its damage"
+					],
+					"pieces": 5
+				}
+			],
+			"classes": [
+				"ninja"
+			],
+			"id": "hundred_shadows",
+			"kind": "set",
+			"lvl": 78,
+			"name": "Guise of the Hundred Shadows",
+			"pieces": [
+				{
+					"base": "Stiletto",
+					"btype": "dagger",
+					"icon": "icons/s_hundred_shadows_dagger.png",
+					"mods": [
+						"+2 to Ninja Skills",
+						"+180-210% Enhanced Damage",
+						"+20% Increased Attack Speed",
+						"+6-8% Critical Hit Chance"
+					],
+					"name": "Shadow's Needle",
+					"slot": "weapon"
+				},
+				{
+					"base": "Hood",
+					"btype": "helm",
+					"icon": "icons/s_hundred_shadows_helm.png",
+					"mods": [
+						"+1-2 to Ninja Skills",
+						"+50-60 to Life",
+						"+20-25% Critical Hit Damage",
+						"All Resistances +10-12"
+					],
+					"name": "Shadow's Hood",
+					"slot": "helm"
+				},
+				{
+					"base": "Leather Armor",
+					"btype": "armor",
+					"icon": "icons/s_hundred_shadows_armor.png",
+					"mods": [
+						"+1 to Ninja Skills",
+						"+75-90 to Life",
+						"All Resistances +14-18",
+						"+15% Faster Run/Walk"
+					],
+					"name": "Shadow's Leathers",
+					"slot": "armor"
+				},
+				{
+					"base": "Leather Gloves",
+					"btype": "gloves",
+					"icon": "icons/s_hundred_shadows_gloves.png",
+					"mods": [
+						"+20% Increased Attack Speed",
+						"4% Life Stolen per Hit",
+						"+5% Critical Hit Chance",
+						"+12-15 to Dexterity"
+					],
+					"name": "Shadow's Fingers",
+					"slot": "gloves"
+				},
+				{
+					"base": "Light Belt",
+					"btype": "belt",
+					"icon": "icons/s_hundred_shadows_belt.png",
+					"mods": [
+						"+25-35% Enhanced Damage",
+						"+60-70 to Life",
+						"+15% Faster Hit Recovery",
+						"+120-160 to Attack Rating"
+					],
+					"name": "Shadow's Sash",
+					"slot": "belt"
+				}
+			],
+			"req": 76,
+			"where": [
 				{
 					"act": 1,
 					"anywhere": true,
@@ -1957,7 +2956,8 @@
 				"+100-140 Defense",
 				"+10-15% Increased Attack Speed",
 				"Cannot Be Frozen",
-				"+29-41 to Mana"
+				"+29-41 to Mana",
+				"Adds 14-19 to 35-48 Physical Damage"
 			],
 			"name": "Crimson Plume",
 			"req": 44,
@@ -1996,7 +2996,8 @@
 				"+6% Critical Hit Chance",
 				"+15% Faster Run/Walk",
 				"+35-45 to Life",
-				"All Resistances +8-12"
+				"All Resistances +8-12",
+				"Adds 14-19 to 37-50 Physical Damage"
 			],
 			"name": "Mask of a Thousand Faces",
 			"req": 46,
@@ -2035,7 +3036,8 @@
 				"+6-7% Critical Hit Chance",
 				"+12-15 to Dexterity",
 				"+10% Faster Run/Walk",
-				"All Resistances +8-12"
+				"All Resistances +8-12",
+				"Adds 15-20 to 38-52 Physical Damage"
 			],
 			"name": "Eagle-Eye Circlet",
 			"req": 48,
@@ -2074,7 +3076,8 @@
 				"+50-60 to Life",
 				"+15% Faster Hit Recovery",
 				"+12-15 to Strength",
-				"Physical Damage Taken Reduced by 4-6%"
+				"Physical Damage Taken Reduced by 4-6%",
+				"Adds 16-22 to 41-56 Physical Damage"
 			],
 			"name": "Grimhowl",
 			"req": 52,
@@ -2301,7 +3304,8 @@
 				"+70-85 to Life",
 				"All Resistances +15-18",
 				"+47-66 to Mana",
-				"Physical Damage Taken Reduced by 6-8%"
+				"Physical Damage Taken Reduced by 6-8%",
+				"Adds 24-33 to 63-86 Physical Damage"
 			],
 			"name": "Face of Nothing",
 			"req": 82,
@@ -2409,7 +3413,8 @@
 				"+3-4% Critical Hit Chance",
 				"+80-110 to Attack Rating",
 				"Poison Resist +20%",
-				"+50-76% Enhanced Damage"
+				"+50-76% Enhanced Damage",
+				"Adds 9-12 to 23-31 Physical Damage"
 			],
 			"name": "Thornwood Quiver",
 			"req": 26,
@@ -2456,7 +3461,8 @@
 				"+15% Increased Attack Speed",
 				"+15% Faster Run/Walk",
 				"+10-12 to Dexterity",
-				"+111-182 to Attack Rating"
+				"+111-182 to Attack Rating",
+				"Adds 14-19 to 35-48 Physical Damage"
 			],
 			"name": "Windrunner's Quiver",
 			"req": 44,
@@ -2497,7 +3503,8 @@
 				"+25-35% Critical Hit Damage",
 				"-10-15% to Target Defense",
 				"+12-17% Increased Attack Speed",
-				"+143-232 to Attack Rating"
+				"+143-232 to Attack Rating",
+				"Adds 18-25 to 47-64 Physical Damage"
 			],
 			"name": "Heartseeker",
 			"req": 60,
@@ -2574,7 +3581,8 @@
 				"+15% Increased Attack Speed",
 				"-15-20% to Target Defense",
 				"+15-25% Faster Run/Walk",
-				"+59-78 to Life"
+				"+59-78 to Life",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Hailstorm",
 			"req": 86,
@@ -2866,7 +3874,8 @@
 				"+4-5% Critical Hit Chance",
 				"+10-12 to Dexterity",
 				"+30-40 to Life",
-				"All Resistances +6-9"
+				"All Resistances +6-9",
+				"Adds 9-13 to 24-33 Physical Damage"
 			],
 			"name": "Cloak of Silent Steps",
 			"req": 28,
@@ -3004,7 +4013,8 @@
 				"+12-15 to Dexterity",
 				"+15% Faster Run/Walk",
 				"+80-110 Defense",
-				"Physical Damage Taken Reduced by 3-5%"
+				"Physical Damage Taken Reduced by 3-5%",
+				"Adds 12-16 to 31-43 Physical Damage"
 			],
 			"name": "Huntress's Second Skin",
 			"req": 38,
@@ -3168,7 +4178,8 @@
 				"+15-20% Increased Attack Speed",
 				"All Resistances +12-20",
 				"+60-80 to Life",
-				"+11-16% Faster Hit Recovery"
+				"+11-16% Faster Hit Recovery",
+				"Adds 17-23 to 44-60 Physical Damage"
 			],
 			"name": "Robe of Shadows",
 			"req": 56,
@@ -3327,7 +4338,8 @@
 				"+20-25 to Strength",
 				"4-5% Life Stolen per Hit",
 				"Cannot Be Frozen",
-				"+134-198 Defense"
+				"+134-198 Defense",
+				"Adds 23-31 to 60-82 Physical Damage"
 			],
 			"name": "Duskforged Plate",
 			"req": 78,
@@ -3675,7 +4687,8 @@
 				"+80-110 to Attack Rating",
 				"+10 to Dexterity",
 				"All Resistances +5-8",
-				"+18-26 to Mana"
+				"+18-26 to Mana",
+				"Adds 7-10 to 18-25 Physical Damage"
 			],
 			"name": "Fletcher's Cord",
 			"req": 20,
@@ -3976,7 +4989,8 @@
 				"+12-15 to Strength",
 				"+45-55 to Life",
 				"+90-135 Defense",
-				"Physical Damage Taken Reduced by 4-5%"
+				"Physical Damage Taken Reduced by 4-5%",
+				"Adds 15-21 to 40-54 Physical Damage"
 			],
 			"name": "Wolfgut Belt",
 			"req": 50,
@@ -4016,7 +5030,8 @@
 				"+5-6% Critical Hit Chance",
 				"+45-55 to Life",
 				"Physical Damage Taken Reduced by 4-6%",
-				"All Resistances +9-13"
+				"All Resistances +9-13",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Obi of the Night",
 			"req": 54,
@@ -4134,7 +5149,8 @@
 				"+140-180 Defense",
 				"+25-35% Enhanced Damage",
 				"Cannot Be Frozen",
-				"+13-18% Faster Hit Recovery"
+				"+13-18% Faster Hit Recovery",
+				"Adds 21-29 to 56-76 Physical Damage"
 			],
 			"name": "Titan's Girdle",
 			"req": 72,
@@ -4438,7 +5454,8 @@
 				"+25-35 Defense",
 				"+10% Increased Attack Speed",
 				"All Resistances +5-8",
-				"2-3% Life Stolen per Hit"
+				"2-3% Life Stolen per Hit",
+				"Adds 7-9 to 17-23 Physical Damage"
 			],
 			"name": "Ashgrip",
 			"req": 18,
@@ -4528,7 +5545,8 @@
 				"+15% Increased Attack Speed",
 				"+10-12 to Dexterity",
 				"+3-5% Critical Hit Chance",
-				"+75-125 to Attack Rating"
+				"+75-125 to Attack Rating",
+				"Adds 9-12 to 23-31 Physical Damage"
 			],
 			"name": "Bowyer's Grips",
 			"req": 26,
@@ -4620,7 +5638,8 @@
 				"+120-160 to Attack Rating",
 				"+35-45 to Life",
 				"2-4% Life Stolen per Hit",
-				"All Resistances +7-11"
+				"All Resistances +7-11",
+				"Adds 12-16 to 31-43 Physical Damage"
 			],
 			"name": "Spartan Vambraces",
 			"req": 38,
@@ -4703,7 +5722,8 @@
 				"+45-55 to Life",
 				"+15-25% Enhanced Damage",
 				"+119-194 to Attack Rating",
-				"3-4% Life Stolen per Hit"
+				"3-4% Life Stolen per Hit",
+				"Adds 15-20 to 38-52 Physical Damage"
 			],
 			"name": "Grip of the Colossus",
 			"req": 48,
@@ -4742,7 +5762,8 @@
 				"All Resistances +10-12",
 				"3-4% Life Stolen per Hit",
 				"+38-51 to Life",
-				"+11-16% Increased Attack Speed"
+				"+11-16% Increased Attack Speed",
+				"Adds 15-21 to 40-54 Physical Damage"
 			],
 			"name": "Hands of Mercy",
 			"req": 50,
@@ -4782,7 +5803,8 @@
 				"+12-15 to Strength",
 				"+20-30% Enhanced Damage",
 				"+4-6% Critical Hit Chance",
-				"+40-54 to Life"
+				"+40-54 to Life",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Blood-Soaked Wraps",
 			"req": 54,
@@ -4866,7 +5888,8 @@
 				"+15-20 to Dexterity",
 				"+50-60 to Life",
 				"+151-244 to Attack Rating",
-				"All Resistances +10-14"
+				"All Resistances +10-14",
+				"Adds 19-26 to 50-68 Physical Damage"
 			],
 			"name": "Talons of the Crow Mother",
 			"req": 64,
@@ -4945,7 +5968,8 @@
 				"Cannot Be Frozen",
 				"+176-282 to Attack Rating",
 				"+5-7% Critical Hit Chance",
-				"4-5% Life Stolen per Hit"
+				"4-5% Life Stolen per Hit",
+				"Adds 22-31 to 58-80 Physical Damage"
 			],
 			"name": "Hand of the Martyr",
 			"req": 76,
@@ -4976,7 +6000,7 @@
 				"+8% Critical Hit Chance",
 				"+20% Increased Attack Speed",
 				"+65-80 to Life",
-				"Adds 12-18 to 28-40 Physical Damage",
+				"Adds 24-32 to 61-84 Physical Damage",
 				"+184-295 to Attack Rating",
 				"All Resistances +11-17",
 				"4-6% Life Stolen per Hit"
@@ -5013,7 +6037,8 @@
 				"+6% Critical Hit Chance",
 				"Cannot Be Frozen",
 				"+58-77 to Life",
-				"+192-307 to Attack Rating"
+				"+192-307 to Attack Rating",
+				"Adds 25-34 to 64-87 Physical Damage"
 			],
 			"name": "Shadowtouch",
 			"req": 84,
@@ -5667,7 +6692,8 @@
 				"+15% Faster Hit Recovery",
 				"+10% Increased Attack Speed",
 				"Cannot Be Frozen",
-				"All Resistances +9-14"
+				"All Resistances +9-14",
+				"Adds 18-25 to 47-64 Physical Damage"
 			],
 			"name": "Wolfrun Boots",
 			"req": 60,
@@ -5707,7 +6733,8 @@
 				"+15-20 to Dexterity",
 				"20-32% Better Chance of Getting Magic Items",
 				"All Resistances +10-14",
-				"+46-62 to Life"
+				"+46-62 to Life",
+				"Adds 19-26 to 50-68 Physical Damage"
 			],
 			"name": "Tabi of the Unseen",
 			"req": 64,
@@ -5746,7 +6773,8 @@
 				"+20-30% Enhanced Damage",
 				"Cannot Be Frozen",
 				"All Resistances +11-16",
-				"22-35% Better Chance of Getting Magic Items"
+				"22-35% Better Chance of Getting Magic Items",
+				"Adds 22-30 to 57-78 Physical Damage"
 			],
 			"name": "Hellstride",
 			"req": 74,
@@ -6002,7 +7030,8 @@
 				"+8-10 to Strength",
 				"+10-15% Enhanced Damage",
 				"+21-30 to Life",
-				"+3-4% Critical Hit Chance"
+				"+3-4% Critical Hit Chance",
+				"Adds 8-10 to 20-27 Physical Damage"
 			],
 			"name": "The Widow's Band",
 			"req": 22,
@@ -6090,7 +7119,8 @@
 				"+30-35 to Life",
 				"+100-140 to Attack Rating",
 				"+9-14% Faster Cast Rate",
-				"14-23% Better Chance of Getting Magic Items"
+				"14-23% Better Chance of Getting Magic Items",
+				"Adds 12-16 to 31-43 Physical Damage"
 			],
 			"name": "Bloodmoon Band",
 			"req": 38,
@@ -6234,7 +7264,8 @@
 				"+8-10 to All Attributes",
 				"+35-45 to Life",
 				"+10% Increased Attack Speed",
-				"All Resistances +9-14"
+				"All Resistances +9-14",
+				"Adds 19-25 to 48-66 Physical Damage"
 			],
 			"name": "Ring of the Ninth Bell",
 			"req": 62,
@@ -6354,7 +7385,8 @@
 				"+200-300 to Attack Rating",
 				"All Resistances +11-16",
 				"+52-69 to Life",
-				"22-35% Better Chance of Getting Magic Items"
+				"22-35% Better Chance of Getting Magic Items",
+				"Adds 22-30 to 57-78 Physical Damage"
 			],
 			"name": "Bloodbound Seal",
 			"req": 74,
@@ -6626,7 +7658,8 @@
 				"+80-100 to Attack Rating",
 				"+3-4% Critical Hit Chance",
 				"All Resistances +5-8",
-				"+20-28 to Life"
+				"+20-28 to Life",
+				"Adds 7-10 to 18-25 Physical Damage"
 			],
 			"name": "Eye of the Crow Mother",
 			"req": 20,
@@ -6849,7 +7882,8 @@
 				"+50-60 to Life",
 				"18-30% Better Chance of Getting Magic Items",
 				"+5-6% Critical Hit Chance",
-				"All Resistances +9-14"
+				"All Resistances +9-14",
+				"Adds 18-24 to 46-62 Physical Damage"
 			],
 			"name": "Fang of the Old Wolf",
 			"req": 58,
@@ -6937,7 +7971,8 @@
 				"+50-60 to Life",
 				"+5-7% Critical Hit Chance",
 				"22-36% Better Chance of Getting Magic Items",
-				"+176-282 to Attack Rating"
+				"+176-282 to Attack Rating",
+				"Adds 22-31 to 58-80 Physical Damage"
 			],
 			"name": "Warlord's Torc",
 			"req": 76,
@@ -7210,7 +8245,8 @@
 				"3-4% Life Stolen per Hit",
 				"-15-20% to Target Defense",
 				"+83-138 to Attack Rating",
-				"+8-13% Increased Attack Speed"
+				"+8-13% Increased Attack Speed",
+				"Adds 10-13 to 25-35 Physical Damage"
 			],
 			"name": "Ironfang",
 			"req": 30,
@@ -7340,7 +8376,8 @@
 				"4-5% Life Stolen per Hit",
 				"All Resistances +9-13",
 				"+11-16% Increased Attack Speed",
-				"+40-54 to Life"
+				"+40-54 to Life",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Hymn of Ruin",
 			"req": 54,
@@ -7376,7 +8413,7 @@
 				"+1 to All Skills",
 				"+3 to Viking Skills",
 				"+170-200% Enhanced Damage",
-				"Adds 15-20 to 35-45 Physical Damage",
+				"Adds 20-28 to 53-72 Physical Damage",
 				"-30% to Target Defense",
 				"+13-18% Increased Attack Speed",
 				"+5-7 Life after each Kill",
@@ -7453,7 +8490,8 @@
 				"+196-314 to Attack Rating",
 				"+59-78 to Life",
 				"+6-9 Life after each Kill",
-				"All Resistances +12-18"
+				"All Resistances +12-18",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Heretic's Due",
 			"req": 86,
@@ -7657,7 +8695,8 @@
 				"+20% Critical Hit Damage",
 				"+10% Faster Hit Recovery",
 				"+8-13% Increased Attack Speed",
-				"+3-5% Critical Hit Chance"
+				"+3-5% Critical Hit Chance",
+				"Adds 9-13 to 24-33 Physical Damage"
 			],
 			"name": "Ogre's Toothpick",
 			"req": 28,
@@ -7703,7 +8742,8 @@
 				"-20% to Target Defense",
 				"+35-45 to Life",
 				"All Resistances +8-12",
-				"3-4% Life Stolen per Hit"
+				"3-4% Life Stolen per Hit",
+				"Adds 15-20 to 38-52 Physical Damage"
 			],
 			"name": "Warden's Truncheon",
 			"req": 48,
@@ -7783,7 +8823,8 @@
 				"4% Life Stolen per Hit",
 				"+5-7% Critical Hit Chance",
 				"+5-7 Life after each Kill",
-				"+147-238 to Attack Rating"
+				"+147-238 to Attack Rating",
+				"Adds 19-25 to 48-66 Physical Damage"
 			],
 			"name": "Skullsplitter's Cudgel",
 			"req": 62,
@@ -7854,7 +8895,8 @@
 				"+192-307 to Attack Rating",
 				"4-6% Life Stolen per Hit",
 				"+58-77 to Life",
-				"+6-8% Critical Hit Chance"
+				"+6-8% Critical Hit Chance",
+				"Adds 25-34 to 64-87 Physical Damage"
 			],
 			"name": "Gravebloom Bludgeon",
 			"req": 84,
@@ -8015,7 +9057,8 @@
 				"3-4% Life Stolen per Hit",
 				"+90-120 to Attack Rating",
 				"+3-4 Life after each Kill",
-				"+3-5% Critical Hit Chance"
+				"+3-5% Critical Hit Chance",
+				"Adds 10-13 to 25-35 Physical Damage"
 			],
 			"name": "The Penitent's Edge",
 			"req": 30,
@@ -8139,7 +9182,8 @@
 				"4-5% Life Stolen per Hit",
 				"+160-257 to Attack Rating",
 				"+5-7% Critical Hit Chance",
-				"+48-65 to Life"
+				"+48-65 to Life",
+				"Adds 20-28 to 53-72 Physical Damage"
 			],
 			"name": "Dawnbreaker",
 			"req": 68,
@@ -8178,7 +9222,8 @@
 				"+6-9 Life after each Kill",
 				"+188-301 to Attack Rating",
 				"+56-75 to Life",
-				"All Resistances +11-17"
+				"All Resistances +11-17",
+				"Adds 24-33 to 63-86 Physical Damage"
 			],
 			"name": "Grief of Ages",
 			"req": 82,
@@ -8295,7 +9340,8 @@
 				"+3-5 Life after each Kill",
 				"+20-28 to Life",
 				"+62-106 to Attack Rating",
-				"+7-12% Increased Attack Speed"
+				"+7-12% Increased Attack Speed",
+				"Adds 7-10 to 18-25 Physical Damage"
 			],
 			"name": "Butcher's Hymn",
 			"req": 20,
@@ -8341,7 +9387,8 @@
 				"+90-110% Enhanced Damage",
 				"Cold Resist +25%",
 				"+83-138 to Attack Rating",
-				"+3-4 Life after each Kill"
+				"+3-4 Life after each Kill",
+				"Adds 10-13 to 25-35 Physical Damage"
 			],
 			"name": "Twinblade of the Fjord",
 			"req": 30,
@@ -8387,7 +9434,8 @@
 				"4% Life Stolen per Hit",
 				"+15% Increased Attack Speed",
 				"Cannot Be Frozen",
-				"All Resistances +7-11"
+				"All Resistances +7-11",
+				"Adds 13-18 to 34-47 Physical Damage"
 			],
 			"name": "Raven's Feast",
 			"req": 42,
@@ -8427,7 +9475,8 @@
 				"+6% Critical Hit Chance",
 				"3-4% Life Stolen per Hit",
 				"All Resistances +9-13",
-				"+4-6 Life after each Kill"
+				"+4-6 Life after each Kill",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Gravecleaver",
 			"req": 54,
@@ -8508,7 +9557,8 @@
 				"+58-77 to Life",
 				"+192-307 to Attack Rating",
 				"+6-9 Life after each Kill",
-				"All Resistances +12-17"
+				"All Resistances +12-17",
+				"Adds 25-34 to 64-87 Physical Damage"
 			],
 			"name": "Worldsunder",
 			"req": 84,
@@ -8673,7 +9723,8 @@
 				"+15-20% Increased Attack Speed",
 				"+100-120% Enhanced Damage",
 				"+3-5 Life after each Kill",
-				"2-4% Life Stolen per Hit"
+				"2-4% Life Stolen per Hit",
+				"Adds 12-16 to 31-43 Physical Damage"
 			],
 			"name": "Needle of Night",
 			"req": 38,
@@ -8970,7 +10021,8 @@
 				"+15% Faster Hit Recovery",
 				"+8-10 to Vitality",
 				"+9-14% Increased Attack Speed",
-				"All Resistances +6-10"
+				"All Resistances +6-10",
+				"Adds 10-14 to 27-37 Physical Damage"
 			],
 			"name": "Partizan of the Guard",
 			"req": 32,
@@ -9016,7 +10068,8 @@
 				"-15-20% to Target Defense",
 				"+35-45 to Life",
 				"+10-15% Increased Attack Speed",
-				"All Resistances +7-11"
+				"All Resistances +7-11",
+				"Adds 13-17 to 33-45 Physical Damage"
 			],
 			"name": "Pikeman's Resolve",
 			"req": 40,
@@ -9056,7 +10109,8 @@
 				"All Resistances +12",
 				"+4-6 Life after each Kill",
 				"3-4% Life Stolen per Hit",
-				"+4-6% Critical Hit Chance"
+				"+4-6% Critical Hit Chance",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Dory of the Last Stand",
 			"req": 54,
@@ -9100,7 +10154,8 @@
 				"+7-8% Critical Hit Chance",
 				"+10% Faster Run/Walk",
 				"+5-7 Life after each Kill",
-				"+45-60 to Life"
+				"+45-60 to Life",
+				"Adds 19-25 to 48-66 Physical Damage"
 			],
 			"name": "Wingspear",
 			"req": 62,
@@ -9175,7 +10230,8 @@
 				"All Resistances +15-18",
 				"+6-9 Life after each Kill",
 				"4-6% Life Stolen per Hit",
-				"+59-78 to Life"
+				"+59-78 to Life",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Spear of the Ten Thousand",
 			"req": 86,
@@ -9759,7 +10815,8 @@
 				"+80-100% Enhanced Damage",
 				"3% Life Stolen per Hit",
 				"+67-112 to Attack Rating",
-				"All Resistances +5-8"
+				"All Resistances +5-8",
+				"Adds 8-10 to 20-27 Physical Damage"
 			],
 			"name": "Rending Hands",
 			"req": 22,
@@ -9805,7 +10862,8 @@
 				"+15% Increased Attack Speed",
 				"+4-5% Critical Hit Chance",
 				"+87-144 to Attack Rating",
-				"+27-37 to Life"
+				"+27-37 to Life",
+				"Adds 10-14 to 27-37 Physical Damage"
 			],
 			"name": "Twinfang",
 			"req": 32,
@@ -9891,7 +10949,8 @@
 				"+20% Increased Attack Speed",
 				"+12-15 to Dexterity",
 				"+4-6 Life after each Kill",
-				"+4-6% Critical Hit Chance"
+				"+4-6% Critical Hit Chance",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Talon of the Night Heron",
 			"req": 54,
@@ -9931,7 +10990,8 @@
 				"+30-35% Critical Hit Damage",
 				"4-5% Life Stolen per Hit",
 				"+12-17% Increased Attack Speed",
-				"All Resistances +10-14"
+				"All Resistances +10-14",
+				"Adds 19-26 to 50-68 Physical Damage"
 			],
 			"name": "Shadowclaw",
 			"req": 64,
@@ -10006,7 +11066,8 @@
 				"5-6% Life Stolen per Hit",
 				"All Resistances +12-18",
 				"+196-314 to Attack Rating",
-				"+6-9 Life after each Kill"
+				"+6-9 Life after each Kill",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Whisper of the Void",
 			"req": 86,
@@ -11002,7 +12063,8 @@
 				"+80-100% Enhanced Damage",
 				"+90-110 to Attack Rating",
 				"+8-14% Faster Run/Walk",
-				"All Resistances +5-8"
+				"All Resistances +5-8",
+				"Adds 8-10 to 20-27 Physical Damage"
 			],
 			"name": "Hornbow of the Steppe",
 			"req": 22,
@@ -11134,7 +12196,8 @@
 				"+6% Critical Hit Chance",
 				"3-4% Life Stolen per Hit",
 				"+11-16% Increased Attack Speed",
-				"+11-19% Faster Run/Walk"
+				"+11-19% Faster Run/Walk",
+				"Adds 16-22 to 43-58 Physical Damage"
 			],
 			"name": "Ravenshadow",
 			"req": 54,
@@ -11174,7 +12237,8 @@
 				"+20% Increased Attack Speed",
 				"+151-244 to Attack Rating",
 				"All Resistances +10-14",
-				"+12-21% Faster Run/Walk"
+				"+12-21% Faster Run/Walk",
+				"Adds 19-26 to 50-68 Physical Damage"
 			],
 			"name": "Gale of a Thousand Arrows",
 			"req": 64,
@@ -11215,7 +12279,8 @@
 				"+20% Increased Attack Speed",
 				"+53-71 to Life",
 				"+5-7% Critical Hit Chance",
-				"All Resistances +11-16"
+				"All Resistances +11-16",
+				"Adds 22-31 to 58-80 Physical Damage"
 			],
 			"name": "Moonpiercer",
 			"req": 76,
@@ -11249,7 +12314,8 @@
 				"5% Life Stolen per Hit",
 				"+59-78 to Life",
 				"+15-25% Faster Run/Walk",
-				"All Resistances +12-18"
+				"All Resistances +12-18",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Starfall Bow",
 			"req": 86,
@@ -11411,7 +12477,7 @@
 				"+2 to Amazon Skills",
 				"+2 to Boulder Roll (Amazon Only)",
 				"+80-100% Enhanced Damage",
-				"Adds 4-6 to 9-14 Physical Damage",
+				"Adds 7-10 to 18-25 Physical Damage",
 				"+62-106 to Attack Rating",
 				"All Resistances +5-8"
 			],
@@ -11459,7 +12525,8 @@
 				"+15% Increased Attack Speed",
 				"+120 to Attack Rating",
 				"+9-16% Faster Run/Walk",
-				"All Resistances +6-10"
+				"All Resistances +6-10",
+				"Adds 10-14 to 27-37 Physical Damage"
 			],
 			"name": "Twin Thunders",
 			"req": 32,
@@ -11505,7 +12572,8 @@
 				"+110-130% Enhanced Damage",
 				"+35 to Life",
 				"+103-169 to Attack Rating",
-				"+4-5% Critical Hit Chance"
+				"+4-5% Critical Hit Chance",
+				"Adds 13-17 to 33-45 Physical Damage"
 			],
 			"name": "Sentinel's Pride",
 			"req": 40,
@@ -11584,7 +12652,8 @@
 				"+30% Critical Hit Damage",
 				"+147-238 to Attack Rating",
 				"All Resistances +9-14",
-				"+5-7% Critical Hit Chance"
+				"+5-7% Critical Hit Chance",
+				"Adds 19-25 to 48-66 Physical Damage"
 			],
 			"name": "Hand of the Siege",
 			"req": 62,
@@ -11659,7 +12728,8 @@
 				"+196-314 to Attack Rating",
 				"+59-78 to Life",
 				"4-6% Life Stolen per Hit",
-				"All Resistances +12-18"
+				"All Resistances +12-18",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "The Last Word",
 			"req": 86,
@@ -11825,7 +12895,8 @@
 				"+80-100% Enhanced Damage",
 				"Cold Resist +25%",
 				"+8-13% Increased Attack Speed",
-				"+3-4% Critical Hit Chance"
+				"+3-4% Critical Hit Chance",
+				"Adds 8-10 to 20-27 Physical Damage"
 			],
 			"name": "Whaler's Harpoon",
 			"req": 22,
@@ -11956,7 +13027,8 @@
 				"+130-150% Enhanced Damage",
 				"+15% Faster Run/Walk",
 				"+11-16% Increased Attack Speed",
-				"+39-52 to Life"
+				"+39-52 to Life",
+				"Adds 16-22 to 41-56 Physical Damage"
 			],
 			"name": "Winged Messenger",
 			"req": 52,
@@ -11996,7 +13068,8 @@
 				"+15% Increased Attack Speed",
 				"All Resistances +9-14",
 				"+5-7 Life after each Kill",
-				"3-5% Life Stolen per Hit"
+				"3-5% Life Stolen per Hit",
+				"Adds 19-25 to 48-66 Physical Damage"
 			],
 			"name": "Phalanx Breaker",
 			"req": 62,
@@ -12072,7 +13145,8 @@
 				"4-6% Life Stolen per Hit",
 				"+59-78 to Life",
 				"+6-9 Life after each Kill",
-				"All Resistances +12-18"
+				"All Resistances +12-18",
+				"Adds 25-34 to 66-89 Physical Damage"
 			],
 			"name": "Ray of the Last Dawn",
 			"req": 86,
@@ -12456,7 +13530,8 @@
 				"All Resistances +10-12",
 				"+35-45 to Life",
 				"+74-112 Defense",
-				"Physical Damage Taken Reduced by 3-5%"
+				"Physical Damage Taken Reduced by 3-5%",
+				"Adds 13-17 to 33-45 Physical Damage"
 			],
 			"name": "The Bleeding Icon",
 			"req": 40,
@@ -13087,6 +14162,998 @@
 					"diff": "Hell",
 					"mlvl": 82,
 					"zone": "Witchlight Caverns"
+				}
+			]
+		},
+		{
+			"base": "Holy Scepter",
+			"btype": "mace",
+			"classes": [
+				"paladin"
+			],
+			"icon": "icons/u_hallowfall.png",
+			"id": "hallowfall",
+			"kind": "unique",
+			"lvl": 82,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Paladin Skills",
+				"Divine Rend hallows the ground for 4 seconds, burning foes for 18-24% of the blow each second and healing you",
+				"+200-240% Enhanced Damage",
+				"+30-40% Critical Hit Damage",
+				"4-5% Life Stolen per Hit",
+				"All Resistances +11-17",
+				"+184-295 to Attack Rating",
+				"+55-74 to Life",
+				"Adds 24-32 to 61-84 Physical Damage"
+			],
+			"name": "Hallowfall",
+			"req": 80,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 82,
+					"zone": "Witchlight Caverns"
+				}
+			]
+		},
+		{
+			"base": "Greaves",
+			"btype": "boots",
+			"classes": [
+				"paladin"
+			],
+			"icon": "icons/u_treads_of_the_twice_seen_saint.png",
+			"id": "treads_of_the_twice_seen_saint",
+			"kind": "unique",
+			"lvl": 74,
+			"mods": [
+				"+1 to All Skills",
+				"+2 to Paladin Skills",
+				"Holy Shift also smites and stuns foes around the place you leave, for 70-90% of its damage",
+				"+30% Faster Run/Walk",
+				"+65-80 to Life",
+				"All Resistances +12-15",
+				"+13-18% Faster Hit Recovery",
+				"+125-184 Defense"
+			],
+			"name": "Treads of the Twice-Seen Saint",
+			"req": 72,
+			"slot": "boots",
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 74,
+					"zone": "Summit of Storms"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Recurve Bow",
+			"btype": "bow",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_homeward_flight.png",
+			"id": "homeward_flight",
+			"kind": "unique",
+			"lvl": 80,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Amazon Skills",
+				"Split Volley's arrows fly back to you, piercing foes for 35-45% of their damage",
+				"+180-210% Enhanced Damage",
+				"+20% Increased Attack Speed",
+				"+6-8% Critical Hit Chance",
+				"All Resistances +11-17",
+				"4-6% Life Stolen per Hit",
+				"+180-289 to Attack Rating",
+				"Adds 23-31 to 60-82 Physical Damage"
+			],
+			"name": "Homeward Flight",
+			"req": 78,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Sun Javelin",
+			"btype": "javelin",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_stormroot.png",
+			"id": "stormroot",
+			"kind": "unique",
+			"lvl": 78,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Amazon Skills",
+				"Thunder Spear stands where it lands for 3 seconds, striking 2 nearby foes with lightning twice a second for 20-28% of its damage",
+				"+180-210% Enhanced Damage",
+				"Adds 8-15 to 60-90 Lightning Damage",
+				"+20% Increased Attack Speed",
+				"+5-7% Critical Hit Chance",
+				"All Resistances +11-16",
+				"+5-8 Life after each Kill"
+			],
+			"name": "Stormroot",
+			"req": 76,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Wrapped Sandals",
+			"btype": "boots",
+			"classes": [
+				"sorceress"
+			],
+			"icon": "icons/u_rimewake.png",
+			"id": "rimewake",
+			"kind": "unique",
+			"lvl": 70,
+			"mods": [
+				"+1 to All Skills",
+				"+2 to Sorceress Skills",
+				"Blink leaves a ring of frost behind, chilling foes for 60-80% of Frost Ring's damage",
+				"+30% Faster Run/Walk",
+				"+15-20% to Cold Skill Damage",
+				"+60-70 to Mana",
+				"21-33% Better Chance of Getting Magic Items",
+				"+13-18% Faster Hit Recovery"
+			],
+			"name": "Rimewake",
+			"req": 68,
+			"slot": "boots",
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 70,
+					"zone": "Icebound Caverns"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Talon Orb",
+			"btype": "orb",
+			"classes": [
+				"sorceress"
+			],
+			"icon": "icons/u_heavens_forked_tongue.png",
+			"id": "heavens_forked_tongue",
+			"kind": "unique",
+			"lvl": 84,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Sorceress Skills",
+				"Arc Chain forks, its second branch dealing 55-70% of its damage",
+				"+25-30% to Lightning Skill Damage",
+				"+20% Faster Cast Rate",
+				"+80-90 to Mana",
+				"All Resistances +11-17",
+				"+56-75 to Life",
+				"+14-21% to Spell Damage"
+			],
+			"name": "Heaven's Forked Tongue",
+			"req": 82,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 84,
+					"zone": "Saltglass Flats"
+				}
+			]
+		},
+		{
+			"base": "Double Axe",
+			"btype": "axe",
+			"classes": [
+				"viking"
+			],
+			"icon": "icons/u_kindler_of_the_deep_crack.png",
+			"id": "kindler_of_the_deep_crack",
+			"kind": "unique",
+			"lvl": 86,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Viking Skills",
+				"Earthshatter leaves a burning crack for 4 seconds, dealing 25-35% of its damage each second",
+				"+200-240% Enhanced Damage",
+				"+20-25 to Strength",
+				"4-5% Life Stolen per Hit",
+				"+58-77 to Life",
+				"All Resistances +12-17",
+				"+6-8% Critical Hit Chance",
+				"Adds 25-34 to 64-87 Physical Damage"
+			],
+			"name": "Kindler of the Deep Crack",
+			"req": 84,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 86,
+					"zone": "Sandstone Ruins"
+				}
+			]
+		},
+		{
+			"base": "Plated Belt",
+			"btype": "belt",
+			"classes": [
+				"viking"
+			],
+			"icon": "icons/u_the_undertow.png",
+			"id": "the_undertow",
+			"kind": "unique",
+			"lvl": 76,
+			"mods": [
+				"+2 to All Skills",
+				"+2 to Viking Skills",
+				"Whirling Fury drags in every foe within 5-6 yards",
+				"+75-90 to Life",
+				"+20-25 to Strength",
+				"Cannot Be Frozen",
+				"All Resistances +11-16",
+				"+43-61 to Mana",
+				"Physical Damage Taken Reduced by 5-7%"
+			],
+			"name": "The Undertow",
+			"req": 74,
+			"slot": "belt",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Pike",
+			"btype": "spear",
+			"classes": [
+				"spartan"
+			],
+			"icon": "icons/u_ghost_of_the_front_rank.png",
+			"id": "ghost_of_the_front_rank",
+			"kind": "unique",
+			"lvl": 82,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Spartan Skills",
+				"Every third Spear Thrust hurls a spectral spear through the ranks for 80-100% of its damage",
+				"+200-240% Enhanced Damage",
+				"+20% Increased Attack Speed",
+				"+6-8% Critical Hit Chance",
+				"4-6% Life Stolen per Hit",
+				"+55-74 to Life",
+				"+6-8 Life after each Kill",
+				"Adds 24-32 to 61-84 Physical Damage"
+			],
+			"name": "Ghost of the Front Rank",
+			"req": 80,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 82,
+					"zone": "Witchlight Caverns"
+				}
+			]
+		},
+		{
+			"base": "Tower Shield",
+			"btype": "shield",
+			"classes": [
+				"spartan"
+			],
+			"icon": "icons/u_ramparts_last_word.png",
+			"id": "ramparts_last_word",
+			"kind": "unique",
+			"lvl": 74,
+			"mods": [
+				"+1 to All Skills",
+				"+3 to Spartan Skills",
+				"Shield Bash sends a shockwave through the foes behind its target, stunning them for 50-65% of its damage",
+				"+18% Chance to Block",
+				"+200-260 Defense",
+				"+65-80 to Life",
+				"Physical Damage Taken Reduced by 5-7%",
+				"All Resistances +10-16"
+			],
+			"name": "Rampart's Last Word",
+			"req": 72,
+			"slot": "shield",
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 74,
+					"zone": "Summit of Storms"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Hierarch Robe",
+			"btype": "armor",
+			"classes": [
+				"warlock"
+			],
+			"icon": "icons/u_vestment_of_the_second_burning.png",
+			"id": "vestment_of_the_second_burning",
+			"kind": "unique",
+			"lvl": 80,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Warlock Skills",
+				"Soulfire Nova bursts again half a second later for 50-60% of its damage",
+				"+20-30% to Fire Skill Damage",
+				"+20% Faster Cast Rate",
+				"+80-95 to Life",
+				"All Resistances +15-18",
+				"+14-19% Faster Hit Recovery",
+				"+134-198 Defense"
+			],
+			"name": "Vestment of the Second Burning",
+			"req": 78,
+			"slot": "armor",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Barrow Wand",
+			"btype": "wand",
+			"classes": [
+				"warlock"
+			],
+			"icon": "icons/u_splinter_of_the_black_star.png",
+			"id": "splinter_of_the_black_star",
+			"kind": "unique",
+			"lvl": 86,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Warlock Skills",
+				"Shadow Bolt splits on its first foe into three bolts that seek others for 40-50% of its damage",
+				"+20-25% to Spell Damage",
+				"+20% Faster Cast Rate",
+				"+80-90 to Mana",
+				"All Resistances +12-17",
+				"+4-6 Mana after each Kill",
+				"+58-77 to Life"
+			],
+			"name": "Splinter of the Black Star",
+			"req": 84,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 86,
+					"zone": "Sandstone Ruins"
+				}
+			]
+		},
+		{
+			"base": "Amulet",
+			"btype": "amulet",
+			"classes": [
+				"necromancer"
+			],
+			"icon": "icons/u_gravediggers_regret.png",
+			"id": "gravediggers_regret",
+			"kind": "unique",
+			"lvl": 72,
+			"mods": [
+				"+1 to All Skills",
+				"+3 to Necromancer Skills",
+				"Your Raise Dead warriors burst when they fall or are replaced, dealing 120-160% of their life to nearby foes",
+				"+2 to Raise Dead (Necromancer Only)",
+				"+50-60 to Life",
+				"All Resistances +12-15",
+				"21-34% Better Chance of Getting Magic Items",
+				"+164-263 to Attack Rating"
+			],
+			"name": "Gravedigger's Regret",
+			"req": 70,
+			"slot": "amulet",
+			"where": [
+				{
+					"act": 5,
+					"anywhere": false,
+					"diff": "Nightmare",
+					"mlvl": 72,
+					"zone": "Hollow Halls of the Giants"
+				},
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Mummified Head",
+			"btype": "shield",
+			"classes": [
+				"necromancer"
+			],
+			"icon": "icons/u_mourners_litany.png",
+			"id": "mourners_litany",
+			"kind": "unique",
+			"lvl": 84,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Necromancer Skills",
+				"When a foe under your Mark of Frailty dies, the mark passes to 2-3 foes nearby for the time it had left",
+				"+3 to Mark of Frailty (Necromancer Only)",
+				"+15% Chance to Block",
+				"All Resistances +15-18",
+				"+15% Faster Cast Rate",
+				"+56-75 to Life",
+				"Physical Damage Taken Reduced by 6-8%"
+			],
+			"name": "Mourner's Litany",
+			"req": 82,
+			"slot": "shield",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 84,
+					"zone": "Saltglass Flats"
+				}
+			]
+		},
+		{
+			"base": "Sash",
+			"btype": "belt",
+			"classes": [
+				"ninja"
+			],
+			"icon": "icons/u_sash_of_the_paper_storm.png",
+			"id": "sash_of_the_paper_storm",
+			"kind": "unique",
+			"lvl": 78,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Ninja Skills",
+				"Explosive Kunai bursts into five spinning stars, each dealing 30-40% of its damage",
+				"+30-40% Enhanced Damage",
+				"+70-85 to Life",
+				"+25-35% Critical Hit Damage",
+				"+14-19% Faster Hit Recovery",
+				"All Resistances +11-16",
+				"+131-193 Defense",
+				"Adds 22-31 to 58-80 Physical Damage"
+			],
+			"name": "Sash of the Paper Storm",
+			"req": 76,
+			"slot": "belt",
+			"where": [
+				{
+					"act": 1,
+					"anywhere": true,
+					"diff": "Hell",
+					"mlvl": 80,
+					"zone": "Hollowmere Fields"
+				}
+			]
+		},
+		{
+			"base": "Light Gauntlets",
+			"btype": "gloves",
+			"classes": [
+				"ninja"
+			],
+			"icon": "icons/u_hands_of_the_falling_mountain.png",
+			"id": "hands_of_the_falling_mountain",
+			"kind": "unique",
+			"lvl": 84,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Ninja Skills",
+				"The last of the Hundred Fists lands as a shockwave, dealing 40-50% of the flurry to foes around it",
+				"+20% Increased Attack Speed",
+				"+6-8% Critical Hit Chance",
+				"4-5% Life Stolen per Hit",
+				"+188-301 to Attack Rating",
+				"+56-75 to Life",
+				"All Resistances +11-17",
+				"Adds 24-33 to 63-86 Physical Damage"
+			],
+			"name": "Hands of the Falling Mountain",
+			"req": 82,
+			"slot": "gloves",
+			"where": [
+				{
+					"act": 2,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 84,
+					"zone": "Saltglass Flats"
+				}
+			]
+		},
+		{
+			"base": "Amulet",
+			"btype": "amulet",
+			"classes": [
+				"paladin",
+				"amazon",
+				"viking",
+				"spartan",
+				"ninja"
+			],
+			"icon": "icons/u_the_last_knot.png",
+			"id": "the_last_knot",
+			"kind": "unique",
+			"lvl": 91,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to [random class] Skills (one of Paladin, Amazon, Viking, Spartan, Ninja)",
+				"+9-11% Critical Hit Chance",
+				"5-6% Life Stolen per Hit",
+				"+15% Increased Attack Speed",
+				"+60-75 to Life",
+				"Physical Damage Taken Reduced by 6-8%",
+				"+200-320 to Attack Rating",
+				"All Resistances +12-18",
+				"Adds 26-36 to 68-92 Physical Damage"
+			],
+			"name": "The Last Knot",
+			"req": 89,
+			"slot": "amulet",
+			"where": [
+				{
+					"act": 3,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 91,
+					"zone": "Obsidian Ziggurat"
+				}
+			]
+		},
+		{
+			"base": "Barrow Wand",
+			"btype": "wand",
+			"classes": [
+				"necromancer"
+			],
+			"icon": "icons/u_the_midwifes_spoon.png",
+			"id": "the_midwifes_spoon",
+			"kind": "unique",
+			"lvl": 91,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Necromancer Skills",
+				"+3 to Plague Swamp (Necromancer Only)",
+				"+30-38% to Poison Skill Damage",
+				"+20% Faster Cast Rate",
+				"+10-14 Mana after each Kill",
+				"+60-70 to Life",
+				"All Resistances +12-18",
+				"+15-22% to Spell Damage"
+			],
+			"name": "The Midwife's Spoon",
+			"req": 89,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 3,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 91,
+					"zone": "Obsidian Ziggurat"
+				}
+			]
+		},
+		{
+			"base": "Scale Mail",
+			"btype": "armor",
+			"classes": [
+				"paladin",
+				"viking",
+				"spartan",
+				"ninja"
+			],
+			"icon": "icons/u_carapace_of_the_burrowed_queen.png",
+			"id": "carapace_of_the_burrowed_queen",
+			"kind": "unique",
+			"lvl": 91,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to [random class] Skills (one of Paladin, Viking, Spartan, Ninja)",
+				"+340-420 Defense",
+				"Attacker Takes Damage of 120-160",
+				"Physical Damage Taken Reduced by 10-12%",
+				"+90-110 to Life",
+				"Poison Resist +35%",
+				"+50-70 to Mana",
+				"All Resistances +12-18"
+			],
+			"name": "Carapace of the Burrowed Queen",
+			"req": 89,
+			"slot": "armor",
+			"where": [
+				{
+					"act": 3,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 91,
+					"zone": "Obsidian Ziggurat"
+				}
+			]
+		},
+		{
+			"base": "Holy Scepter",
+			"btype": "mace",
+			"classes": [
+				"paladin"
+			],
+			"icon": "icons/u_toll_of_the_unburied.png",
+			"id": "toll_of_the_unburied",
+			"kind": "unique",
+			"lvl": 92,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Paladin Skills",
+				"+3 to Hallowed Hammer (Paladin Only)",
+				"+24-30% to Spell Damage",
+				"+25% Faster Cast Rate",
+				"+70-85 to Mana",
+				"All Resistances +15-20",
+				"+200-320 to Attack Rating",
+				"+6-8% Critical Hit Chance"
+			],
+			"name": "Toll of the Unburied",
+			"req": 90,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 92,
+					"zone": "Cinder Plains"
+				}
+			]
+		},
+		{
+			"base": "War Boots",
+			"btype": "boots",
+			"classes": [],
+			"icon": "icons/u_glassrunners.png",
+			"id": "glassrunners",
+			"kind": "unique",
+			"lvl": 92,
+			"mods": [
+				"+2 to All Skills",
+				"+40% Faster Run/Walk",
+				"+15-20% to Lightning Skill Damage",
+				"+15% Increased Attack Speed",
+				"Lightning Resist +35%",
+				"+20% Faster Hit Recovery",
+				"+60-75 to Life",
+				"+150-220 Defense",
+				"25-40% Better Chance of Getting Magic Items"
+			],
+			"name": "Glassrunners",
+			"req": 90,
+			"slot": "boots",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 92,
+					"zone": "Cinder Plains"
+				}
+			]
+		},
+		{
+			"base": "Ring",
+			"btype": "ring",
+			"classes": [
+				"sorceress",
+				"warlock",
+				"necromancer",
+				"paladin"
+			],
+			"icon": "icons/u_the_unblinking.png",
+			"id": "the_unblinking",
+			"kind": "unique",
+			"lvl": 92,
+			"mods": [
+				"+2 to All Skills",
+				"+2 to [random class] Skills (one of Sorceress, Warlock, Necromancer, Paladin)",
+				"+14-18% to Spell Damage",
+				"+8-12 Mana after each Kill",
+				"+15% Faster Cast Rate",
+				"All Resistances +14-18",
+				"25-35% Better Chance of Getting Magic Items",
+				"+50-70 to Mana",
+				"+60-80 to Life"
+			],
+			"name": "The Unblinking",
+			"req": 90,
+			"slot": "ring",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 92,
+					"zone": "Cinder Plains"
+				}
+			]
+		},
+		{
+			"base": "Sacred Aegis",
+			"btype": "shield",
+			"classes": [
+				"spartan"
+			],
+			"icon": "icons/u_furnace_door.png",
+			"id": "furnace_door",
+			"kind": "unique",
+			"lvl": 92,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Spartan Skills",
+				"+3-4 to Shield Bash (Spartan Only)",
+				"+24% Chance to Block",
+				"Physical Damage Taken Reduced by 10-12%",
+				"Fire Resist +40%",
+				"+80-95 to Life",
+				"All Resistances +12-18",
+				"+150-220 Defense"
+			],
+			"name": "Furnace Door",
+			"req": 90,
+			"slot": "shield",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 92,
+					"zone": "Cinder Plains"
+				}
+			]
+		},
+		{
+			"base": "Heavy Belt",
+			"btype": "belt",
+			"classes": [
+				"viking"
+			],
+			"icon": "icons/u_girdle_of_the_unwoken.png",
+			"id": "girdle_of_the_unwoken",
+			"kind": "unique",
+			"lvl": 92,
+			"mods": [
+				"+2 to All Skills",
+				"+2 to Viking Skills",
+				"+18-24 to All Attributes",
+				"+110-130 to Life",
+				"Replenish 14-18 Life per Second",
+				"+25% Faster Hit Recovery",
+				"Cannot Be Frozen",
+				"+50-70 to Mana",
+				"Physical Damage Taken Reduced by 6-8%"
+			],
+			"name": "Girdle of the Unwoken",
+			"req": 90,
+			"slot": "belt",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 92,
+					"zone": "Cinder Plains"
+				}
+			]
+		},
+		{
+			"base": "Watcher's Eye",
+			"btype": "orb",
+			"classes": [
+				"sorceress"
+			],
+			"icon": "icons/u_wyrms_last_egg.png",
+			"id": "wyrms_last_egg",
+			"kind": "unique",
+			"lvl": 94,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Sorceress Skills",
+				"+3 to Skyfall (Sorceress Only)",
+				"+32-40% to Fire Skill Damage",
+				"+20-25% Faster Cast Rate",
+				"+10-14 Life after each Kill",
+				"Fire Resist +30%",
+				"+15-22% to Spell Damage",
+				"+50-70 to Mana"
+			],
+			"name": "Wyrm's Last Egg",
+			"req": 90,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 94,
+					"zone": "Chain Bridges"
+				}
+			]
+		},
+		{
+			"base": "Nightwood Bow",
+			"btype": "bow",
+			"classes": [
+				"amazon"
+			],
+			"icon": "icons/u_skybreaker.png",
+			"id": "skybreaker",
+			"kind": "unique",
+			"lvl": 94,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Amazon Skills",
+				"+3 to Split Volley (Amazon Only)",
+				"+180-220% Enhanced Damage",
+				"Adds 1-20 to 260-320 Lightning Damage",
+				"+25% Increased Attack Speed",
+				"-15-20% to Target Defense",
+				"+6-8% Critical Hit Chance",
+				"+60-80 to Life"
+			],
+			"name": "Skybreaker",
+			"req": 90,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 94,
+					"zone": "Chain Bridges"
+				}
+			]
+		},
+		{
+			"base": "Spirit Talons",
+			"btype": "claw",
+			"classes": [
+				"ninja"
+			],
+			"icon": "icons/u_the_first_cut.png",
+			"id": "the_first_cut",
+			"kind": "unique",
+			"lvl": 94,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Ninja Skills",
+				"+3 to Flowing Strikes (Ninja Only)",
+				"+210-250% Enhanced Damage",
+				"+50-60% Critical Hit Damage",
+				"+9-11% Critical Hit Chance",
+				"+20% Increased Attack Speed",
+				"+6-9 Life after each Kill",
+				"4-6% Life Stolen per Hit",
+				"Adds 27-37 to 70-95 Physical Damage"
+			],
+			"name": "The First Cut",
+			"req": 90,
+			"slot": "weapon",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 94,
+					"zone": "Chain Bridges"
+				}
+			]
+		},
+		{
+			"base": "Bone Helm",
+			"btype": "helm",
+			"classes": [
+				"warlock"
+			],
+			"icon": "icons/u_the_hunger_underneath.png",
+			"id": "the_hunger_underneath",
+			"kind": "unique",
+			"lvl": 94,
+			"mods": [
+				"+2 to All Skills",
+				"+3 to Warlock Skills",
+				"+3-4 to Void Rift (Warlock Only)",
+				"+22-28% to Spell Damage",
+				"+14-18 Life after each Kill",
+				"+10-14 Mana after each Kill",
+				"+75-90 to Life",
+				"+150-220 Defense",
+				"Physical Damage Taken Reduced by 6-8%"
+			],
+			"name": "The Hunger Underneath",
+			"req": 90,
+			"slot": "helm",
+			"where": [
+				{
+					"act": 4,
+					"anywhere": false,
+					"diff": "Hell",
+					"mlvl": 94,
+					"zone": "Chain Bridges"
 				}
 			]
 		}
